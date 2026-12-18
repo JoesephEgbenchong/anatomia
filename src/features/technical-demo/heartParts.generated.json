@@ -1,0 +1,282 @@
+{
+  "source": "BodyParts3D 4.0 PART-OF",
+  "indexSha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea",
+  "elements": [
+    "FJ2417",
+    "FJ2418",
+    "FJ2419",
+    "FJ2420",
+    "FJ2421",
+    "FJ2422",
+    "FJ2423",
+    "FJ2424",
+    "FJ2425",
+    "FJ2426",
+    "FJ2427",
+    "FJ2429",
+    "FJ2430",
+    "FJ2431",
+    "FJ2432",
+    "FJ2433",
+    "FJ2434",
+    "FJ2435",
+    "FJ2436",
+    "FJ2437",
+    "FJ2438",
+    "FJ2439",
+    "FJ2631",
+    "FJ2632",
+    "FJ2633",
+    "FJ2634",
+    "FJ2635",
+    "FJ2636",
+    "FJ2637",
+    "FJ2638",
+    "FJ2639",
+    "FJ2640",
+    "FJ2641",
+    "FJ2642",
+    "FJ2643",
+    "FJ2644",
+    "FJ2645",
+    "FJ2646",
+    "FJ2647",
+    "FJ2648",
+    "FJ2649",
+    "FJ2650",
+    "FJ2651",
+    "FJ2652",
+    "FJ2653",
+    "FJ2654",
+    "FJ2655",
+    "FJ2656",
+    "FJ2667",
+    "FJ2668",
+    "FJ2670",
+    "FJ2671",
+    "FJ2672",
+    "FJ2673",
+    "FJ2674",
+    "FJ2675",
+    "FJ2676",
+    "FJ2677",
+    "FJ2692",
+    "FJ2693",
+    "FJ2694",
+    "FJ2695",
+    "FJ2696",
+    "FJ2697",
+    "FJ2698",
+    "FJ2699",
+    "FJ2700",
+    "FJ2714",
+    "FJ2715",
+    "FJ2716",
+    "FJ2717",
+    "FJ2718",
+    "FJ2719",
+    "FJ2720",
+    "FJ2721",
+    "FJ2722",
+    "FJ2723",
+    "FJ2724",
+    "FJ2727",
+    "FJ2728",
+    "FJ2729",
+    "FJ2731",
+    "FJ2737"
+  ],
+  "concepts": {
+    "FMA7096": {
+      "sourceName": "right atrium",
+      "elements": [
+        "FJ2421",
+        "FJ2424",
+        "FJ2433",
+        "FJ2436",
+        "FJ2439"
+      ]
+    },
+    "FMA7097": {
+      "sourceName": "left atrium",
+      "elements": [
+        "FJ2420",
+        "FJ2425",
+        "FJ2426",
+        "FJ2431",
+        "FJ2432",
+        "FJ2438"
+      ]
+    },
+    "FMA7098": {
+      "sourceName": "right ventricle",
+      "elements": [
+        "FJ2417",
+        "FJ2419",
+        "FJ2421",
+        "FJ2423",
+        "FJ2427",
+        "FJ2430",
+        "FJ2433",
+        "FJ2434",
+        "FJ2436",
+        "FJ2437"
+      ]
+    },
+    "FMA7101": {
+      "sourceName": "left ventricle",
+      "elements": [
+        "FJ2418",
+        "FJ2420",
+        "FJ2422",
+        "FJ2426",
+        "FJ2429",
+        "FJ2431",
+        "FJ2432",
+        "FJ2435"
+      ]
+    },
+    "FMA11359": {
+      "sourceName": "cavity of right atrium",
+      "elements": [
+        "FJ2424"
+      ]
+    },
+    "FMA9465": {
+      "sourceName": "cavity of left atrium",
+      "elements": [
+        "FJ2425"
+      ]
+    },
+    "FMA9291": {
+      "sourceName": "cavity of right ventricle",
+      "elements": [
+        "FJ2423"
+      ]
+    },
+    "FMA9466": {
+      "sourceName": "cavity of left ventricle",
+      "elements": [
+        "FJ2422"
+      ]
+    },
+    "FMA7234": {
+      "sourceName": "tricuspid valve",
+      "elements": [
+        "FJ2421",
+        "FJ2433",
+        "FJ2436"
+      ]
+    },
+    "FMA7235": {
+      "sourceName": "mitral valve",
+      "elements": [
+        "FJ2420",
+        "FJ2426",
+        "FJ2431",
+        "FJ2432"
+      ]
+    },
+    "FMA7236": {
+      "sourceName": "aortic valve",
+      "elements": [
+        "FJ2426",
+        "FJ2431",
+        "FJ2435"
+      ]
+    },
+    "FMA7246": {
+      "sourceName": "pulmonary valve",
+      "elements": [
+        "FJ2417",
+        "FJ2427",
+        "FJ2434"
+      ]
+    },
+    "FMA7259": {
+      "sourceName": "papillary muscle of right ventricle",
+      "elements": [
+        "FJ2419",
+        "FJ2430",
+        "FJ2437"
+      ]
+    },
+    "FMA9352": {
+      "sourceName": "papillary muscle of left ventricle",
+      "elements": [
+        "FJ2418",
+        "FJ2429"
+      ]
+    },
+    "FMA50039": {
+      "sourceName": "right coronary artery",
+      "elements": [
+        "FJ2667",
+        "FJ2668",
+        "FJ2670",
+        "FJ2671",
+        "FJ2672",
+        "FJ2673",
+        "FJ2674",
+        "FJ2675",
+        "FJ2676",
+        "FJ2677",
+        "FJ2692",
+        "FJ2693",
+        "FJ2694",
+        "FJ2695",
+        "FJ2696",
+        "FJ2697",
+        "FJ2698",
+        "FJ2699",
+        "FJ2700",
+        "FJ2714",
+        "FJ2715",
+        "FJ2716",
+        "FJ2717",
+        "FJ2718",
+        "FJ2719",
+        "FJ2720",
+        "FJ2721",
+        "FJ2722",
+        "FJ2723"
+      ]
+    },
+    "FMA50040": {
+      "sourceName": "left coronary artery",
+      "elements": [
+        "FJ2631",
+        "FJ2632",
+        "FJ2633",
+        "FJ2634",
+        "FJ2635",
+        "FJ2636",
+        "FJ2637",
+        "FJ2638",
+        "FJ2639",
+        "FJ2640",
+        "FJ2641",
+        "FJ2642",
+        "FJ2643",
+        "FJ2644",
+        "FJ2645",
+        "FJ2646",
+        "FJ2647",
+        "FJ2648",
+        "FJ2649",
+        "FJ2650",
+        "FJ2651",
+        "FJ2652",
+        "FJ2653",
+        "FJ2654",
+        "FJ2737"
+      ]
+    },
+    "FMA4706": {
+      "sourceName": "coronary sinus",
+      "elements": [
+        "FJ2655"
+      ]
+    }
+  }
+}

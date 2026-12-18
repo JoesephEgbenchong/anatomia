@@ -1,0 +1,24 @@
+{
+  "assetId": "bodyparts3d-mvp-context-v4",
+  "file": "bodyparts3d-mvp.glb",
+  "source": {
+    "provider": "Database Center for Life Science (DBCLS)",
+    "dataset": "BodyParts3D",
+    "release": "4.0",
+    "archive": "partof_BP3D_4.0_obj_99.zip",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "bytes": 64888505,
+    "sha256": "9fbc713fffeee924a5a657d9813d84d7eb957bded63adb854931dd5e3eb61c97"
+  },
+  "license": { "spdx": "CC-BY-4.0", "url": "https://creativecommons.org/licenses/by/4.0/" },
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "output": {
+    "bytes": 22664880,
+    "sha256": "7dd6b4ba567f33dad50f7778381a34198454def869d6adb5125f1b81c344da58",
+    "elementCount": 88,
+    "structures": ["FMA7163", "FMA7088", "FMA7148", "FMA7204", "FMA7205", "FMA15900"]
+  },
+  "scope": "MVP subset: complete skin envelope plus heart, stomach, both kidneys and urinary bladder compounds",
+  "scientificStatus": "Educational, not medically validated",
+  "changes": ["Selected authorized PART-OF elements", "OBJ-to-GLB conversion", "runtime presentation materials"]
+}

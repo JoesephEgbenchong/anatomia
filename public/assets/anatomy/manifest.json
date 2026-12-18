@@ -1,0 +1,27 @@
+{
+  "assetId": "bodyparts3d-heart-partof-v4",
+  "file": "bodyparts3d-heart.glb",
+  "anatomicalConcept": { "fmaId": "FMA7088", "english": "heart", "latin": "Cor" },
+  "source": {
+    "provider": "Database Center for Life Science (DBCLS)",
+    "dataset": "BodyParts3D",
+    "release": "4.0",
+    "archive": "partof_BP3D_4.0_obj_99.zip",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "retrieved": "2026-11-21",
+    "bytes": 64888505,
+    "sha256": "9fbc713fffeee924a5a657d9813d84d7eb957bded63adb854931dd5e3eb61c97",
+    "integrity": "unzip -t: no errors",
+    "indexes": {
+      "partof_element_parts.txt": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea",
+      "partof_parts_list_e.txt": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd"
+    }
+  },
+  "license": { "spdx": "CC-BY-4.0", "url": "https://creativecommons.org/licenses/by/4.0/" },
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "output": {
+    "sha256": "7d50a7f0017ac78dafc5eb6ca39b58b2ff5447afd58d0b1dc3f4030f26df4c1f",
+    "elementCount": 83
+  },
+  "changes": ["FMA7088 element extraction", "OBJ-to-GLB scene conversion", "runtime presentation materials"]
+}

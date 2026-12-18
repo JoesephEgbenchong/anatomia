@@ -1,0 +1,139 @@
+{
+  "file": "bodyparts3d-organ-context.glb",
+  "organs": {
+    "stomach": [
+      "FMA7148",
+      "FMA7131",
+      "FMA7206",
+      "FMA14768",
+      "FMA14776"
+    ],
+    "right-kidney": [
+      "FMA7204",
+      "FMA15571",
+      "FMA14752"
+    ],
+    "left-kidney": [
+      "FMA7205",
+      "FMA15572",
+      "FMA14753"
+    ],
+    "bladder": [
+      "FMA15900",
+      "FMA15571",
+      "FMA15572",
+      "FMA19667"
+    ]
+  },
+  "concepts": {
+    "FMA7131": {
+      "name": "esophagus",
+      "elements": [
+        "FJ2563"
+      ]
+    },
+    "FMA7148": {
+      "name": "stomach",
+      "elements": [
+        "FJ2564"
+      ]
+    },
+    "FMA7204": {
+      "name": "right kidney",
+      "elements": [
+        "FJ3147"
+      ]
+    },
+    "FMA7205": {
+      "name": "left kidney",
+      "elements": [
+        "FJ3145"
+      ]
+    },
+    "FMA7206": {
+      "name": "duodenum",
+      "elements": [
+        "FJ2573"
+      ]
+    },
+    "FMA14752": {
+      "name": "right renal artery",
+      "elements": [
+        "FJ2038",
+        "FJ3576",
+        "FJ3581",
+        "FJ3582",
+        "FJ3584"
+      ]
+    },
+    "FMA14753": {
+      "name": "left renal artery",
+      "elements": [
+        "FJ2046",
+        "FJ3467",
+        "FJ3476",
+        "FJ3481"
+      ]
+    },
+    "FMA14768": {
+      "name": "left gastric artery",
+      "elements": [
+        "FJ3499"
+      ]
+    },
+    "FMA14776": {
+      "name": "right gastric artery",
+      "elements": [
+        "FJ3594"
+      ]
+    },
+    "FMA15571": {
+      "name": "right ureter",
+      "elements": [
+        "FJ3146"
+      ]
+    },
+    "FMA15572": {
+      "name": "left ureter",
+      "elements": [
+        "FJ3144"
+      ]
+    },
+    "FMA15900": {
+      "name": "urinary bladder",
+      "elements": [
+        "FJ3149"
+      ]
+    },
+    "FMA19667": {
+      "name": "urethra",
+      "elements": [
+        "FJ3148"
+      ]
+    }
+  },
+  "source": {
+    "dataset": "BodyParts3D 4.0 PART-OF",
+    "archive": "partof_BP3D_4.0_obj_99.zip",
+    "archiveSha256": "9fbc713fffeee924a5a657d9813d84d7eb957bded63adb854931dd5e3eb61c97",
+    "index": "partof_element_parts.txt",
+    "indexSha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea",
+    "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "changes": [
+    "Subset selection",
+    "OBJ-to-GLB conversion with source coordinates",
+    "Runtime presentation materials"
+  ],
+  "scientificStatus": "Educational, not medically validated",
+  "output": {
+    "meshCount": 20,
+    "bytes": 1520192,
+    "sha256": "100f0861c54cda6f2e4a5c719e5299a15cedaee87183b2d8a48e9efa6ecdf9dc"
+  }
+}

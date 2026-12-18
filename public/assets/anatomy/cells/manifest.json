@@ -1,0 +1,54 @@
+{
+  "unit": "µm",
+  "models": {
+    "cardiomyocyte": {
+      "file": "cardiomyocyte.glb",
+      "organ": "heart",
+      "sizeUm": [
+        47.4,
+        100.6,
+        37
+      ],
+      "triangles": 48000,
+      "sourceTriangles": 780268,
+      "simplificationErrorUm": 0.13218049705028534,
+      "bytes": 865684,
+      "sha256": "069d5690b0d58217ffa8b90b7d619784b64e8c869fc34f8874583e27e6fcd94b",
+      "source": {
+        "citation": "Greiner, Frangiamore, Sonak, Madl, Seidel, Kohl & Rog-Zielinska. Human ventricular cardiomyocyte segmentation, v3.",
+        "url": "https://doi.org/10.5281/zenodo.16362349",
+        "paper": "https://doi.org/10.1113/JP288557",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "identifier": "human/test/labels/160129_2.nrrd · label 315",
+        "inputSha256": "2a4cfc4a2fce8758be6e7945d4bfb52ede22d137e5c4ae8b7e349944d6c425f5",
+        "changes": "Label 315 isosurface at 0.2 µm/voxel, mesh centering, simplification and GLB conversion"
+      }
+    },
+    "pyramidal-neuron": {
+      "file": "pyramidal-neuron.glb",
+      "organ": "brain",
+      "sizeUm": [
+        704.04813,
+        545.08774,
+        174.19059
+      ],
+      "triangles": 128495,
+      "sourceTriangles": 3380526,
+      "simplificationErrorUm": 0.18230178952217102,
+      "bytes": 3151688,
+      "sha256": "1707fdb42c8da5edbf73a613c1bee572e37260ea75bf005118a711ad7af41152",
+      "source": {
+        "citation": "Shapson-Coe et al. H01, Lichtman Lab at Harvard & Connectomics at Google, Science 384 (2024).",
+        "url": "https://h01-release.storage.googleapis.com/data.html",
+        "paper": "https://doi.org/10.1126/science.adk4858",
+        "example": "https://h01-dot-neuroglancer-demo.appspot.com/#gs://h01-release/assets/neuroglancer_states/20210601/figs/fig2d.json",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "identifier": "20210601/c3 · 5390777283 · LOD 1",
+        "inputSha256": "5bc173993ff22fc0600a4544f08d1c4548fc6866f41d98b300d9ea5e9063b3d9",
+        "changes": "LOD 1 fragment merge, nm to µm conversion, mesh centering, simplification and GLB conversion"
+      }
+    }
+  }
+}

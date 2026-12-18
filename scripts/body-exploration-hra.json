@@ -1,0 +1,12 @@
+[
+  ["lung-male", "v1.4", "3d-vh-m-lung.glb", "bba95516fa993ac45c3b1c53f32b58d97232ffd78ae56397e5a2589c6ce4903d", "072b3741e7e60c16f8d6f577ff302978211e826d7b9e345eb725afe5bdd9b910"],
+  ["liver-male", "v1.2", "3d-vh-m-liver.glb", "8e4c38293cfdb6b4f47ef2930c7f4af9e37b9144d1cf26d07c8f12c5045eb404", "fca2a8375741f84bfbfdfba2e1da005bbe4c1fdba5d842738d9417da0d39ce40"],
+  ["uterus-female", "v1.2", "3d-vh-f-uterus.glb", "41014d2b222c2dbbe8d1cc38206b0099ce76d79659a9fdea9f28b8c7d669b864", "d30bd7a11810bdc964543dfd675ad859b81f8f36997efeff95f48d48a5050b06"],
+  ["ovary-female-left", "v1.3", "3d-vh-f-ovary-l.glb", "defd5cdc4b053b4e92193c5864bab2abae1807864ffde8bde7a7cb57f4736609", "a3487f60aa9aad8c8bf4fba037b58bebeb8c84d3ed44ecb37ae19f6c25a9b943"],
+  ["ovary-female-right", "v1.3", "3d-vh-f-ovary-r.glb", "381df741bf3d2511716e68db3ff70d94c0eda770d28a503af2d9fcb7b65113f8", "40fec47dfddb4b9f91343c191fd4b9c602c971a905b4917282a32b7f34b0b518"],
+  ["fallopian-tube-female-left", "v1.2", "3d-vh-f-fallopian-tube-l.glb", "34817c498e038b599b338f8a35e6c1b3cbda576255c4f2ecca6d9efdebac6c15", "f220127b2844cae86ab057abffac6c4f3b2a269ff83ab1f294ab6d2f24eed877"],
+  ["fallopian-tube-female-right", "v1.2", "3d-vh-f-fallopian-tube-r.glb", "eec911de07307d1a27cfe27c939e3f3562590e5c419e27decaf3b1d7b13ab038", "92d42e1cb3623fbcaa25cb1140bd95f1e5abfb31587a87817f9634b770410ce6"],
+  ["knee-male-left", "v1.2", "3d-vh-m-knee-l.glb", "2f15b825da044aafef760ab62aa2e9111f63d674efaa4c3d96ddb04f9b1ef6aa", "c897d53408127f7922b29dea8839d7d7a2b8fbfea3e8185f0c1c8c2d3946f7ad"],
+  ["lymph-node-male", "v1.4", "3d-nih-m-lymph-node.glb", "b3b21442de6efc5f6db7d905e80af333df4d07f10d121c16c4475313730ca6f8", "c4c14077821571a61d2deb67e2a6e44f04999b2ebb2a898aa6f3e7268c5abaa8"],
+  ["palatine-tonsil-female-left", "v1.2", "3d-vh-f-palatine-tonsil-l.glb", "16735909f46d5514de0c0ca08dccb3fc9cc5c8654278fcd711ec07f2ec6f7c87", "6eb7e5b11ad74d14a0a7dcc7ce549e28d52074b1db38e4798ef1a52b954a136c"]
+]

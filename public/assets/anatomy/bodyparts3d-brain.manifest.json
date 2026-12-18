@@ -1,0 +1,1350 @@
+{
+  "file": "bodyparts3d-brain.glb",
+  "concept": "FMA50801",
+  "concepts": {
+    "FMA50801": {
+      "name": "brain",
+      "elements": [
+        "FJ1730",
+        "FJ1731",
+        "FJ1732",
+        "FJ1733",
+        "FJ1738",
+        "FJ1739",
+        "FJ1740",
+        "FJ1743",
+        "FJ1744",
+        "FJ1745",
+        "FJ1746",
+        "FJ1747",
+        "FJ1748",
+        "FJ1749",
+        "FJ1750",
+        "FJ1751",
+        "FJ1758",
+        "FJ1759",
+        "FJ1760",
+        "FJ1762",
+        "FJ1767",
+        "FJ1769",
+        "FJ1770",
+        "FJ1775",
+        "FJ1779",
+        "FJ1780",
+        "FJ1781",
+        "FJ1783",
+        "FJ1784",
+        "FJ1785",
+        "FJ1786",
+        "FJ1787",
+        "FJ1788",
+        "FJ1789",
+        "FJ1790",
+        "FJ1791",
+        "FJ1792",
+        "FJ1795",
+        "FJ1797",
+        "FJ1798",
+        "FJ1800",
+        "FJ1801",
+        "FJ1806",
+        "FJ1807",
+        "FJ1808",
+        "FJ1810",
+        "FJ1814",
+        "FJ1817",
+        "FJ1822",
+        "FJ1826",
+        "FJ1828",
+        "FJ1830",
+        "FJ1831",
+        "FJ1833",
+        "FJ1834",
+        "FJ1835",
+        "FJ1836",
+        "FJ1841",
+        "FJ1842"
+      ]
+    },
+    "FMA61819": {
+      "name": "left cerebral hemisphere",
+      "elements": [
+        "FJ1732",
+        "FJ1739",
+        "FJ1744",
+        "FJ1746",
+        "FJ1748",
+        "FJ1750",
+        "FJ1758",
+        "FJ1759",
+        "FJ1767",
+        "FJ1783",
+        "FJ1785",
+        "FJ1787",
+        "FJ1789",
+        "FJ1791",
+        "FJ1797",
+        "FJ1800",
+        "FJ1833",
+        "FJ1835",
+        "FJ1841"
+      ]
+    },
+    "FMA67292": {
+      "name": "right cerebral hemisphere",
+      "elements": [
+        "FJ1733",
+        "FJ1740",
+        "FJ1745",
+        "FJ1747",
+        "FJ1749",
+        "FJ1751",
+        "FJ1784",
+        "FJ1786",
+        "FJ1788",
+        "FJ1790",
+        "FJ1792",
+        "FJ1798",
+        "FJ1801",
+        "FJ1806",
+        "FJ1807",
+        "FJ1814",
+        "FJ1834",
+        "FJ1836",
+        "FJ1842"
+      ]
+    },
+    "FMA242182": {
+      "name": "cortex of left cerebral hemisphere",
+      "elements": [
+        "FJ1744",
+        "FJ1787",
+        "FJ1833"
+      ]
+    },
+    "FMA242180": {
+      "name": "cortex of right cerebral hemisphere",
+      "elements": [
+        "FJ1745",
+        "FJ1788",
+        "FJ1834"
+      ]
+    },
+    "FMA67944": {
+      "name": "cerebellum",
+      "elements": [
+        "FJ1781",
+        "FJ1830"
+      ]
+    },
+    "FMA79876": {
+      "name": "brainstem",
+      "elements": [
+        "FJ1738",
+        "FJ1762",
+        "FJ1769",
+        "FJ1770",
+        "FJ1775",
+        "FJ1779",
+        "FJ1810",
+        "FJ1817",
+        "FJ1822",
+        "FJ1826",
+        "FJ1831"
+      ]
+    },
+    "FMA61993": {
+      "name": "midbrain",
+      "elements": [
+        "FJ1738",
+        "FJ1762",
+        "FJ1770",
+        "FJ1779",
+        "FJ1810",
+        "FJ1817",
+        "FJ1826"
+      ]
+    },
+    "FMA67943": {
+      "name": "pons",
+      "elements": [
+        "FJ1775",
+        "FJ1822"
+      ]
+    },
+    "FMA62004": {
+      "name": "medulla oblongata",
+      "elements": [
+        "FJ1769",
+        "FJ1831"
+      ]
+    },
+    "FMA72714": {
+      "name": "left hippocampus",
+      "elements": [
+        "FJ1759"
+      ]
+    },
+    "FMA72713": {
+      "name": "right hippocampus",
+      "elements": [
+        "FJ1807"
+      ]
+    },
+    "FMA62008": {
+      "name": "hypothalamus",
+      "elements": [
+        "FJ1760",
+        "FJ1780",
+        "FJ1808",
+        "FJ1828"
+      ]
+    },
+    "FMA242787": {
+      "name": "ventricular system of brain",
+      "elements": [
+        "FJ1730",
+        "FJ1731",
+        "FJ1738",
+        "FJ1767",
+        "FJ1814"
+      ]
+    },
+    "FMA78450": {
+      "name": "left lateral ventricle",
+      "elements": [
+        "FJ1767"
+      ]
+    },
+    "FMA78449": {
+      "name": "right lateral ventricle",
+      "elements": [
+        "FJ1814"
+      ]
+    },
+    "FMA78454": {
+      "name": "third ventricle",
+      "elements": [
+        "FJ1730"
+      ]
+    },
+    "FMA78469": {
+      "name": "fourth ventricle",
+      "elements": [
+        "FJ1731"
+      ]
+    },
+    "FMA78467": {
+      "name": "cerebral aqueduct",
+      "elements": [
+        "FJ1738"
+      ]
+    }
+  },
+  "geometry": {
+    "FJ1730": {
+      "sourceFma": "FMA78454",
+      "sourceName": "Third ventricle",
+      "vertices": 1994,
+      "triangles": 3870,
+      "boundsMm": [
+        [
+          -4.560100078582764,
+          -105.15499877929688,
+          1537.5799560546875
+        ],
+        [
+          3.2051899433135986,
+          -65.04989624023438,
+          1560.68994140625
+        ]
+      ]
+    },
+    "FJ1731": {
+      "sourceFma": "FMA78469",
+      "sourceName": "Fourth ventricle",
+      "vertices": 3567,
+      "triangles": 6940,
+      "boundsMm": [
+        [
+          -14.790900230407715,
+          -74.77310180664062,
+          1491.1099853515625
+        ],
+        [
+          13.482000350952148,
+          -51.3202018737793,
+          1528.8399658203125
+        ]
+      ]
+    },
+    "FJ1732": {
+      "sourceFma": "FMA72670",
+      "sourceName": "Left angular gyrus",
+      "vertices": 2048,
+      "triangles": 3588,
+      "boundsMm": [
+        [
+          21.97209930419922,
+          -44.55400085449219,
+          1539.2900390625
+        ],
+        [
+          64.61139678955078,
+          1.0424599647521973,
+          1602.6600341796875
+        ]
+      ]
+    },
+    "FJ1733": {
+      "sourceFma": "FMA72669",
+      "sourceName": "Right angular gyrus",
+      "vertices": 2084,
+      "triangles": 3554,
+      "boundsMm": [
+        [
+          -65.9613037109375,
+          -44.7504997253418,
+          1539.3900146484375
+        ],
+        [
+          -23.165199279785156,
+          1.1585999727249146,
+          1602.780029296875
+        ]
+      ]
+    },
+    "FJ1738": {
+      "sourceFma": "FMA78467",
+      "sourceName": "Cerebral aqueduct",
+      "vertices": 310,
+      "triangles": 518,
+      "boundsMm": [
+        [
+          -2.174329996109009,
+          -78.83309936523438,
+          1528.739990234375
+        ],
+        [
+          1.0230799913406372,
+          -72.32939910888672,
+          1546.3599853515625
+        ]
+      ]
+    },
+    "FJ1739": {
+      "sourceFma": "FMA72718",
+      "sourceName": "Left cingulate gyrus",
+      "vertices": 1365,
+      "triangles": 2416,
+      "boundsMm": [
+        [
+          0.041231200098991394,
+          -142.07200622558594,
+          1530.5799560546875
+        ],
+        [
+          28.33060073852539,
+          -30.727399826049805,
+          1597.22998046875
+        ]
+      ]
+    },
+    "FJ1740": {
+      "sourceFma": "FMA72717",
+      "sourceName": "Right cingulate gyrus",
+      "vertices": 1330,
+      "triangles": 2346,
+      "boundsMm": [
+        [
+          -29.615699768066406,
+          -142.1060028076172,
+          1530.6099853515625
+        ],
+        [
+          -1.4508399963378906,
+          -30.82900047302246,
+          1597.219970703125
+        ]
+      ]
+    },
+    "FJ1743": {
+      "sourceFma": "FMA62032",
+      "sourceName": "Habenula",
+      "vertices": 283,
+      "triangles": 384,
+      "boundsMm": [
+        [
+          -4.443940162658691,
+          -72.11119842529297,
+          1544.75
+        ],
+        [
+          3.128619909286499,
+          -66.9468002319336,
+          1548.8900146484375
+        ]
+      ]
+    },
+    "FJ1744": {
+      "sourceFma": "FMA72658",
+      "sourceName": "Left inferior frontal gyrus",
+      "vertices": 1927,
+      "triangles": 3290,
+      "boundsMm": [
+        [
+          25.942399978637695,
+          -152.92799377441406,
+          1546.9000244140625
+        ],
+        [
+          60.916099548339844,
+          -89.67849731445312,
+          1607.0699462890625
+        ]
+      ]
+    },
+    "FJ1745": {
+      "sourceFma": "FMA72657",
+      "sourceName": "Right inferior frontal gyrus",
+      "vertices": 1928,
+      "triangles": 3292,
+      "boundsMm": [
+        [
+          -62.211700439453125,
+          -152.9709930419922,
+          1546.47998046875
+        ],
+        [
+          -27.258100509643555,
+          -89.88580322265625,
+          1607.06005859375
+        ]
+      ]
+    },
+    "FJ1746": {
+      "sourceFma": "FMA72688",
+      "sourceName": "Left inferior temporal gyrus",
+      "vertices": 1573,
+      "triangles": 2732,
+      "boundsMm": [
+        [
+          16.998899459838867,
+          -122.20500183105469,
+          1513.5
+        ],
+        [
+          60.64680099487305,
+          -26.46030044555664,
+          1542.8399658203125
+        ]
+      ]
+    },
+    "FJ1747": {
+      "sourceFma": "FMA72687",
+      "sourceName": "Right inferior temporal gyrus",
+      "vertices": 1610,
+      "triangles": 2768,
+      "boundsMm": [
+        [
+          -61.18939971923828,
+          -122.427001953125,
+          1513.550048828125
+        ],
+        [
+          -18.097900390625,
+          -26.508499145507812,
+          1542.8199462890625
+        ]
+      ]
+    },
+    "FJ1748": {
+      "sourceFma": "FMA72978",
+      "sourceName": "Left insula",
+      "vertices": 1250,
+      "triangles": 2448,
+      "boundsMm": [
+        [
+          25.015499114990234,
+          -122.27100372314453,
+          1545.530029296875
+        ],
+        [
+          44.27939987182617,
+          -70.6417007446289,
+          1580.0999755859375
+        ]
+      ]
+    },
+    "FJ1749": {
+      "sourceFma": "FMA72977",
+      "sourceName": "Right insula",
+      "vertices": 1261,
+      "triangles": 2448,
+      "boundsMm": [
+        [
+          -45.590301513671875,
+          -122.4229965209961,
+          1545.5799560546875
+        ],
+        [
+          -26.344600677490234,
+          -70.67539978027344,
+          1580.06005859375
+        ]
+      ]
+    },
+    "FJ1750": {
+      "sourceFma": "FMA72907",
+      "sourceName": "Left internal capsule",
+      "vertices": 5375,
+      "triangles": 10740,
+      "boundsMm": [
+        [
+          6.816579818725586,
+          -118.68000030517578,
+          1543.8599853515625
+        ],
+        [
+          29.71419906616211,
+          -64.51100158691406,
+          1577.1099853515625
+        ]
+      ]
+    },
+    "FJ1751": {
+      "sourceFma": "FMA72906",
+      "sourceName": "Right internal capsule",
+      "vertices": 5376,
+      "triangles": 10742,
+      "boundsMm": [
+        [
+          -31.03809928894043,
+          -118.69499969482422,
+          1543.8499755859375
+        ],
+        [
+          -8.13107967376709,
+          -64.50029754638672,
+          1577.1099853515625
+        ]
+      ]
+    },
+    "FJ1758": {
+      "sourceFma": "FMA260794",
+      "sourceName": "White matter of left cerebral hemisphere",
+      "vertices": 15286,
+      "triangles": 25542,
+      "boundsMm": [
+        [
+          2.9686501026153564,
+          -162.42300415039062,
+          1521.9100341796875
+        ],
+        [
+          62.45800018310547,
+          0.6827239990234375,
+          1622.93994140625
+        ]
+      ]
+    },
+    "FJ1759": {
+      "sourceFma": "FMA72714",
+      "sourceName": "Left hippocampus",
+      "vertices": 492,
+      "triangles": 980,
+      "boundsMm": [
+        [
+          16.636899948120117,
+          -102.33899688720703,
+          1529.25
+        ],
+        [
+          36.60129928588867,
+          -59.44609832763672,
+          1551.239990234375
+        ]
+      ]
+    },
+    "FJ1760": {
+      "sourceFma": "FMA62008",
+      "sourceName": "Hypothalamus",
+      "vertices": 1183,
+      "triangles": 2050,
+      "boundsMm": [
+        [
+          -0.6549170017242432,
+          -110.177001953125,
+          1532.22998046875
+        ],
+        [
+          6.959869861602783,
+          -92.23970031738281,
+          1552.0999755859375
+        ]
+      ]
+    },
+    "FJ1762": {
+      "sourceFma": "FMA73435",
+      "sourceName": "Left inferior colliculus",
+      "vertices": 81,
+      "triangles": 156,
+      "boundsMm": [
+        [
+          -0.30206298828125,
+          -75.28079986572266,
+          1528.8199462890625
+        ],
+        [
+          7.346889972686768,
+          -67.48359680175781,
+          1536.43994140625
+        ]
+      ]
+    },
+    "FJ1767": {
+      "sourceFma": "FMA78450",
+      "sourceName": "Left lateral ventricle",
+      "vertices": 8986,
+      "triangles": 17968,
+      "boundsMm": [
+        [
+          -0.4472050070762634,
+          -126.94000244140625,
+          1530.31005859375
+        ],
+        [
+          38.09749984741211,
+          -17.609399795532227,
+          1579.3399658203125
+        ]
+      ]
+    },
+    "FJ1769": {
+      "sourceFma": "FMA62004",
+      "sourceName": "Medulla oblongata",
+      "vertices": 3196,
+      "triangles": 6036,
+      "boundsMm": [
+        [
+          -0.6546800136566162,
+          -84.43949890136719,
+          1464.5
+        ],
+        [
+          12.71310043334961,
+          -51.239601135253906,
+          1505.780029296875
+        ]
+      ]
+    },
+    "FJ1770": {
+      "sourceFma": "FMA61993",
+      "sourceName": "Midbrain",
+      "vertices": 4157,
+      "triangles": 6468,
+      "boundsMm": [
+        [
+          -0.6561130285263062,
+          -95.9259033203125,
+          1528.489990234375
+        ],
+        [
+          14.011099815368652,
+          -66.58090209960938,
+          1545.52001953125
+        ]
+      ]
+    },
+    "FJ1775": {
+      "sourceFma": "FMA67943",
+      "sourceName": "Pons",
+      "vertices": 5764,
+      "triangles": 10304,
+      "boundsMm": [
+        [
+          -0.6551889777183533,
+          -96.98660278320312,
+          1502.0699462890625
+        ],
+        [
+          20.44659996032715,
+          -62.58060073852539,
+          1530.68994140625
+        ]
+      ]
+    },
+    "FJ1779": {
+      "sourceFma": "FMA73423",
+      "sourceName": "Left superior colliculus",
+      "vertices": 93,
+      "triangles": 180,
+      "boundsMm": [
+        [
+          -0.557623028755188,
+          -74.27269744873047,
+          1537.3699951171875
+        ],
+        [
+          7.200119972229004,
+          -68.23380279541016,
+          1543.3699951171875
+        ]
+      ]
+    },
+    "FJ1780": {
+      "sourceFma": "FMA62327",
+      "sourceName": "Tuber cinereum",
+      "vertices": 627,
+      "triangles": 804,
+      "boundsMm": [
+        [
+          -0.655663013458252,
+          -103.68199920654297,
+          1532.1300048828125
+        ],
+        [
+          7.939610004425049,
+          -94.19210052490234,
+          1543.1199951171875
+        ]
+      ]
+    },
+    "FJ1781": {
+      "sourceFma": "FMA67944",
+      "sourceName": "Cerebellum",
+      "vertices": 12098,
+      "triangles": 23818,
+      "boundsMm": [
+        [
+          -0.6483860015869141,
+          -68.44750213623047,
+          1487.260009765625
+        ],
+        [
+          52.609901428222656,
+          -12.174300193786621,
+          1540.510009765625
+        ]
+      ]
+    },
+    "FJ1783": {
+      "sourceFma": "FMA72690",
+      "sourceName": "Left fusiform gyrus",
+      "vertices": 869,
+      "triangles": 1550,
+      "boundsMm": [
+        [
+          10.5378999710083,
+          -110.61299896240234,
+          1515.75
+        ],
+        [
+          42.18190002441406,
+          -49.67570114135742,
+          1542.239990234375
+        ]
+      ]
+    },
+    "FJ1784": {
+      "sourceFma": "FMA72689",
+      "sourceName": "Right fusiform gyrus",
+      "vertices": 909,
+      "triangles": 1626,
+      "boundsMm": [
+        [
+          -43.427101135253906,
+          -110.48400115966797,
+          1515.6099853515625
+        ],
+        [
+          -11.831500053405762,
+          -49.700199127197266,
+          1542.27001953125
+        ]
+      ]
+    },
+    "FJ1785": {
+      "sourceFma": "FMA72706",
+      "sourceName": "Left parahippocampal gyrus",
+      "vertices": 435,
+      "triangles": 740,
+      "boundsMm": [
+        [
+          8.932180404663086,
+          -100.70800018310547,
+          1521.6400146484375
+        ],
+        [
+          29.91860008239746,
+          -51.28239822387695,
+          1543.68994140625
+        ]
+      ]
+    },
+    "FJ1786": {
+      "sourceFma": "FMA72705",
+      "sourceName": "Right parahippocampal gyrus",
+      "vertices": 482,
+      "triangles": 882,
+      "boundsMm": [
+        [
+          -31.2721004486084,
+          -100.7969970703125,
+          1521.77001953125
+        ],
+        [
+          -10.18019962310791,
+          -51.26689910888672,
+          1543.68994140625
+        ]
+      ]
+    },
+    "FJ1787": {
+      "sourceFma": "FMA72656",
+      "sourceName": "Left middle frontal gyrus",
+      "vertices": 1973,
+      "triangles": 3416,
+      "boundsMm": [
+        [
+          14.599900245666504,
+          -159.1719970703125,
+          1560.4200439453125
+        ],
+        [
+          49.143001556396484,
+          -74.19930267333984,
+          1622.3900146484375
+        ]
+      ]
+    },
+    "FJ1788": {
+      "sourceFma": "FMA72655",
+      "sourceName": "Right middle frontal gyrus",
+      "vertices": 1960,
+      "triangles": 3326,
+      "boundsMm": [
+        [
+          -50.51340103149414,
+          -159.1999969482422,
+          1560.4300537109375
+        ],
+        [
+          -15.933300018310547,
+          -73.83830261230469,
+          1622.300048828125
+        ]
+      ]
+    },
+    "FJ1789": {
+      "sourceFma": "FMA72686",
+      "sourceName": "Left middle temporal gyrus",
+      "vertices": 1528,
+      "triangles": 2710,
+      "boundsMm": [
+        [
+          33.12099838256836,
+          -124.9540023803711,
+          1522.260009765625
+        ],
+        [
+          68.89340209960938,
+          -13.993300437927246,
+          1555.8499755859375
+        ]
+      ]
+    },
+    "FJ1790": {
+      "sourceFma": "FMA72685",
+      "sourceName": "Right middle temporal gyrus",
+      "vertices": 1563,
+      "triangles": 2754,
+      "boundsMm": [
+        [
+          -69.94039916992188,
+          -124.9520034790039,
+          1522.43994140625
+        ],
+        [
+          -34.391300201416016,
+          -14.293600082397461,
+          1555.699951171875
+        ]
+      ]
+    },
+    "FJ1791": {
+      "sourceFma": "FMA72976",
+      "sourceName": "Left occipital lobe",
+      "vertices": 2538,
+      "triangles": 4390,
+      "boundsMm": [
+        [
+          0.11104699969291687,
+          -52.93230056762695,
+          1517.780029296875
+        ],
+        [
+          43.527000427246094,
+          10.329299926757812,
+          1571.530029296875
+        ]
+      ]
+    },
+    "FJ1792": {
+      "sourceFma": "FMA72975",
+      "sourceName": "Right occipital lobe",
+      "vertices": 2625,
+      "triangles": 4564,
+      "boundsMm": [
+        [
+          -44.82440185546875,
+          -52.951499938964844,
+          1517.739990234375
+        ],
+        [
+          -1.5561599731445312,
+          10.261799812316895,
+          1571.56005859375
+        ]
+      ]
+    },
+    "FJ1795": {
+      "sourceFma": "FMA62033",
+      "sourceName": "Pineal body",
+      "vertices": 292,
+      "triangles": 580,
+      "boundsMm": [
+        [
+          -3.650710105895996,
+          -70.59149932861328,
+          1540.1800537109375
+        ],
+        [
+          2.614809989929199,
+          -59.167198181152344,
+          1547.8900146484375
+        ]
+      ]
+    },
+    "FJ1797": {
+      "sourceFma": "FMA72666",
+      "sourceName": "Left postcentral gyrus",
+      "vertices": 2033,
+      "triangles": 3604,
+      "boundsMm": [
+        [
+          0.6096490025520325,
+          -87.91670227050781,
+          1563.9000244140625
+        ],
+        [
+          67.18370056152344,
+          -24.270999908447266,
+          1623.6800537109375
+        ]
+      ]
+    },
+    "FJ1798": {
+      "sourceFma": "FMA72665",
+      "sourceName": "Right postcentral gyrus",
+      "vertices": 2045,
+      "triangles": 3604,
+      "boundsMm": [
+        [
+          -68.39749908447266,
+          -87.76789855957031,
+          1564.1400146484375
+        ],
+        [
+          -1.7481000423431396,
+          -24.257299423217773,
+          1623.68994140625
+        ]
+      ]
+    },
+    "FJ1800": {
+      "sourceFma": "FMA72662",
+      "sourceName": "Left precentral gyrus",
+      "vertices": 2336,
+      "triangles": 4042,
+      "boundsMm": [
+        [
+          0.5947189927101135,
+          -104.83899688720703,
+          1560.699951171875
+        ],
+        [
+          62.885398864746094,
+          -39.27259826660156,
+          1626.68994140625
+        ]
+      ]
+    },
+    "FJ1801": {
+      "sourceFma": "FMA72661",
+      "sourceName": "Right precentral gyrus",
+      "vertices": 2382,
+      "triangles": 4042,
+      "boundsMm": [
+        [
+          -64.1509017944336,
+          -104.65799713134766,
+          1560.550048828125
+        ],
+        [
+          -1.6214900016784668,
+          -39.34590148925781,
+          1626.550048828125
+        ]
+      ]
+    },
+    "FJ1806": {
+      "sourceFma": "FMA260791",
+      "sourceName": "White matter of right cerebral hemisphere",
+      "vertices": 15757,
+      "triangles": 26512,
+      "boundsMm": [
+        [
+          -63.793701171875,
+          -162.53900146484375,
+          1521.9200439453125
+        ],
+        [
+          -4.451700210571289,
+          0.6280440092086792,
+          1623
+        ]
+      ]
+    },
+    "FJ1807": {
+      "sourceFma": "FMA72713",
+      "sourceName": "Right hippocampus",
+      "vertices": 515,
+      "triangles": 1020,
+      "boundsMm": [
+        [
+          -37.90610122680664,
+          -102.36799621582031,
+          1529.27001953125
+        ],
+        [
+          -17.90880012512207,
+          -59.52330017089844,
+          1551.239990234375
+        ]
+      ]
+    },
+    "FJ1808": {
+      "sourceFma": "FMA62008",
+      "sourceName": "Hypothalamus",
+      "vertices": 1191,
+      "triangles": 2028,
+      "boundsMm": [
+        [
+          -8.267680168151855,
+          -110.177001953125,
+          1532.22998046875
+        ],
+        [
+          -0.6506170034408569,
+          -92.23619842529297,
+          1552.0999755859375
+        ]
+      ]
+    },
+    "FJ1810": {
+      "sourceFma": "FMA73434",
+      "sourceName": "Right inferior colliculus",
+      "vertices": 104,
+      "triangles": 204,
+      "boundsMm": [
+        [
+          -8.712849617004395,
+          -75.3416976928711,
+          1528.8599853515625
+        ],
+        [
+          -0.9226589798927307,
+          -67.53500366210938,
+          1536.530029296875
+        ]
+      ]
+    },
+    "FJ1814": {
+      "sourceFma": "FMA78449",
+      "sourceName": "Right lateral ventricle",
+      "vertices": 9011,
+      "triangles": 18016,
+      "boundsMm": [
+        [
+          -39.405799865722656,
+          -126.94000244140625,
+          1530.31005859375
+        ],
+        [
+          -0.8513479828834534,
+          -17.607200622558594,
+          1579.3399658203125
+        ]
+      ]
+    },
+    "FJ1817": {
+      "sourceFma": "FMA61993",
+      "sourceName": "Midbrain",
+      "vertices": 4050,
+      "triangles": 6440,
+      "boundsMm": [
+        [
+          -15.322199821472168,
+          -95.95169830322266,
+          1528.489990234375
+        ],
+        [
+          -0.6381480097770691,
+          -66.58580017089844,
+          1545.530029296875
+        ]
+      ]
+    },
+    "FJ1822": {
+      "sourceFma": "FMA67943",
+      "sourceName": "Pons",
+      "vertices": 6179,
+      "triangles": 10346,
+      "boundsMm": [
+        [
+          -21.750499725341797,
+          -96.9822006225586,
+          1502.0699462890625
+        ],
+        [
+          -0.5762630105018616,
+          -62.58150100708008,
+          1530.6800537109375
+        ]
+      ]
+    },
+    "FJ1826": {
+      "sourceFma": "FMA73422",
+      "sourceName": "Right superior colliculus",
+      "vertices": 91,
+      "triangles": 176,
+      "boundsMm": [
+        [
+          -8.51768970489502,
+          -74.27940368652344,
+          1537.3399658203125
+        ],
+        [
+          -0.8151260018348694,
+          -68.25900268554688,
+          1543.31005859375
+        ]
+      ]
+    },
+    "FJ1828": {
+      "sourceFma": "FMA62327",
+      "sourceName": "Tuber cinereum",
+      "vertices": 715,
+      "triangles": 802,
+      "boundsMm": [
+        [
+          -9.24960994720459,
+          -103.74600219726562,
+          1532.1199951171875
+        ],
+        [
+          -0.6448820233345032,
+          -94.16259765625,
+          1543.1099853515625
+        ]
+      ]
+    },
+    "FJ1830": {
+      "sourceFma": "FMA67944",
+      "sourceName": "Cerebellum",
+      "vertices": 12226,
+      "triangles": 23882,
+      "boundsMm": [
+        [
+          -53.929901123046875,
+          -68.46610260009766,
+          1487.239990234375
+        ],
+        [
+          -0.6502929925918579,
+          -12.178600311279297,
+          1540.5
+        ]
+      ]
+    },
+    "FJ1831": {
+      "sourceFma": "FMA62004",
+      "sourceName": "Medulla oblongata",
+      "vertices": 3281,
+      "triangles": 6060,
+      "boundsMm": [
+        [
+          -14.020400047302246,
+          -84.43810272216797,
+          1464.5
+        ],
+        [
+          -0.6324939727783203,
+          -51.23910140991211,
+          1505.780029296875
+        ]
+      ]
+    },
+    "FJ1833": {
+      "sourceFma": "FMA72654",
+      "sourceName": "Left superior frontal gyrus",
+      "vertices": 3625,
+      "triangles": 6452,
+      "boundsMm": [
+        [
+          0.1904589980840683,
+          -169.677001953125,
+          1552.1800537109375
+        ],
+        [
+          31.70680046081543,
+          -53.69940185546875,
+          1630.4599609375
+        ]
+      ]
+    },
+    "FJ1834": {
+      "sourceFma": "FMA72653",
+      "sourceName": "Right superior frontal gyrus",
+      "vertices": 3671,
+      "triangles": 6450,
+      "boundsMm": [
+        [
+          -33.1442985534668,
+          -169.66900634765625,
+          1552.010009765625
+        ],
+        [
+          -1.5545099973678589,
+          -53.70940017700195,
+          1630.4200439453125
+        ]
+      ]
+    },
+    "FJ1835": {
+      "sourceFma": "FMA72672",
+      "sourceName": "Left superior parietal lobule",
+      "vertices": 3181,
+      "triangles": 5364,
+      "boundsMm": [
+        [
+          0.1833299994468689,
+          -50.24440002441406,
+          1549.6099853515625
+        ],
+        [
+          36.074798583984375,
+          6.304880142211914,
+          1617.1099853515625
+        ]
+      ]
+    },
+    "FJ1836": {
+      "sourceFma": "FMA72671",
+      "sourceName": "Right superior parietal lobule",
+      "vertices": 3241,
+      "triangles": 5640,
+      "boundsMm": [
+        [
+          -37.57709884643555,
+          -50.2328987121582,
+          1549.6099853515625
+        ],
+        [
+          -1.4454699754714966,
+          6.457699775695801,
+          1617.0799560546875
+        ]
+      ]
+    },
+    "FJ1841": {
+      "sourceFma": "FMA72668",
+      "sourceName": "Left supramarginal gyrus",
+      "vertices": 1323,
+      "triangles": 2344,
+      "boundsMm": [
+        [
+          23.149499893188477,
+          -73.1167984008789,
+          1561.239990234375
+        ],
+        [
+          68.78630065917969,
+          -35.45989990234375,
+          1602.8199462890625
+        ]
+      ]
+    },
+    "FJ1842": {
+      "sourceFma": "FMA72667",
+      "sourceName": "Right supramarginal gyrus",
+      "vertices": 1368,
+      "triangles": 2314,
+      "boundsMm": [
+        [
+          -69.7052001953125,
+          -73.12590026855469,
+          1561.3699951171875
+        ],
+        [
+          -24.39189910888672,
+          -35.4275016784668,
+          1602.449951171875
+        ]
+      ]
+    }
+  },
+  "source": {
+    "dataset": "BodyParts3D 4.0 PART-OF",
+    "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "archive": "partof_BP3D_4.0_obj_99.zip",
+    "archiveSha256": "9fbc713fffeee924a5a657d9813d84d7eb957bded63adb854931dd5e3eb61c97",
+    "index": "partof_element_parts.txt",
+    "indexSha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "changes": [
+    "Subset selection",
+    "Exact position/normal indexing",
+    "Unit-length normals",
+    "OBJ-to-GLB in native coordinates",
+    "Viewer presentation materials"
+  ],
+  "coordinates": {
+    "units": "mm",
+    "bounds": [
+      [
+        -69.94039916992188,
+        -169.677001953125,
+        1464.5
+      ],
+      [
+        68.89340209960938,
+        10.329299926757812,
+        1630.4599609375
+      ]
+    ]
+  },
+  "scientificStatus": "Source-derived geometry, no independent anatomical validation",
+  "output": {
+    "meshCount": 59,
+    "triangles": 322262,
+    "bytes": 6274988,
+    "sha256": "6a298792a5925ddd5e4e8b5c1492555ea4adb47e0cfee7d08d8360baaa4fbdbc"
+  }
+}

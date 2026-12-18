@@ -1,0 +1,3162 @@
+{
+  "file": "bodyparts3d-skeletal-overlay.glb",
+  "source": {
+    "dataset": "BodyParts3D 4.0 PART-OF",
+    "archive": "partof_BP3D_4.0_obj_99.zip",
+    "archiveSha256": "9fbc713fffeee924a5a657d9813d84d7eb957bded63adb854931dd5e3eb61c97",
+    "index": "partof_element_parts.txt",
+    "indexSha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea",
+    "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "license": "CC-BY-4.0"
+  },
+  "composite": "FMA23876",
+  "coordinates": {
+    "units": "mm",
+    "alignment": "native FMA20394 PART-OF, unchanged"
+  },
+  "scope": "Skeletal composite, including associated cartilage and discs, with individually identified limb bones. Partial anatomical coverage.",
+  "changes": [
+    "OBJ to indexed GLB",
+    "Vertex welding at 0.0001 mm",
+    "Simplification with a 0.7 mm target error and locked borders",
+    "Recomputed normals"
+  ],
+  "boundsMm": [
+    [
+      -279.5350036621094,
+      -213.83200073242188,
+      -68.4906997680664
+    ],
+    [
+      279.14300537109375,
+      17.92140007019043,
+      1636.1700439453125
+    ]
+  ],
+  "count": 156,
+  "triangles": 186160,
+  "bytes": 3494316,
+  "sha256": "61f651007d51a42477ae836e17844f027beb15172aed50be007ee28f4497b048",
+  "elements": [
+    {
+      "fjId": "FJ1282",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3064,
+      "triangles": 1300,
+      "errorMm": 0.01731990836560726,
+      "boundsMm": [
+        [
+          23.412500381469727,
+          -165.1959991455078,
+          1511.4100341796875
+        ],
+        [
+          36.15639877319336,
+          -161.46200561523438,
+          1524.1600341796875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1285",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 28918,
+      "triangles": 1300,
+      "errorMm": 0.1235908716917038,
+      "boundsMm": [
+        [
+          17.18320083618164,
+          -159.4250030517578,
+          1506.1199951171875
+        ],
+        [
+          41.11050033569336,
+          -140.0070037841797,
+          1530.010009765625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1286",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 6704,
+      "triangles": 1300,
+      "errorMm": 0.0754016786813736,
+      "boundsMm": [
+        [
+          18.284799575805664,
+          -162.37600708007812,
+          1506.8399658203125
+        ],
+        [
+          40.56230163574219,
+          -155.4720001220703,
+          1529.0899658203125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1289",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 4602,
+      "triangles": 1300,
+      "errorMm": 0.02877044677734375,
+      "boundsMm": [
+        [
+          22.757200241088867,
+          -166.0330047607422,
+          1510.72998046875
+        ],
+        [
+          36.84230041503906,
+          -161.17999267578125,
+          1524.780029296875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1297",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3286,
+      "triangles": 1300,
+      "errorMm": 0.035470809787511826,
+      "boundsMm": [
+        [
+          23.36079978942871,
+          -162.6999969482422,
+          1511.3199462890625
+        ],
+        [
+          36.19179916381836,
+          -159.64100646972656,
+          1524.1600341796875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1299",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1768,
+      "triangles": 1300,
+      "errorMm": 0.039011064916849136,
+      "boundsMm": [
+        [
+          31.659400939941406,
+          -161.44000244140625,
+          1520.219970703125
+        ],
+        [
+          46.4739990234375,
+          -148.9949951171875,
+          1535.3199462890625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1305",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1606,
+      "triangles": 1300,
+      "errorMm": 0.02651837281882763,
+      "boundsMm": [
+        [
+          24.489900588989258,
+          -161.5959930419922,
+          1512.6700439453125
+        ],
+        [
+          34.793399810791016,
+          -156.822998046875,
+          1523.1099853515625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1317",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 39504,
+      "triangles": 1300,
+      "errorMm": 0.14972026646137238,
+      "boundsMm": [
+        [
+          16.04360008239746,
+          -163.4499969482422,
+          1505.030029296875
+        ],
+        [
+          42.2963981628418,
+          -138.88999938964844,
+          1531.1300048828125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1320",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 7256,
+      "triangles": 1300,
+      "errorMm": 0.07471291720867157,
+      "boundsMm": [
+        [
+          21.512800216674805,
+          -161.06399536132812,
+          1509.68994140625
+        ],
+        [
+          37.77640151977539,
+          -158.53399658203125,
+          1525.989990234375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1331",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 5448,
+      "triangles": 1300,
+      "errorMm": 0.07417816668748856,
+      "boundsMm": [
+        [
+          18.991500854492188,
+          -159.4949951171875,
+          1507.93994140625
+        ],
+        [
+          39.34519958496094,
+          -141.8090057373047,
+          1528.18994140625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1336",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 6714,
+      "triangles": 1300,
+      "errorMm": 0.07691539078950882,
+      "boundsMm": [
+        [
+          -41.88850021362305,
+          -162.39100646972656,
+          1506.8499755859375
+        ],
+        [
+          -19.556100845336914,
+          -155.43899536132812,
+          1529.1300048828125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1337",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 28872,
+      "triangles": 1300,
+      "errorMm": 0.12158048897981644,
+      "boundsMm": [
+        [
+          -42.410099029541016,
+          -159.46499633789062,
+          1506.1199951171875
+        ],
+        [
+          -18.49720001220703,
+          -140.0030059814453,
+          1529.9599609375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1340",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 4606,
+      "triangles": 1300,
+      "errorMm": 0.028422925621271133,
+      "boundsMm": [
+        [
+          -38.1411018371582,
+          -166.04200744628906,
+          1510.72998046875
+        ],
+        [
+          -24.074600219726562,
+          -161.15499877929688,
+          1524.800048828125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1348",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3248,
+      "triangles": 1300,
+      "errorMm": 0.03494808450341225,
+      "boundsMm": [
+        [
+          -37.47999954223633,
+          -162.69700622558594,
+          1511.31005859375
+        ],
+        [
+          -24.675600051879883,
+          -159.62100219726562,
+          1524.1500244140625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1350",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1812,
+      "triangles": 1300,
+      "errorMm": 0.0425850935280323,
+      "boundsMm": [
+        [
+          -47.80139923095703,
+          -161.43899536132812,
+          1520.199951171875
+        ],
+        [
+          -32.98249816894531,
+          -148.9949951171875,
+          1535.3800048828125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1356",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1598,
+      "triangles": 1300,
+      "errorMm": 0.026425912976264954,
+      "boundsMm": [
+        [
+          -36.0989990234375,
+          -161.5959930419922,
+          1512.6600341796875
+        ],
+        [
+          -25.795799255371094,
+          -156.82699584960938,
+          1523.0899658203125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1368",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 39524,
+      "triangles": 1300,
+      "errorMm": 0.1470281332731247,
+      "boundsMm": [
+        [
+          -43.57899856567383,
+          -163.4550018310547,
+          1504.9599609375
+        ],
+        [
+          -17.375,
+          -138.9340057373047,
+          1531.0999755859375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1371",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 7376,
+      "triangles": 1298,
+      "errorMm": 0.07691982388496399,
+      "boundsMm": [
+        [
+          -39.08110046386719,
+          -161.07699584960938,
+          1509.6700439453125
+        ],
+        [
+          -22.779800415039062,
+          -158.51199340820312,
+          1525.9599609375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ1382",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 5436,
+      "triangles": 1300,
+      "errorMm": 0.0744566097855568,
+      "boundsMm": [
+        [
+          -40.62820053100586,
+          -159.48300170898438,
+          1507.9100341796875
+        ],
+        [
+          -20.29450035095215,
+          -141.8159942626953,
+          1528.199951171875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ2772",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1196,
+      "triangles": 1196,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -19.524200439453125,
+          -129,
+          1422.3699951171875
+        ],
+        [
+          18.282499313354492,
+          -94.418701171875,
+          1440.8599853515625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3152",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2374,
+      "triangles": 1300,
+      "errorMm": 0.6952152848243713,
+      "boundsMm": [
+        [
+          -144.8719940185547,
+          -138.56100463867188,
+          752.1530151367188
+        ],
+        [
+          -2.790299892425537,
+          -1.1187800168991089,
+          957.8359985351562
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3153",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 922,
+      "triangles": 922,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -10.337800025939941,
+          -213.35299682617188,
+          1164.02001953125
+        ],
+        [
+          10.603899955749512,
+          -198.50900268554688,
+          1184.5
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3154",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2790,
+      "triangles": 1300,
+      "errorMm": 0.32378682494163513,
+      "boundsMm": [
+        [
+          -33.36790084838867,
+          -84.05780029296875,
+          1099.77001953125
+        ],
+        [
+          32.245201110839844,
+          -7.822500228881836,
+          1157.1199951171875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3155",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2674,
+      "triangles": 1300,
+      "errorMm": 0.2998521327972412,
+      "boundsMm": [
+        [
+          -26.655099868774414,
+          -92.53240203857422,
+          1075.800048828125
+        ],
+        [
+          25.55929946899414,
+          -13.050000190734863,
+          1129.27001953125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3156",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2772,
+      "triangles": 1300,
+      "errorMm": 0.33543485403060913,
+      "boundsMm": [
+        [
+          -22.263399124145508,
+          -101.29399871826172,
+          1049.9599609375
+        ],
+        [
+          21.054800033569336,
+          -22.56089973449707,
+          1101.5899658203125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3157",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2972,
+      "triangles": 1300,
+      "errorMm": 0.3837941884994507,
+      "boundsMm": [
+        [
+          -35.7047004699707,
+          -109.4800033569336,
+          1015.3200073242188
+        ],
+        [
+          34.46139907836914,
+          -29.222400665283203,
+          1071.97998046875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3158",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1700,
+      "triangles": 1300,
+      "errorMm": 0.17350143194198608,
+      "boundsMm": [
+        [
+          -37.24959945678711,
+          -86.87190246582031,
+          1347.31005859375
+        ],
+        [
+          35.91619873046875,
+          -17.086700439453125,
+          1376.9000244140625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3159",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3214,
+      "triangles": 1300,
+      "errorMm": 0.41520586609840393,
+      "boundsMm": [
+        [
+          -40.35089874267578,
+          -114.72000122070312,
+          992.4450073242188
+        ],
+        [
+          39.06079864501953,
+          -34.34880065917969,
+          1039.760009765625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3160",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1938,
+      "triangles": 1300,
+      "errorMm": 0.20454056560993195,
+      "boundsMm": [
+        [
+          -35.92210006713867,
+          -82.56379699707031,
+          1326.6099853515625
+        ],
+        [
+          34.578399658203125,
+          -12.120499610900879,
+          1360.3599853515625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3161",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2030,
+      "triangles": 1300,
+      "errorMm": 0.22080320119857788,
+      "boundsMm": [
+        [
+          -29.829200744628906,
+          -87.81320190429688,
+          1417.030029296875
+        ],
+        [
+          28.5393009185791,
+          -38.13309860229492,
+          1445.739990234375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3162",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3272,
+      "triangles": 1300,
+      "errorMm": 0.4019348919391632,
+      "boundsMm": [
+        [
+          -40.09230041503906,
+          -115.35299682617188,
+          967.7360229492188
+        ],
+        [
+          38.583900451660156,
+          -29.605499267578125,
+          1009.72998046875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3163",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2038,
+      "triangles": 1300,
+      "errorMm": 0.24936260282993317,
+      "boundsMm": [
+        [
+          -32.96609878540039,
+          -76.56269836425781,
+          1302.3399658203125
+        ],
+        [
+          31.836700439453125,
+          -1.3601100444793701,
+          1341.77001953125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3164",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2410,
+      "triangles": 1300,
+      "errorMm": 0.2298523485660553,
+      "boundsMm": [
+        [
+          -27.753400802612305,
+          -89.10810089111328,
+          1404.5999755859375
+        ],
+        [
+          26.344499588012695,
+          -40.693599700927734,
+          1432.1400146484375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3165",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3512,
+      "triangles": 1300,
+      "errorMm": 0.42689836025238037,
+      "boundsMm": [
+        [
+          -42.522499084472656,
+          -110.40499877929688,
+          938.6640014648438
+        ],
+        [
+          41.415401458740234,
+          -26.156200408935547,
+          983.4000244140625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3166",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2066,
+      "triangles": 1300,
+      "errorMm": 0.2252749353647232,
+      "boundsMm": [
+        [
+          -35.461700439453125,
+          -69.60489654541016,
+          1277.8399658203125
+        ],
+        [
+          34.28200149536133,
+          -0.234266996383667,
+          1321.4100341796875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3167",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2196,
+      "triangles": 1300,
+      "errorMm": 0.24695824086666107,
+      "boundsMm": [
+        [
+          -29.697799682617188,
+          -90.77259826660156,
+          1393.7900390625
+        ],
+        [
+          28.32819938659668,
+          -36.08250045776367,
+          1417.989990234375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3168",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3892,
+      "triangles": 1300,
+      "errorMm": 0.4472712576389313,
+      "boundsMm": [
+        [
+          -51.000701904296875,
+          -99.05819702148438,
+          904.6010131835938
+        ],
+        [
+          49.57360076904297,
+          -18.2450008392334,
+          954.8330078125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3169",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2280,
+      "triangles": 1300,
+      "errorMm": 0.23495247960090637,
+      "boundsMm": [
+        [
+          -36.1515007019043,
+          -65.96790313720703,
+          1239.77001953125
+        ],
+        [
+          34.88970184326172,
+          0.018549900501966476,
+          1297.27001953125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3170",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2374,
+      "triangles": 1300,
+      "errorMm": 0.22831405699253082,
+      "boundsMm": [
+        [
+          -31.265199661254883,
+          -91.6709976196289,
+          1381.6300048828125
+        ],
+        [
+          29.847700119018555,
+          -29.26580047607422,
+          1404.7099609375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3171",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2248,
+      "triangles": 1300,
+      "errorMm": 0.2590474486351013,
+      "boundsMm": [
+        [
+          -36.3302001953125,
+          -65.20709991455078,
+          1209.3800048828125
+        ],
+        [
+          35.03390121459961,
+          -1.192430019378662,
+          1269.0799560546875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3172",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1820,
+      "triangles": 1300,
+      "errorMm": 0.19534607231616974,
+      "boundsMm": [
+        [
+          -33.22930145263672,
+          -90.03189849853516,
+          1364.7099609375
+        ],
+        [
+          31.93160057067871,
+          -21.266399383544922,
+          1391.8399658203125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3173",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2574,
+      "triangles": 1300,
+      "errorMm": 0.303658664226532,
+      "boundsMm": [
+        [
+          -37.11180114746094,
+          -66.97920227050781,
+          1179.3900146484375
+        ],
+        [
+          36.31700134277344,
+          -0.6714929938316345,
+          1241.800048828125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3174",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2424,
+      "triangles": 1300,
+      "errorMm": 0.29378700256347656,
+      "boundsMm": [
+        [
+          -33.659400939941406,
+          -71.94879913330078,
+          1153.75
+        ],
+        [
+          32.1526985168457,
+          -0.9317960143089294,
+          1213.050048828125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3175",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2586,
+      "triangles": 1300,
+      "errorMm": 0.3036224842071533,
+      "boundsMm": [
+        [
+          -34.394798278808594,
+          -77.65290069580078,
+          1126.72998046875
+        ],
+        [
+          32.99800109863281,
+          -6.156060218811035,
+          1184.8399658203125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3176",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2094,
+      "triangles": 1300,
+      "errorMm": 0.20770007371902466,
+      "boundsMm": [
+        [
+          -41.364601135253906,
+          -87.64420318603516,
+          1462.2099609375
+        ],
+        [
+          40.2307014465332,
+          -40.59579849243164,
+          1481.4300537109375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3177",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2288,
+      "triangles": 1300,
+      "errorMm": 0.25160372257232666,
+      "boundsMm": [
+        [
+          -25.8976993560791,
+          -86.53910064697266,
+          1433.1700439453125
+        ],
+        [
+          24.47559928894043,
+          -36.6708984375,
+          1478.219970703125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3178",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 4646,
+      "triangles": 1292,
+      "errorMm": 0.38660916686058044,
+      "boundsMm": [
+        [
+          -23.445899963378906,
+          -213.83200073242188,
+          1179.6500244140625
+        ],
+        [
+          23.620100021362305,
+          -165.24200439453125,
+          1289.6400146484375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3199",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 22276,
+      "triangles": 1300,
+      "errorMm": 0.4706680178642273,
+      "boundsMm": [
+        [
+          -21.381200790405273,
+          -167.1269989013672,
+          1497.300048828125
+        ],
+        [
+          20.12470054626465,
+          -119.9000015258789,
+          1532.3399658203125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3200",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 14510,
+      "triangles": 1402,
+      "errorMm": 0.6921067833900452,
+      "boundsMm": [
+        [
+          -63.15719985961914,
+          -177.15199279785156,
+          1520.8900146484375
+        ],
+        [
+          61.616600036621094,
+          -106.8280029296875,
+          1629.81005859375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3201",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1196,
+      "triangles": 1196,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -19.524200439453125,
+          -129,
+          1422.3699951171875
+        ],
+        [
+          18.282499313354492,
+          -94.418701171875,
+          1440.8599853515625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3202",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3712,
+      "triangles": 1300,
+      "errorMm": 0.0772264301776886,
+      "boundsMm": [
+        [
+          -13.43340015411377,
+          -87.25,
+          1441.47998046875
+        ],
+        [
+          11.65060043334961,
+          -69.24970245361328,
+          1450.93994140625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3203",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1560,
+      "triangles": 1300,
+      "errorMm": 0.05754896253347397,
+      "boundsMm": [
+        [
+          -15.493900299072266,
+          -66.73590087890625,
+          1278.030029296875
+        ],
+        [
+          14.234700202941895,
+          -37.68330001831055,
+          1291.3299560546875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3204",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1836,
+      "triangles": 1300,
+      "errorMm": 0.07718409597873688,
+      "boundsMm": [
+        [
+          -15.923399925231934,
+          -65.30249786376953,
+          1254.5
+        ],
+        [
+          14.632200241088867,
+          -33.55649948120117,
+          1265
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3205",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2564,
+      "triangles": 1300,
+      "errorMm": 0.11507567018270493,
+      "boundsMm": [
+        [
+          -17.603200912475586,
+          -66.19889831542969,
+          1227.18994140625
+        ],
+        [
+          16.35219955444336,
+          -30.611000061035156,
+          1239.1400146484375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3206",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2630,
+      "triangles": 1296,
+      "errorMm": 0.11333530396223068,
+      "boundsMm": [
+        [
+          -17.618999481201172,
+          -69.42539978027344,
+          1200.949951171875
+        ],
+        [
+          16.288700103759766,
+          -32.86690139770508,
+          1213.1800537109375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3207",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2894,
+      "triangles": 1282,
+      "errorMm": 0.12960991263389587,
+      "boundsMm": [
+        [
+          -18.385799407958984,
+          -74.18250274658203,
+          1174.719970703125
+        ],
+        [
+          17.16069984436035,
+          -38.4109992980957,
+          1189.31005859375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3208",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2940,
+      "triangles": 1292,
+      "errorMm": 0.11376883834600449,
+      "boundsMm": [
+        [
+          -19.551000595092773,
+          -79.61519622802734,
+          1147.1099853515625
+        ],
+        [
+          18.26219940185547,
+          -43.585201263427734,
+          1162.4599609375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3209",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3102,
+      "triangles": 1286,
+      "errorMm": 0.11971206963062286,
+      "boundsMm": [
+        [
+          -19.96649932861328,
+          -87.74310302734375,
+          1119.9100341796875
+        ],
+        [
+          18.669599533081055,
+          -49.68149948120117,
+          1135.31005859375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3210",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3336,
+      "triangles": 1300,
+      "errorMm": 0.12997515499591827,
+      "boundsMm": [
+        [
+          -20.77280044555664,
+          -97.01219940185547,
+          1091.6099853515625
+        ],
+        [
+          19.428600311279297,
+          -56.98910140991211,
+          1108.239990234375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3211",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3476,
+      "triangles": 1298,
+      "errorMm": 0.1456238180398941,
+      "boundsMm": [
+        [
+          -21.774599075317383,
+          -105.1259994506836,
+          1061.5
+        ],
+        [
+          20.466100692749023,
+          -65.7969970703125,
+          1078.8599853515625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3212",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3498,
+      "triangles": 1298,
+      "errorMm": 0.14671224355697632,
+      "boundsMm": [
+        [
+          -21.8356990814209,
+          -112.2750015258789,
+          1032.6099853515625
+        ],
+        [
+          20.51420021057129,
+          -74.5604019165039,
+          1048.5699462890625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3213",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 770,
+      "triangles": 770,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -11.971099853515625,
+          -88.69100189208984,
+          1426.8900146484375
+        ],
+        [
+          10.661399841308594,
+          -72.66190338134766,
+          1433.0699462890625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3214",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3406,
+      "triangles": 1300,
+      "errorMm": 0.14108112454414368,
+      "boundsMm": [
+        [
+          -22.969900131225586,
+          -115.98400115966797,
+          1001.1199951171875
+        ],
+        [
+          21.64900016784668,
+          -78.17459869384766,
+          1012.5700073242188
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3215",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3454,
+      "triangles": 1298,
+      "errorMm": 0.1566551923751831,
+      "boundsMm": [
+        [
+          -22.903900146484375,
+          -112.84500122070312,
+          963.35302734375
+        ],
+        [
+          21.654399871826172,
+          -74.57839965820312,
+          980.7069702148438
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3216",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3512,
+      "triangles": 1284,
+      "errorMm": 0.1591251939535141,
+      "boundsMm": [
+        [
+          -25.21470069885254,
+          -102.72899627685547,
+          930.7969970703125
+        ],
+        [
+          23.861000061035156,
+          -64.25499725341797,
+          953.593017578125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3217",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3498,
+      "triangles": 1300,
+      "errorMm": 0.13053403794765472,
+      "boundsMm": [
+        [
+          -24.354999542236328,
+          -91.07849884033203,
+          894.8259887695312
+        ],
+        [
+          22.97800064086914,
+          -53.94599914550781,
+          923.77099609375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3218",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 926,
+      "triangles": 926,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -13.390199661254883,
+          -91.28350067138672,
+          1408.7099609375
+        ],
+        [
+          12.067299842834473,
+          -74.21520233154297,
+          1419.3299560546875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3219",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 956,
+      "triangles": 956,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -14.809599876403809,
+          -91.97979736328125,
+          1392.5699462890625
+        ],
+        [
+          13.479000091552734,
+          -75.52140045166016,
+          1403.3299560546875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3220",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 892,
+      "triangles": 892,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -14.826000213623047,
+          -90.30120086669922,
+          1377.1800537109375
+        ],
+        [
+          13.354999542236328,
+          -73.52290344238281,
+          1386.75
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3221",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1092,
+      "triangles": 1092,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -16.331199645996094,
+          -87.61229705810547,
+          1360
+        ],
+        [
+          14.939000129699707,
+          -69.77529907226562,
+          1371.6700439453125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3222",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1232,
+      "triangles": 1232,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -17.06399917602539,
+          -83.78189849853516,
+          1341.9000244140625
+        ],
+        [
+          15.535799980163574,
+          -63.90869903564453,
+          1354.75
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3223",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1374,
+      "triangles": 1300,
+      "errorMm": 0.0397212915122509,
+      "boundsMm": [
+        [
+          -16.608400344848633,
+          -78.26619720458984,
+          1320.739990234375
+        ],
+        [
+          15.304699897766113,
+          -55.354400634765625,
+          1335.6199951171875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3224",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1474,
+      "triangles": 1300,
+      "errorMm": 0.0664057582616806,
+      "boundsMm": [
+        [
+          -15.54419994354248,
+          -71.5833969116211,
+          1299.72998046875
+        ],
+        [
+          14.206199645996094,
+          -45.689701080322266,
+          1314.4000244140625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3225",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 6826,
+      "triangles": 1300,
+      "errorMm": 0.16223923861980438,
+      "boundsMm": [
+        [
+          15.562299728393555,
+          -117.67400360107422,
+          1022.9600219726562
+        ],
+        [
+          122.3489990234375,
+          -11.366600036621094,
+          1158.8900146484375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3226",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 4866,
+      "triangles": 1300,
+      "errorMm": 0.13277612626552582,
+      "boundsMm": [
+        [
+          16.350000381469727,
+          -95.97940063476562,
+          1008.0800170898438
+        ],
+        [
+          109.98799896240234,
+          -17.967500686645508,
+          1121.719970703125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3227",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2818,
+      "triangles": 1300,
+      "errorMm": 0.09304425865411758,
+      "boundsMm": [
+        [
+          16.890300750732422,
+          -66.0698013305664,
+          1011.3300170898438
+        ],
+        [
+          85.22109985351562,
+          -28.01569938659668,
+          1089.1600341796875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3228",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3276,
+      "triangles": 1300,
+      "errorMm": 0.10677870362997055,
+      "boundsMm": [
+        [
+          13.8326997756958,
+          -130.4199981689453,
+          1310.0699462890625
+        ],
+        [
+          68.44609832763672,
+          -64.44830322265625,
+          1370.43994140625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3229",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 5594,
+      "triangles": 1300,
+      "errorMm": 0.15303418040275574,
+      "boundsMm": [
+        [
+          14.835000038146973,
+          -167.1269989013672,
+          1273.530029296875
+        ],
+        [
+          95.63939666748047,
+          -50.64680099487305,
+          1358.989990234375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3230",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 7254,
+      "triangles": 1300,
+      "errorMm": 0.183612659573555,
+      "boundsMm": [
+        [
+          12.790800094604492,
+          -179.24000549316406,
+          1243.8900146484375
+        ],
+        [
+          107.52100372314453,
+          -36.93199920654297,
+          1335.969970703125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3231",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 8850,
+      "triangles": 1300,
+      "errorMm": 0.1963672786951065,
+      "boundsMm": [
+        [
+          12.92590045928955,
+          -192.19500732421875,
+          1211.1600341796875
+        ],
+        [
+          116.24299621582031,
+          -23.260799407958984,
+          1315.3199462890625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3232",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 9710,
+      "triangles": 1300,
+      "errorMm": 0.201506108045578,
+      "boundsMm": [
+        [
+          14.004500389099121,
+          -197.5500030517578,
+          1172.199951171875
+        ],
+        [
+          125.73699951171875,
+          -12.785599708557129,
+          1291.31005859375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3233",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 10264,
+      "triangles": 1300,
+      "errorMm": 0.2111227661371231,
+      "boundsMm": [
+        [
+          12.828300476074219,
+          -193.468994140625,
+          1137.97998046875
+        ],
+        [
+          133.01300048828125,
+          -3.7180800437927246,
+          1266.8299560546875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3234",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 10032,
+      "triangles": 1300,
+      "errorMm": 0.20963257551193237,
+      "boundsMm": [
+        [
+          12.491399765014648,
+          -180.1909942626953,
+          1105.2099609375
+        ],
+        [
+          135.75900268554688,
+          -4.497950077056885,
+          1240.22998046875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3235",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 8336,
+      "triangles": 1300,
+      "errorMm": 0.1869540959596634,
+      "boundsMm": [
+        [
+          12.416399955749512,
+          -162.6699981689453,
+          1074.7099609375
+        ],
+        [
+          131.58900451660156,
+          -4.612939834594727,
+          1211.27001953125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3236",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 7576,
+      "triangles": 1300,
+      "errorMm": 0.18008847534656525,
+      "boundsMm": [
+        [
+          14.625699996948242,
+          -135.58299255371094,
+          1050.1500244140625
+        ],
+        [
+          127.78299713134766,
+          -7.532249927520752,
+          1185.3299560546875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3237",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1176,
+      "triangles": 1176,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          8.378729820251465,
+          -147.0780029296875,
+          1308.530029296875
+        ],
+        [
+          143.94200134277344,
+          -54.38750076293945,
+          1355.1800537109375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3239",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 642,
+      "triangles": 642,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          19.49519920349121,
+          -150.81199645996094,
+          1296.8699951171875
+        ],
+        [
+          56.1953010559082,
+          -122.3239974975586,
+          1320.25
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3242",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 588,
+      "triangles": 588,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          10.202500343322754,
+          -178.2449951171875,
+          1270.1700439453125
+        ],
+        [
+          48.05730056762695,
+          -157.7480010986328,
+          1288.010009765625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3245",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 604,
+      "triangles": 604,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          13.094499588012695,
+          -190.07400512695312,
+          1242.4000244140625
+        ],
+        [
+          50.722599029541016,
+          -171.43800354003906,
+          1259.989990234375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3248",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 658,
+      "triangles": 658,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          14.3016996383667,
+          -198.57699584960938,
+          1211.0799560546875
+        ],
+        [
+          59.776798248291016,
+          -184.3260040283203,
+          1235.5699462890625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3251",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1086,
+      "triangles": 1086,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          17.715299606323242,
+          -209.03799438476562,
+          1171.6099853515625
+        ],
+        [
+          82.03359985351562,
+          -189.3249969482422,
+          1215.239990234375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3254",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1498,
+      "triangles": 1300,
+      "errorMm": 0.05979432165622711,
+      "boundsMm": [
+        [
+          13.862199783325195,
+          -212.16099548339844,
+          1137.5799560546875
+        ],
+        [
+          93.00140380859375,
+          -185.1719970703125,
+          1197.280029296875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3255",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2314,
+      "triangles": 1300,
+      "errorMm": 0.12671086192131042,
+      "boundsMm": [
+        [
+          3.3289599418640137,
+          -213.19000244140625,
+          1102.5799560546875
+        ],
+        [
+          108.45700073242188,
+          -170.9040069580078,
+          1186.3900146484375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3256",
+      "sourceConcept": "FMA24498",
+      "sourceName": "left calcaneus",
+      "sourceTriangles": 1288,
+      "triangles": 1288,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          45.0099983215332,
+          -94.14179992675781,
+          -68.41719818115234
+        ],
+        [
+          100.76799774169922,
+          -24.20680046081543,
+          -19.071199417114258
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3259",
+      "sourceConcept": "FMA24475",
+      "sourceName": "left femur",
+      "sourceTriangles": 3204,
+      "triangles": 1300,
+      "errorMm": 0.6634612083435059,
+      "boundsMm": [
+        [
+          32.270599365234375,
+          -112.2760009765625,
+          368.0559997558594
+        ],
+        [
+          150.23699951171875,
+          -49.482200622558594,
+          834.0040283203125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3260",
+      "sourceConcept": "FMA24481",
+      "sourceName": "left fibula",
+      "sourceTriangles": 1124,
+      "triangles": 1124,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          84.52899932861328,
+          -78.11900329589844,
+          -25.19059944152832
+        ],
+        [
+          120.10800170898438,
+          -48.534000396728516,
+          359.1310119628906
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3262",
+      "sourceConcept": "FMA23131",
+      "sourceName": "left humerus",
+      "sourceTriangles": 3844,
+      "triangles": 1300,
+      "errorMm": 0.47380104660987854,
+      "boundsMm": [
+        [
+          140.072998046875,
+          -100.22899627685547,
+          1029.3599853515625
+        ],
+        [
+          240.75900268554688,
+          -51.148799896240234,
+          1336.52001953125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3263",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 738,
+      "triangles": 738,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          4.591209888458252,
+          -169.47999572753906,
+          1482.6600341796875
+        ],
+        [
+          15.939900398254395,
+          -133.9510040283203,
+          1498.050048828125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3265",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 640,
+      "triangles": 640,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          7.319439888000488,
+          -164.73199462890625,
+          1497.8699951171875
+        ],
+        [
+          17.931100845336914,
+          -150.76400756835938,
+          1526.8800048828125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3269",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 5198,
+      "triangles": 1296,
+      "errorMm": 0.44666117429733276,
+      "boundsMm": [
+        [
+          -3.020159959793091,
+          -182.8800048828125,
+          1464.0699462890625
+        ],
+        [
+          45.79520034790039,
+          -126.81400299072266,
+          1533.2900390625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3272",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 438,
+      "triangles": 438,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -2.5224199295043945,
+          -189.4669952392578,
+          1501.8499755859375
+        ],
+        [
+          7.199930191040039,
+          -169.2899932861328,
+          1533.489990234375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3273",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1938,
+      "triangles": 1300,
+      "errorMm": 0.1395883411169052,
+      "boundsMm": [
+        [
+          -1.543239951133728,
+          -149.96200561523438,
+          1470.1600341796875
+        ],
+        [
+          27.45840072631836,
+          -103.33000183105469,
+          1513.3699951171875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3274",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 13210,
+      "triangles": 1300,
+      "errorMm": 0.6239134073257446,
+      "boundsMm": [
+        [
+          -7.593939781188965,
+          -131.2310028076172,
+          1517.9200439453125
+        ],
+        [
+          74.85649871826172,
+          14.82960033416748,
+          1635.800048828125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3275",
+      "sourceConcept": "FMA24487",
+      "sourceName": "left patella",
+      "sourceTriangles": 310,
+      "triangles": 310,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          60.592498779296875,
+          -122.7509994506836,
+          361.49700927734375
+        ],
+        [
+          102.2239990234375,
+          -100.9010009765625,
+          400.76300048828125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3277",
+      "sourceConcept": "FMA23465",
+      "sourceName": "left radius",
+      "sourceTriangles": 632,
+      "triangles": 632,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          219.83599853515625,
+          -127.25199890136719,
+          806.1630249023438
+        ],
+        [
+          279.14300537109375,
+          -61.46929931640625,
+          1035.010009765625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3279",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 28106,
+      "triangles": 1300,
+      "errorMm": 0.4206959903240204,
+      "boundsMm": [
+        [
+          57.1078987121582,
+          -102.8219985961914,
+          1184.06005859375
+        ],
+        [
+          166.4239959716797,
+          5.050360202789307,
+          1349.8599853515625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3280",
+      "sourceConcept": "FMA24483",
+      "sourceName": "left talus",
+      "sourceTriangles": 1356,
+      "triangles": 1300,
+      "errorMm": 0.0559692308306694,
+      "boundsMm": [
+        [
+          49.635398864746094,
+          -105.677001953125,
+          -31.305599212646484
+        ],
+        [
+          90.17839813232422,
+          -48.81399917602539,
+          3.0981099605560303
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3281",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 4936,
+      "triangles": 1300,
+      "errorMm": 0.4494878053665161,
+      "boundsMm": [
+        [
+          11.624199867248535,
+          -133.56700134277344,
+          1475.68994140625
+        ],
+        [
+          72.51210021972656,
+          -35.10100173950195,
+          1551.4599609375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3282",
+      "sourceConcept": "FMA24478",
+      "sourceName": "left tibia",
+      "sourceTriangles": 1692,
+      "triangles": 1300,
+      "errorMm": 0.32059988379478455,
+      "boundsMm": [
+        [
+          35.03419876098633,
+          -114.51499938964844,
+          -6.058969974517822
+        ],
+        [
+          109.45500183105469,
+          -51.98210144042969,
+          373.86199951171875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3286",
+      "sourceConcept": "FMA23468",
+      "sourceName": "left ulna",
+      "sourceTriangles": 824,
+      "triangles": 824,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          196.89199829101562,
+          -123.27899932861328,
+          805.0159912109375
+        ],
+        [
+          247.1199951171875,
+          -44.55229949951172,
+          1052.469970703125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3287",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1434,
+      "triangles": 1300,
+      "errorMm": 0.061136044561862946,
+      "boundsMm": [
+        [
+          31.893299102783203,
+          -161.4320068359375,
+          1480.6199951171875
+        ],
+        [
+          63.24440002441406,
+          -121.74299621582031,
+          1536.739990234375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3288",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2332,
+      "triangles": 1300,
+      "errorMm": 0.6658425331115723,
+      "boundsMm": [
+        [
+          2.750309944152832,
+          -138.84300231933594,
+          751.9509887695312
+        ],
+        [
+          144.50900268554688,
+          -1.3149399757385254,
+          957.8150024414062
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3289",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 5576,
+      "triangles": 1300,
+      "errorMm": 0.37341612577438354,
+      "boundsMm": [
+        [
+          -53.56159973144531,
+          -173.76600646972656,
+          1421.6500244140625
+        ],
+        [
+          52.31449890136719,
+          -89.85369873046875,
+          1506.0999755859375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3290",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2546,
+      "triangles": 1300,
+      "errorMm": 0.18033069372177124,
+      "boundsMm": [
+        [
+          -27.44969940185547,
+          -178.58799743652344,
+          1280.27001953125
+        ],
+        [
+          27.44969940185547,
+          -130.82899475097656,
+          1325.25
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3309",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 12450,
+      "triangles": 1326,
+      "errorMm": 0.6984602808952332,
+      "boundsMm": [
+        [
+          -61.885501861572266,
+          -100.95899963378906,
+          1477.77001953125
+        ],
+        [
+          60.705299377441406,
+          17.92140007019043,
+          1584.449951171875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3330",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 6820,
+      "triangles": 1300,
+      "errorMm": 0.16554896533489227,
+      "boundsMm": [
+        [
+          -123.61699676513672,
+          -117.62699890136719,
+          1023
+        ],
+        [
+          -16.872900009155273,
+          -11.411600112915039,
+          1158.8800048828125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3331",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 4866,
+      "triangles": 1300,
+      "errorMm": 0.1357552409172058,
+      "boundsMm": [
+        [
+          -111.28700256347656,
+          -96.01830291748047,
+          1008.1099853515625
+        ],
+        [
+          -17.634599685668945,
+          -17.961999893188477,
+          1121.7099609375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3332",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2818,
+      "triangles": 1300,
+      "errorMm": 0.09652416408061981,
+      "boundsMm": [
+        [
+          -86.533203125,
+          -66.09729766845703,
+          1011.3900146484375
+        ],
+        [
+          -18.212499618530273,
+          -28.013500213623047,
+          1089.1500244140625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3333",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 676,
+      "triangles": 676,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -56.187400817871094,
+          -150.7570037841797,
+          1296.9100341796875
+        ],
+        [
+          -19.512100219726562,
+          -122.1709976196289,
+          1320.219970703125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3334",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 3276,
+      "triangles": 1300,
+      "errorMm": 0.10914179682731628,
+      "boundsMm": [
+        [
+          -69.75869750976562,
+          -130.4239959716797,
+          1310.0699462890625
+        ],
+        [
+          -15.110899925231934,
+          -64.4384994506836,
+          1370.47998046875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3335",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 658,
+      "triangles": 658,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -48.1870002746582,
+          -178.26100158691406,
+          1270.1199951171875
+        ],
+        [
+          -10.244600296020508,
+          -157.7449951171875,
+          1288.02001953125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3336",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 5594,
+      "triangles": 1300,
+      "errorMm": 0.15817977488040924,
+      "boundsMm": [
+        [
+          -96.95690155029297,
+          -167.15699768066406,
+          1273.550048828125
+        ],
+        [
+          -16.06279945373535,
+          -50.68320083618164,
+          1359.030029296875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3337",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 652,
+      "triangles": 652,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -50.72420120239258,
+          -190.10800170898438,
+          1242.3800048828125
+        ],
+        [
+          -13.050999641418457,
+          -171.42100524902344,
+          1259.97998046875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3338",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 7254,
+      "triangles": 1300,
+      "errorMm": 0.18395523726940155,
+      "boundsMm": [
+        [
+          -108.9469985961914,
+          -179.24400329589844,
+          1243.8199462890625
+        ],
+        [
+          -14.084199905395508,
+          -36.897098541259766,
+          1335.969970703125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3339",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 694,
+      "triangles": 694,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -59.90679931640625,
+          -198.58700561523438,
+          1211.0999755859375
+        ],
+        [
+          -14.311100006103516,
+          -184.20399475097656,
+          1235.56005859375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3340",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 8832,
+      "triangles": 1300,
+      "errorMm": 0.18874312937259674,
+      "boundsMm": [
+        [
+          -117.53500366210938,
+          -192.18600463867188,
+          1211.1400146484375
+        ],
+        [
+          -15.053000450134277,
+          -23.25189971923828,
+          1315.239990234375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3341",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1168,
+      "triangles": 1168,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -82.16580200195312,
+          -209.03599548339844,
+          1171.6099853515625
+        ],
+        [
+          -17.699600219726562,
+          -189.3159942626953,
+          1215.25
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3342",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 9710,
+      "triangles": 1300,
+      "errorMm": 0.20133425295352936,
+      "boundsMm": [
+        [
+          -127.06999969482422,
+          -197.61300659179688,
+          1172.1700439453125
+        ],
+        [
+          -15.326299667358398,
+          -12.772899627685547,
+          1291.300048828125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3343",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1546,
+      "triangles": 1300,
+      "errorMm": 0.06586173921823502,
+      "boundsMm": [
+        [
+          -93.21949768066406,
+          -212.18699645996094,
+          1137.56005859375
+        ],
+        [
+          -13.865500450134277,
+          -184.9739990234375,
+          1197.25
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3344",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 10246,
+      "triangles": 1300,
+      "errorMm": 0.20559117197990417,
+      "boundsMm": [
+        [
+          -134.2899932861328,
+          -193.38600158691406,
+          1137.9300537109375
+        ],
+        [
+          -14.902199745178223,
+          -3.6414101123809814,
+          1265.6500244140625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3345",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 2450,
+      "triangles": 1300,
+      "errorMm": 0.13194821774959564,
+      "boundsMm": [
+        [
+          -109.90899658203125,
+          -213.17599487304688,
+          1102.5799560546875
+        ],
+        [
+          -4.507629871368408,
+          -170.77499389648438,
+          1186.449951171875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3346",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 10032,
+      "triangles": 1300,
+      "errorMm": 0.21013499796390533,
+      "boundsMm": [
+        [
+          -137.02499389648438,
+          -180.2030029296875,
+          1105.239990234375
+        ],
+        [
+          -13.68970012664795,
+          -4.486909866333008,
+          1240.22998046875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3347",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 8336,
+      "triangles": 1300,
+      "errorMm": 0.18246141076087952,
+      "boundsMm": [
+        [
+          -132.80999755859375,
+          -162.66099548339844,
+          1074.6800537109375
+        ],
+        [
+          -13.708200454711914,
+          -4.564489841461182,
+          1211.31005859375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3348",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 7576,
+      "triangles": 1300,
+      "errorMm": 0.18079638481140137,
+      "boundsMm": [
+        [
+          -129.09800720214844,
+          -135.6320037841797,
+          1050.1300048828125
+        ],
+        [
+          -15.978300094604492,
+          -7.565450191497803,
+          1185.2900390625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3349",
+      "sourceConcept": "FMA23464",
+      "sourceName": "right radius",
+      "sourceTriangles": 672,
+      "triangles": 672,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -279.5350036621094,
+          -126.90799713134766,
+          805.8350219726562
+        ],
+        [
+          -219.83299255371094,
+          -61.10260009765625,
+          1035.050048828125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3360",
+      "sourceConcept": "FMA24497",
+      "sourceName": "right calcaneus",
+      "sourceTriangles": 1262,
+      "triangles": 1262,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -100.78099822998047,
+          -94.14849853515625,
+          -68.4906997680664
+        ],
+        [
+          -44.87580108642578,
+          -24.00510025024414,
+          -19.154699325561523
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3362",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1146,
+      "triangles": 1146,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -145.27699279785156,
+          -146.947998046875,
+          1308.6199951171875
+        ],
+        [
+          -9.661649703979492,
+          -54.412498474121094,
+          1355.43994140625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3365",
+      "sourceConcept": "FMA24474",
+      "sourceName": "right femur",
+      "sourceTriangles": 3102,
+      "triangles": 1300,
+      "errorMm": 0.6769192814826965,
+      "boundsMm": [
+        [
+          -149.96400451660156,
+          -111.93900299072266,
+          368.1499938964844
+        ],
+        [
+          -31.89430046081543,
+          -49.53020095825195,
+          834.1370239257812
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3366",
+      "sourceConcept": "FMA24480",
+      "sourceName": "right fibula",
+      "sourceTriangles": 1142,
+      "triangles": 1142,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -120.16500091552734,
+          -78.1688003540039,
+          -25.27989959716797
+        ],
+        [
+          -84.34449768066406,
+          -48.48740005493164,
+          359.1499938964844
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3368",
+      "sourceConcept": "FMA23130",
+      "sourceName": "right humerus",
+      "sourceTriangles": 3784,
+      "triangles": 1300,
+      "errorMm": 0.4848862290382385,
+      "boundsMm": [
+        [
+          -240.74400329589844,
+          -100.21900177001953,
+          1029.4599609375
+        ],
+        [
+          -140.15199279785156,
+          -51.155399322509766,
+          1336.5400390625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3369",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 714,
+      "triangles": 714,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -16.532100677490234,
+          -166.32699584960938,
+          1478.52001953125
+        ],
+        [
+          -6.688169956207275,
+          -129.96099853515625,
+          1498.47998046875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3371",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 702,
+      "triangles": 702,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -18.041900634765625,
+          -165.50999450683594,
+          1501.8800048828125
+        ],
+        [
+          -7.4864702224731445,
+          -150.94700622558594,
+          1527.3499755859375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3375",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 5324,
+      "triangles": 1300,
+      "errorMm": 0.46899211406707764,
+      "boundsMm": [
+        [
+          -47.55500030517578,
+          -183.9459991455078,
+          1464.1099853515625
+        ],
+        [
+          -0.25105398893356323,
+          -129.37399291992188,
+          1533.239990234375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3378",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 416,
+      "triangles": 416,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -9.148710250854492,
+          -190.83299255371094,
+          1501.1700439453125
+        ],
+        [
+          -0.7414109706878662,
+          -169.5850067138672,
+          1533.18994140625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3379",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1736,
+      "triangles": 1300,
+      "errorMm": 0.12216798216104507,
+      "boundsMm": [
+        [
+          -28.810400009155273,
+          -149.90699768066406,
+          1470.449951171875
+        ],
+        [
+          0.14722099900245667,
+          -103.31300354003906,
+          1513.3399658203125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3380",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 13002,
+      "triangles": 1300,
+      "errorMm": 0.6208319664001465,
+      "boundsMm": [
+        [
+          -76.18049621582031,
+          -127.83100128173828,
+          1517.8800048828125
+        ],
+        [
+          4.776279926300049,
+          14.602100372314453,
+          1636.1700439453125
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3381",
+      "sourceConcept": "FMA24486",
+      "sourceName": "right patella",
+      "sourceTriangles": 306,
+      "triangles": 306,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -102.28800201416016,
+          -122.72699737548828,
+          361.4859924316406
+        ],
+        [
+          -60.62080001831055,
+          -100.99199676513672,
+          400.7959899902344
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3384",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 26172,
+      "triangles": 1300,
+      "errorMm": 0.4208848774433136,
+      "boundsMm": [
+        [
+          -166.42999267578125,
+          -102.73500061035156,
+          1183.97998046875
+        ],
+        [
+          -57.227298736572266,
+          5.024250030517578,
+          1349.7900390625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3385",
+      "sourceConcept": "FMA24482",
+      "sourceName": "right talus",
+      "sourceTriangles": 1380,
+      "triangles": 1300,
+      "errorMm": 0.056088466197252274,
+      "boundsMm": [
+        [
+          -90.11360168457031,
+          -105.56900024414062,
+          -31.156099319458008
+        ],
+        [
+          -49.62730026245117,
+          -48.75400161743164,
+          3.1109299659729004
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3386",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 4928,
+      "triangles": 1300,
+      "errorMm": 0.47108837962150574,
+      "boundsMm": [
+        [
+          -73.84549713134766,
+          -133.73599243164062,
+          1475.780029296875
+        ],
+        [
+          -12.695099830627441,
+          -35.30870056152344,
+          1551.489990234375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3387",
+      "sourceConcept": "FMA24477",
+      "sourceName": "right tibia",
+      "sourceTriangles": 1664,
+      "triangles": 1300,
+      "errorMm": 0.32726842164993286,
+      "boundsMm": [
+        [
+          -109.35299682617188,
+          -114.83499908447266,
+          -6.0371599197387695
+        ],
+        [
+          -35.215999603271484,
+          -52.072898864746094,
+          373.9200134277344
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3391",
+      "sourceConcept": "FMA23467",
+      "sourceName": "right ulna",
+      "sourceTriangles": 834,
+      "triangles": 834,
+      "errorMm": 0,
+      "boundsMm": [
+        [
+          -247.1790008544922,
+          -123.49400329589844,
+          805.1729736328125
+        ],
+        [
+          -196.88099670410156,
+          -44.799198150634766,
+          1052.449951171875
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3392",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 1556,
+      "triangles": 1300,
+      "errorMm": 0.08421437442302704,
+      "boundsMm": [
+        [
+          -64.5779037475586,
+          -161.4530029296875,
+          1480.6400146484375
+        ],
+        [
+          -33.23460006713867,
+          -121.77400207519531,
+          1536.6400146484375
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3393",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 9922,
+      "triangles": 1740,
+      "errorMm": 0.6932770013809204,
+      "boundsMm": [
+        [
+          -59.48540115356445,
+          -81.34420013427734,
+          783.302001953125
+        ],
+        [
+          58.16299819946289,
+          7.027530193328857,
+          927.2000122070312
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3394",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 8154,
+      "triangles": 1300,
+      "errorMm": 0.6950417757034302,
+      "boundsMm": [
+        [
+          -56.10850143432617,
+          -144.85800170898438,
+          1478.989990234375
+        ],
+        [
+          54.957401275634766,
+          -90.4126968383789,
+          1548.43994140625
+        ]
+      ]
+    },
+    {
+      "fjId": "FJ3395",
+      "sourceConcept": "FMA23876",
+      "sourceName": "skeleton (in vivo)",
+      "sourceTriangles": 7218,
+      "triangles": 1300,
+      "errorMm": 0.09477878361940384,
+      "boundsMm": [
+        [
+          -6.111219882965088,
+          -165.76300048828125,
+          1474.6500244140625
+        ],
+        [
+          4.811039924621582,
+          -110.74700164794922,
+          1518.1099853515625
+        ]
+      ]
+    }
+  ]
+}

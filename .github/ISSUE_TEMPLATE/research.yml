@@ -1,0 +1,27 @@
+name: Étude ou correction scientifique
+description: Proposer une expérience reproductible ou documenter une divergence anatomique.
+body:
+  - type: markdown
+    attributes:
+      value: "Les signalements sont publics. Retirez toute donnée personnelle ou de santé."
+  - type: textarea
+    id: question
+    attributes:
+      label: Question ou divergence observée
+      description: Précisez la version et, si pertinent, le corps et les identifiants des structures.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Protocole et comparateur
+      description: Étapes, paramètres, mesure, témoin ou référence de comparaison.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sources, critères de réussite et limites
+      description: Indiquez les DOI ou liens, les résultats disponibles et les points à faire vérifier.
+    validations:
+      required: true

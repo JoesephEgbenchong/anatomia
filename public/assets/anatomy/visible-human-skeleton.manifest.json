@@ -1,0 +1,2355 @@
+{
+  "source": {
+    "authors": "Hamid Alavi and Malte Asseln",
+    "title": "Visible Human Full-Skeleton 3D Bone Models",
+    "doi": "10.57967/hf/10464",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models",
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "license": "CC-BY-4.0",
+    "upstreamDoi": "10.1038/s41597-022-01905-2"
+  },
+  "changes": [
+    "Binary STL to indexed GLB",
+    "Vertex welding at 0.0001 mm",
+    "Meshopt simplification with a 0.6 mm target error and locked borders",
+    "Recomputed normals"
+  ],
+  "coordinates": {
+    "units": "mm",
+    "up": "+Z",
+    "anterior": "-Y",
+    "subjectLeft": "+X"
+  },
+  "models": {
+    "male": {
+      "file": "visible-human-skeleton-male.glb",
+      "sourceId": "01_Male",
+      "age": 39,
+      "heightCm": 180,
+      "weightKg": 90,
+      "count": 142,
+      "bytes": 6018316,
+      "sha256": "be4c2c5d3b5286be177727881b1dfb71d3861758754553332b59c4403712cb2f",
+      "boundsMm": [
+        [
+          7.788959503173828,
+          58.09881591796875,
+          8.200936317443848
+        ],
+        [
+          486.3259582519531,
+          346.07525634765625,
+          1865.3529052734375
+        ]
+      ],
+      "triangles": 327192,
+      "bones": [
+        {
+          "id": "CALCANEUS_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "d5c031f6f1f0fec47ccaaa1a07cfbb2b5167178eedf5d03a9e28ab58182f1df2",
+          "sourceTriangles": 37620,
+          "triangles": 2908,
+          "errorMm": 0.1168
+        },
+        {
+          "id": "CUBOID_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "4b21d73057241923177f162e74fa899f2183878d8e5eacd674dae03a4e770f0c",
+          "sourceTriangles": 11000,
+          "triangles": 1572,
+          "errorMm": 0.09525
+        },
+        {
+          "id": "INTERMEDIATE_CUNEIFORM_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "c4c0a173439179edf31f303177554c5b0f0069b9f9ffbb3d88cbe0e715d96b87",
+          "sourceTriangles": 4864,
+          "triangles": 1046,
+          "errorMm": 0.07812
+        },
+        {
+          "id": "LATERAL_CUNEIFORM_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "c8439fc735d77c4b050914f2567a17c2efc7eedaf02673d7070d77f83fbac0be",
+          "sourceTriangles": 6668,
+          "triangles": 1224,
+          "errorMm": 0.08051
+        },
+        {
+          "id": "MEDIAL_CUNEIFORM_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "e4ec5526df626569ae8b82b9bcec2c8d84b310a5ae37219e87a5ef6d71ddf948",
+          "sourceTriangles": 9308,
+          "triangles": 1446,
+          "errorMm": 0.08308
+        },
+        {
+          "id": "METATARSAL_1_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "4810097881282d5d194d256df2a8140c764ed65fad0a9f4047ee5393d607974c",
+          "sourceTriangles": 15876,
+          "triangles": 1890,
+          "errorMm": 0.1031
+        },
+        {
+          "id": "METATARSAL_2_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "d6d603a3321d2fcaba9a2a8fb9f09816f0811b060f21a055e5e3367a45e16ace",
+          "sourceTriangles": 11468,
+          "triangles": 1606,
+          "errorMm": 0.105
+        },
+        {
+          "id": "METATARSAL_3_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "3dfe5f99c8703b3edc24b26ece4df322d2194ac612a9a97f2624af450988e677",
+          "sourceTriangles": 10712,
+          "triangles": 1552,
+          "errorMm": 0.1023
+        },
+        {
+          "id": "METATARSAL_4_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "c17afa641d8c3d5aa2a7cbcba0ce0d12862fb1a75340c8ae8db4d9015ca28961",
+          "sourceTriangles": 10436,
+          "triangles": 1532,
+          "errorMm": 0.09933
+        },
+        {
+          "id": "METATARSAL_5_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "5683ce2e75d235735d5dd822afc57ab31d2fc452e84c9d74827384b0620e945c",
+          "sourceTriangles": 10636,
+          "triangles": 1546,
+          "errorMm": 0.09931
+        },
+        {
+          "id": "NAVICULAR_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "10a85c7823c37fc81a715d0a2194185108f649897ed735fde6c81c4348e0193d",
+          "sourceTriangles": 10528,
+          "triangles": 1538,
+          "errorMm": 0.0923
+        },
+        {
+          "id": "PHALANGE_FOOT_1_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "f17f4711d833ffc29daa4505cdeea4037ff44e862aad336c567ea10f5e894610",
+          "sourceTriangles": 9564,
+          "triangles": 1466,
+          "errorMm": 0.1039
+        },
+        {
+          "id": "PHALANGE_FOOT_2_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "f5a7bd718b721515fb8d2b5d60a93673b881a6114c16358aa1a9a828cb1644c0",
+          "sourceTriangles": 5548,
+          "triangles": 1116,
+          "errorMm": 0.1058
+        },
+        {
+          "id": "PHALANGE_FOOT_3_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "47d74321cff7223574047560e6c7f6ebb1d76d8bbf315f052c8ac6e275ec7950",
+          "sourceTriangles": 5020,
+          "triangles": 1062,
+          "errorMm": 0.1011
+        },
+        {
+          "id": "PHALANGE_FOOT_4_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "1c8311a262719560f9e25085556dea0e1f938eecd79c0d2c65602644268755ab",
+          "sourceTriangles": 4480,
+          "triangles": 1004,
+          "errorMm": 0.09943
+        },
+        {
+          "id": "PHALANGE_FOOT_5_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "10d80ce802e5acf5dfe9c760a1ab024f560444c69deda0a3d7a2e0b957984fc4",
+          "sourceTriangles": 3660,
+          "triangles": 906,
+          "errorMm": 0.09825
+        },
+        {
+          "id": "TALUS_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "14a82c161a41c912329cc4af77f98b24ec5f29e0bc63ac314acaa51a9cc4b48f",
+          "sourceTriangles": 24772,
+          "triangles": 2360,
+          "errorMm": 0.1169
+        },
+        {
+          "id": "CALCANEUS_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "c49cd1a34d877bee9c0a70fe50e3c396bb3e019d78fd001fce13d4823588afb1",
+          "sourceTriangles": 37552,
+          "triangles": 2906,
+          "errorMm": 0.1126
+        },
+        {
+          "id": "CUBOID_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "02130047b92b5d404c0fb33acc8fbb9dca4414c6996829d0727f239f2e712852",
+          "sourceTriangles": 10848,
+          "triangles": 1562,
+          "errorMm": 0.09527
+        },
+        {
+          "id": "INTERMEDIATE_CUNEIFORM_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "872e04754d514d3366cbaab437fd2641c941fdd882278d01334ead7aa225c730",
+          "sourceTriangles": 4640,
+          "triangles": 1022,
+          "errorMm": 0.07429
+        },
+        {
+          "id": "LATERAL_CUNEIFORM_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "97b2bbadb60b0424ced950babdb67454d2538683dfe796e3dc960d6114251a12",
+          "sourceTriangles": 6492,
+          "triangles": 1208,
+          "errorMm": 0.07439
+        },
+        {
+          "id": "MEDIAL_CUNEIFORM_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "a35f3ef514c473e17c41c9541f5ecf7c426b6a8b9c6d7e51aecdbaf828deb658",
+          "sourceTriangles": 9284,
+          "triangles": 1444,
+          "errorMm": 0.07979
+        },
+        {
+          "id": "METATARSAL_1_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "863a2284c372af701e6f7cafa5186f300727e5528620c1d488138e578ba54d00",
+          "sourceTriangles": 15872,
+          "triangles": 1890,
+          "errorMm": 0.1003
+        },
+        {
+          "id": "METATARSAL_2_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "5b0e2194c30124dcf6f89514e250055cdc312547357b63255d14c914e385e118",
+          "sourceTriangles": 10604,
+          "triangles": 1544,
+          "errorMm": 0.1032
+        },
+        {
+          "id": "METATARSAL_3_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "9523028eafe68602b6dc20d7144e95dcf93265379efb42a3af93bd32ac1ed9bf",
+          "sourceTriangles": 10220,
+          "triangles": 1516,
+          "errorMm": 0.09992
+        },
+        {
+          "id": "METATARSAL_4_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "c9b2f01bcf7785524717a1db39dd345cc2c2b3cfd948e94922088d796a6245f4",
+          "sourceTriangles": 9856,
+          "triangles": 1488,
+          "errorMm": 0.09656
+        },
+        {
+          "id": "METATARSAL_5_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "6bb41c453926405ec6d07e13953654aeae2d48bb673f39b19e7bae0b1fdacd7a",
+          "sourceTriangles": 10832,
+          "triangles": 1560,
+          "errorMm": 0.08938
+        },
+        {
+          "id": "NAVICULAR_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "e2f5b3d43e52b4e3ff21e0e3935a020d0af4375ab4205c72aa0c8134dff33bc2",
+          "sourceTriangles": 9996,
+          "triangles": 1500,
+          "errorMm": 0.09105
+        },
+        {
+          "id": "PHALANGE_FOOT_1_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "6e2f533c3aae436a8f2fec9980eef4531a0c97d8c51807169e8ebc1c813eb7ab",
+          "sourceTriangles": 8088,
+          "triangles": 1348,
+          "errorMm": 0.1022
+        },
+        {
+          "id": "PHALANGE_FOOT_2_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "4b1f054b22da6e2a487a03532fb874a7ab0e895681d958c92677c9e563cb8d2f",
+          "sourceTriangles": 5204,
+          "triangles": 1082,
+          "errorMm": 0.1048
+        },
+        {
+          "id": "PHALANGE_FOOT_3_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "0b80bb21548fbb17ee56e3645eece42c0077f72d482c249dbe9d7c0fcc25bbea",
+          "sourceTriangles": 4448,
+          "triangles": 1000,
+          "errorMm": 0.1045
+        },
+        {
+          "id": "PHALANGE_FOOT_4_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "69259b5a00f869da3e05d12d1bd6b523ff5c51f6da6046926326a76bcd0d8ddd",
+          "sourceTriangles": 4048,
+          "triangles": 954,
+          "errorMm": 0.09995
+        },
+        {
+          "id": "PHALANGE_FOOT_5_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "5a5b23ab641befc34f55cf066bde434eba5529cf6684c10878ed2967b21a3f0c",
+          "sourceTriangles": 3620,
+          "triangles": 902,
+          "errorMm": 0.09375
+        },
+        {
+          "id": "TALUS_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "94c4b4b16c430b06d9832b09d295810179a37880b33515d71a15c1ac7322dff3",
+          "sourceTriangles": 24408,
+          "triangles": 2342,
+          "errorMm": 0.1118
+        },
+        {
+          "id": "CAPITATE_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "65ae6c8c2e09258afe9b09ca437cc3bdf532763b2e6b74d5ebf98a4270ce5c25",
+          "sourceTriangles": 4892,
+          "triangles": 1048,
+          "errorMm": 0.08142
+        },
+        {
+          "id": "HAMATE_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "a1e2c234c3e3b6b5e98730b1aa10084a374216af0fb8c0ba07101765d6f2f2da",
+          "sourceTriangles": 4372,
+          "triangles": 992,
+          "errorMm": 0.08837
+        },
+        {
+          "id": "LUNATE_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "946154f276c122ef4c25a8d3526bd470cebcb82cf3292469bd10135f4edebc9f",
+          "sourceTriangles": 3204,
+          "triangles": 850,
+          "errorMm": 0.07623
+        },
+        {
+          "id": "METACARPAL_1_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "129996139f84f6036abc0f0620c8e9bbe091c04ef5606439eb95064602d0a03e",
+          "sourceTriangles": 7548,
+          "triangles": 1302,
+          "errorMm": 0.08842
+        },
+        {
+          "id": "METACARPAL_2_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "6ab41b0c1303a6e770e599f103af9fcc7320c62b02b3ea21624285a0e680bf85",
+          "sourceTriangles": 10332,
+          "triangles": 1524,
+          "errorMm": 0.1022
+        },
+        {
+          "id": "METACARPAL_3_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "9486e05b73fa42cfd675ba707092bf8ba91247d95616bbfda7052c233b034c9e",
+          "sourceTriangles": 10012,
+          "triangles": 1500,
+          "errorMm": 0.09951
+        },
+        {
+          "id": "METACARPAL_4_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "43dce1674409bfd1c986060c13b25a09efb6c1149f3f13ab3f31c5f919e365cf",
+          "sourceTriangles": 7152,
+          "triangles": 1268,
+          "errorMm": 0.09539
+        },
+        {
+          "id": "METACARPAL_5_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "b31206039dad93e62a38889cd0366fb4583512f5515b8841bb1c820bf601c2e3",
+          "sourceTriangles": 6200,
+          "triangles": 1180,
+          "errorMm": 0.08999
+        },
+        {
+          "id": "PHALANGE_HAND_1_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "e4243a77b00ffc791d28960f085431e043d3947b1c4d7560c6221c1c48ec981a",
+          "sourceTriangles": 6756,
+          "triangles": 1232,
+          "errorMm": 0.09902
+        },
+        {
+          "id": "PHALANGE_HAND_2_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "041ddd0ae12243bab1dc3111f9b3b433621690329101f2cd4c525e8e53309f09",
+          "sourceTriangles": 9364,
+          "triangles": 1452,
+          "errorMm": 0.1134
+        },
+        {
+          "id": "PHALANGE_HAND_3_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "52dae03b3bfd0c2884ce090a6371b455964495186af9d3f814488b391a7a5842",
+          "sourceTriangles": 11796,
+          "triangles": 1628,
+          "errorMm": 0.1213
+        },
+        {
+          "id": "PHALANGE_HAND_4_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "46f0b1845ed5516a07ef94556115601d86e50277ae5840401e8b4ce511146d7f",
+          "sourceTriangles": 10196,
+          "triangles": 1514,
+          "errorMm": 0.1201
+        },
+        {
+          "id": "PHALANGE_HAND_5_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "521e6f7dc1017edd6bbcd6336be3322337c3b9bffb9d4621ad421421734121f7",
+          "sourceTriangles": 7556,
+          "triangles": 1304,
+          "errorMm": 0.1117
+        },
+        {
+          "id": "PISIFORM_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "01c8aa3e66379c286f28cb0abcc5604f7ab9386e8a189f42df36d419ffef65c2",
+          "sourceTriangles": 1868,
+          "triangles": 850,
+          "errorMm": 0.05721
+        },
+        {
+          "id": "SCAPHOID_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "3bb2b96b7ae2309beab7207eaa9d51a17dcdd3863e7e5dfa69da9105e57a9223",
+          "sourceTriangles": 4156,
+          "triangles": 966,
+          "errorMm": 0.08272
+        },
+        {
+          "id": "TRAPEZIUM_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "c4f4c8e64417dc278e71f8d41bf5b2dc09fe044edf3f6785cd1e885f91d8d732",
+          "sourceTriangles": 3412,
+          "triangles": 876,
+          "errorMm": 0.08003
+        },
+        {
+          "id": "TRAPEZOID_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "3de9eb5b35d79741812edca14c21375b408359b1d56b586ce1daee3612c5b19a",
+          "sourceTriangles": 2396,
+          "triangles": 850,
+          "errorMm": 0.06794
+        },
+        {
+          "id": "TRIQUETRUM_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "b05b3a50fdc6a355f1455f62953585ad9a221ced1e2da877d497bcf4082e80f2",
+          "sourceTriangles": 2820,
+          "triangles": 850,
+          "errorMm": 0.06928
+        },
+        {
+          "id": "CAPITATE_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "2650e40efdcac7aa66615fe2d34bef83360be245664d11d3a45d6319363c8a77",
+          "sourceTriangles": 4892,
+          "triangles": 1048,
+          "errorMm": 0.08045
+        },
+        {
+          "id": "HAMATE_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "ccf22374f8b48f599588c89d740aeb250d18d10329e6ee5ce34fce5263292bf1",
+          "sourceTriangles": 4600,
+          "triangles": 1016,
+          "errorMm": 0.09272
+        },
+        {
+          "id": "LUNATE_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "4ea402d943fe43baf8d032f24877b6b3e514f6faab042b82e54f2a5306b9fd46",
+          "sourceTriangles": 3220,
+          "triangles": 850,
+          "errorMm": 0.07651
+        },
+        {
+          "id": "METACARPAL_1_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "112e35cd0a7515a7591eb45f3420924012008b42448972ab3487204ca71d9a99",
+          "sourceTriangles": 7752,
+          "triangles": 1320,
+          "errorMm": 0.08852
+        },
+        {
+          "id": "METACARPAL_2_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "f58f6eb4745e85799adac75aa97721670ff6d9d989b30d6fb8ffbbb36637ccc8",
+          "sourceTriangles": 10540,
+          "triangles": 1540,
+          "errorMm": 0.1066
+        },
+        {
+          "id": "METACARPAL_3_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "3b8cbdf527ca1b3efc287b8994559819bd7b70e89c8af811d2173313717832c0",
+          "sourceTriangles": 10376,
+          "triangles": 1528,
+          "errorMm": 0.1053
+        },
+        {
+          "id": "METACARPAL_4_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "82a3abd6b0d2a8e482953c3ac6e64d3d2efb86c7470ac73eeba5eda946e11467",
+          "sourceTriangles": 7424,
+          "triangles": 1292,
+          "errorMm": 0.1011
+        },
+        {
+          "id": "METACARPAL_5_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "3a37954d8a08f5f0071341b4b23552c91878e1a0dd6daac4af223ca0d76fdc83",
+          "sourceTriangles": 6520,
+          "triangles": 1210,
+          "errorMm": 0.09958
+        },
+        {
+          "id": "PHALANGE_HAND_1_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "18730d305f5bd5608f87abdf8b4089c690ad534bd9a004162c5d091d32fda0b2",
+          "sourceTriangles": 7048,
+          "triangles": 1258,
+          "errorMm": 0.1041
+        },
+        {
+          "id": "PHALANGE_HAND_2_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "f9b8e51abd480cc7a7f1d7ff4f13b7ee937d6d0d6a245e369278ab74065c3d13",
+          "sourceTriangles": 10704,
+          "triangles": 1552,
+          "errorMm": 0.1147
+        },
+        {
+          "id": "PHALANGE_HAND_3_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "b4b6bb3df6e10a56a5b5207213d64a559a93416d400bbbb4742e48b1727730be",
+          "sourceTriangles": 12028,
+          "triangles": 1644,
+          "errorMm": 0.1257
+        },
+        {
+          "id": "PHALANGE_HAND_4_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "70f41c3260c3a6dbcbb8a6aa8da1fcc3a5d91b702dec0ea09f0dfa18b12396c6",
+          "sourceTriangles": 10288,
+          "triangles": 1520,
+          "errorMm": 0.1169
+        },
+        {
+          "id": "PHALANGE_HAND_5_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "a02f2d18f1c75b8a59c1c59b0e4399d5ffc000c6910e69cfc02cb8a1cbd4c86a",
+          "sourceTriangles": 7320,
+          "triangles": 1282,
+          "errorMm": 0.1099
+        },
+        {
+          "id": "PISIFORM_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "1844bb2aba692abbacb0e456164e9e4e3516803828602552ce94f1a29d2c9609",
+          "sourceTriangles": 1788,
+          "triangles": 850,
+          "errorMm": 0.06041
+        },
+        {
+          "id": "SCAPHOID_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "d0ec9ad0e9df14356958a4d6f6c38ed2f0460830e35e006bc16b0324953a4563",
+          "sourceTriangles": 4244,
+          "triangles": 976,
+          "errorMm": 0.08486
+        },
+        {
+          "id": "TRAPEZIUM_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "21f2c94d55a692a8bae4f00aff5bac98232a211734bbf221172378242589850e",
+          "sourceTriangles": 3412,
+          "triangles": 876,
+          "errorMm": 0.07519
+        },
+        {
+          "id": "TRAPEZOID_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "ee4768262ab550cc2b3af240aa944921319a0fb3931225b72da84fd24125095d",
+          "sourceTriangles": 2176,
+          "triangles": 850,
+          "errorMm": 0.06716
+        },
+        {
+          "id": "TRIQUETRUM_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "7e6ad450ada5f027347b9e5726113941730cd981615f0cc0d183e063748ace82",
+          "sourceTriangles": 2768,
+          "triangles": 850,
+          "errorMm": 0.06995
+        },
+        {
+          "id": "FEMUR_LEFT",
+          "region": "LOWER_EXTREMITY_LEFT",
+          "sourceSha256": "b20aaef389d7548e17646ce91416bc8537d51bd6b7da22dda2fc77175f073902",
+          "sourceTriangles": 218824,
+          "triangles": 7016,
+          "errorMm": 0.1671
+        },
+        {
+          "id": "FIBULA_LEFT",
+          "region": "LOWER_EXTREMITY_LEFT",
+          "sourceSha256": "29ef584e6b747b23b23fe00f744cfa0b04087c0323c3f28d66e6ecaddb2a0041",
+          "sourceTriangles": 59108,
+          "triangles": 3646,
+          "errorMm": 0.1321
+        },
+        {
+          "id": "HIP_LEFT",
+          "region": "LOWER_EXTREMITY_LEFT",
+          "sourceSha256": "91f9995e457846aeaa1791cbcb7cc4b7d3657f5f4da677a3454fa8da2f4b5d18",
+          "sourceTriangles": 204172,
+          "triangles": 6778,
+          "errorMm": 0.1764
+        },
+        {
+          "id": "PATELLA_LEFT",
+          "region": "LOWER_EXTREMITY_LEFT",
+          "sourceSha256": "60ee654432ece9a38269d3b90a96816ee48ce39dc7bdedc2ba424e5a72ad6461",
+          "sourceTriangles": 14636,
+          "triangles": 1814,
+          "errorMm": 0.07871
+        },
+        {
+          "id": "TIBIA_LEFT",
+          "region": "LOWER_EXTREMITY_LEFT",
+          "sourceSha256": "91edad75ac19c9b6a6a6b6dd091b4b3f0203d6fad2518ec1386ecf56cea1f98e",
+          "sourceTriangles": 155956,
+          "triangles": 5924,
+          "errorMm": 0.1412
+        },
+        {
+          "id": "FEMUR_RIGHT",
+          "region": "LOWER_EXTREMITY_RIGHT",
+          "sourceSha256": "a69956bf5caa6fb04529c64e8ea507ff9ee77c0d51d1fae3de60661410d55661",
+          "sourceTriangles": 217404,
+          "triangles": 6994,
+          "errorMm": 0.1656
+        },
+        {
+          "id": "FIBULA_RIGHT",
+          "region": "LOWER_EXTREMITY_RIGHT",
+          "sourceSha256": "49212545569f7170636a7abc81a5807abf11e50c5f158e097419067ab5949f08",
+          "sourceTriangles": 57344,
+          "triangles": 3592,
+          "errorMm": 0.131
+        },
+        {
+          "id": "HIP_RIGHT",
+          "region": "LOWER_EXTREMITY_RIGHT",
+          "sourceSha256": "9f4d7253b0aad2ab861f09c963f19db5c91f74ebb0df56d2a08aade56dd2473d",
+          "sourceTriangles": 201832,
+          "triangles": 6738,
+          "errorMm": 0.1818
+        },
+        {
+          "id": "PATELLA_RIGHT",
+          "region": "LOWER_EXTREMITY_RIGHT",
+          "sourceSha256": "78bdfb420100a05b8adb7e7e856d29b2170b326265b3d9f70a9ec78510eef9ad",
+          "sourceTriangles": 14984,
+          "triangles": 1836,
+          "errorMm": 0.0783
+        },
+        {
+          "id": "TIBIA_RIGHT",
+          "region": "LOWER_EXTREMITY_RIGHT",
+          "sourceSha256": "a88be4d8cb5ca0e6b9d285af788636ba5d9f3ae96cba37575330a35a2dd4d500",
+          "sourceTriangles": 153136,
+          "triangles": 5870,
+          "errorMm": 0.1408
+        },
+        {
+          "id": "SKULL_CRANIAL_MAXILLA",
+          "region": "SKULL",
+          "sourceSha256": "cbd75bace69d687d5cddf2fb9550818614ad277c692351ed747eaca426d487c5",
+          "sourceTriangles": 599516,
+          "triangles": 11588,
+          "errorMm": 0.3729
+        },
+        {
+          "id": "SKULL_MANDIBLE",
+          "region": "SKULL",
+          "sourceSha256": "8095c784bf179f4daf4d979952840a12dfc2f150c5ae2901e2a682214e373e6f",
+          "sourceTriangles": 70072,
+          "triangles": 3970,
+          "errorMm": 0.1878
+        },
+        {
+          "id": "SACRUM",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "4116fafe69784fc314d97b14eb1ae6b5fb69c56bdc046064f0c78c2f5350fbc8",
+          "sourceTriangles": 141148,
+          "triangles": 5634,
+          "errorMm": 0.2678
+        },
+        {
+          "id": "VERTEBRA_C1",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "0f55b03c2a9159fd4807b7cdd84bc4e74df93fce3f8d15c94843990dc6c8cae5",
+          "sourceTriangles": 18952,
+          "triangles": 2064,
+          "errorMm": 0.1875
+        },
+        {
+          "id": "VERTEBRA_C2",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "360673ba138168e09d92610c845a228537ed4fef72a2346871fb838983badadc",
+          "sourceTriangles": 20364,
+          "triangles": 2140,
+          "errorMm": 0.1725
+        },
+        {
+          "id": "VERTEBRA_C3",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "f15f2a0cb536d1a3c4121ed18cc4248126b11fe616f92cfa1cfb26670391f0a3",
+          "sourceTriangles": 16588,
+          "triangles": 1932,
+          "errorMm": 0.1783
+        },
+        {
+          "id": "VERTEBRA_C4",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "052a3e0724df3ec0fce93ec12f32bcc8141b511b6cffdb0f52a8492240e36b7e",
+          "sourceTriangles": 17092,
+          "triangles": 1960,
+          "errorMm": 0.1793
+        },
+        {
+          "id": "VERTEBRA_C5",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "07bdff0a29c96966bfe0ce49deb38bcbc439fae0a79d0e215820bbcce4bc2a7a",
+          "sourceTriangles": 17044,
+          "triangles": 1958,
+          "errorMm": 0.1826
+        },
+        {
+          "id": "VERTEBRA_C6",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "98d1d8cbae5bbe6d985dbfa057b2cded3966925d16f2d5f9021146e496a070ea",
+          "sourceTriangles": 20056,
+          "triangles": 2124,
+          "errorMm": 0.187
+        },
+        {
+          "id": "VERTEBRA_C7",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "cc4a61dd5a80ae55c4c9c547247d051740a01576b496e713f42b20a415f91868",
+          "sourceTriangles": 22172,
+          "triangles": 2234,
+          "errorMm": 0.1753
+        },
+        {
+          "id": "VERTEBRA_L1",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "a2a2a0092ba872998dc0ccdb828a7c4549212a13c1d7e589a438a37dc1ed38e8",
+          "sourceTriangles": 43848,
+          "triangles": 3140,
+          "errorMm": 0.1855
+        },
+        {
+          "id": "VERTEBRA_L2",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "6f755ad863f15a9d39e074296e3f5cd596de4aa831d7e72087ce2dc4c00b708c",
+          "sourceTriangles": 48056,
+          "triangles": 3288,
+          "errorMm": 0.1883
+        },
+        {
+          "id": "VERTEBRA_L3",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "43bed3cb8d4289c74af2fbdf44f5b057e9505ae88abea713897c9af27a85b420",
+          "sourceTriangles": 52156,
+          "triangles": 3426,
+          "errorMm": 0.1915
+        },
+        {
+          "id": "VERTEBRA_L4",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "03e8d57856d875dfd0cab8d25b807da76eb837ea6399fdf4b39eed584c1e346a",
+          "sourceTriangles": 51748,
+          "triangles": 3412,
+          "errorMm": 0.1961
+        },
+        {
+          "id": "VERTEBRA_L5",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "f9375582f3ca7f2efe85cdf238db890edfd4e8151776969e35985ea50edc23a2",
+          "sourceTriangles": 50720,
+          "triangles": 3378,
+          "errorMm": 0.1972
+        },
+        {
+          "id": "VERTEBRA_T1",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "e7944312b8887dfbc515e67a945cb3cd53315316d11d0245a074a64f632d9ea0",
+          "sourceTriangles": 25452,
+          "triangles": 2392,
+          "errorMm": 0.1646
+        },
+        {
+          "id": "VERTEBRA_T10",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "5b694c9016d6e2cdca47b1e3116935586a09f7a4b610f8abbb75c869a3ea27be",
+          "sourceTriangles": 34008,
+          "triangles": 2766,
+          "errorMm": 0.1802
+        },
+        {
+          "id": "VERTEBRA_T11",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "7705b5cada87bca94399d856638de09587d0af5f1f30707294c5c0d1be9d0df7",
+          "sourceTriangles": 34240,
+          "triangles": 2776,
+          "errorMm": 0.1756
+        },
+        {
+          "id": "VERTEBRA_T12",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "0fc17af8cfe98b7ec2947ae459b44d3e619ad4dc76b0fd0d05f1362ca56bcfee",
+          "sourceTriangles": 35896,
+          "triangles": 2842,
+          "errorMm": 0.1752
+        },
+        {
+          "id": "VERTEBRA_T2",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "6b0b49cfea0f9a4ef2b3e4aca27c2840a208b1fc19d9d860397b33998d04568a",
+          "sourceTriangles": 24172,
+          "triangles": 2332,
+          "errorMm": 0.1539
+        },
+        {
+          "id": "VERTEBRA_T3",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "377077d6ec88629030da4f4ebce13dd2f8f9f3945452d61b0cc3219da2cb76e1",
+          "sourceTriangles": 25884,
+          "triangles": 2412,
+          "errorMm": 0.1702
+        },
+        {
+          "id": "VERTEBRA_T4",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "5c8c8aaba967786adf9868949a37eb3e568c76ac30863deb3504efcf136c49b5",
+          "sourceTriangles": 26520,
+          "triangles": 2442,
+          "errorMm": 0.1663
+        },
+        {
+          "id": "VERTEBRA_T5",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "7e3b1ea5fd484a8f7b732f33781764e6ad8041b1496a1720fa8cfd4d1f17aa29",
+          "sourceTriangles": 27196,
+          "triangles": 2474,
+          "errorMm": 0.1648
+        },
+        {
+          "id": "VERTEBRA_T6",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "c314395bea3dedcde83ca4c62ba0475c9451d8a97f98bd7035c3d858f2cefb43",
+          "sourceTriangles": 28288,
+          "triangles": 2522,
+          "errorMm": 0.1635
+        },
+        {
+          "id": "VERTEBRA_T7",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "41f1bc71df9ef1edc498026e14b9b80db38aed74bed83a406043a52c22e04d34",
+          "sourceTriangles": 29992,
+          "triangles": 2598,
+          "errorMm": 0.1711
+        },
+        {
+          "id": "VERTEBRA_T8",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "52a5b7dc1a6202c8d7ac845e50af4bf0418af684d2f25674a625247369882240",
+          "sourceTriangles": 31200,
+          "triangles": 2650,
+          "errorMm": 0.1752
+        },
+        {
+          "id": "VERTEBRA_T9",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "112e245e6c2927e7b96c705db9b336c84ac4211fe583f21e9083d0ac10075e2e",
+          "sourceTriangles": 32152,
+          "triangles": 2690,
+          "errorMm": 0.1782
+        },
+        {
+          "id": "RIB_10_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "6c286e6506848c0192ed7e80140440393e221982284f7eafaebc76ab5f5cb59e",
+          "sourceTriangles": 29920,
+          "triangles": 2594,
+          "errorMm": 0.154
+        },
+        {
+          "id": "RIB_10_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "31b272b801da2cc497eb520ee249224fe046f35fb18e043307ff3a07e924771a",
+          "sourceTriangles": 29068,
+          "triangles": 2556,
+          "errorMm": 0.1484
+        },
+        {
+          "id": "RIB_11_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "95254079b4f7ce7c933fd564e4652aa3d01aef9bd02190dccffba39ed3a113f4",
+          "sourceTriangles": 18576,
+          "triangles": 2044,
+          "errorMm": 0.1317
+        },
+        {
+          "id": "RIB_11_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "6a3cfd4874edbb9133294bec4bf5e6dbf5fc0bb933e2e66971251a5fe565a46b",
+          "sourceTriangles": 21684,
+          "triangles": 2208,
+          "errorMm": 0.132
+        },
+        {
+          "id": "RIB_12_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "945a54e9f21a5b81c2e434e28a9e73cd20c058e5fb66b5554fd7fe4ea39abfb1",
+          "sourceTriangles": 9120,
+          "triangles": 1432,
+          "errorMm": 0.1147
+        },
+        {
+          "id": "RIB_12_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "a649ce233fe57a2fe26b7d33d6c76ada69d68d9a33f578ef9c78323b5b046597",
+          "sourceTriangles": 12448,
+          "triangles": 1674,
+          "errorMm": 0.1222
+        },
+        {
+          "id": "RIB_1_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "17d9e4af28a4eaf780d0bb14ea6a8d006158d521fd05e0b0bf4795c8d8d8e404",
+          "sourceTriangles": 15352,
+          "triangles": 1858,
+          "errorMm": 0.1224
+        },
+        {
+          "id": "RIB_1_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "59db69c5b35228d357bd415fc393bf6cf6cbe3f0525302e2a28a6fe957533356",
+          "sourceTriangles": 17676,
+          "triangles": 1994,
+          "errorMm": 0.1322
+        },
+        {
+          "id": "RIB_2_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "c42f066176e9dd808971dd2d7f8b1ac09daef62429f0448eb4151ec6b20b70f0",
+          "sourceTriangles": 22276,
+          "triangles": 2238,
+          "errorMm": 0.1385
+        },
+        {
+          "id": "RIB_2_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "6aee7b437c23c38a269107466ff8766b762dedc725df17bff60f3eed7cd3608e",
+          "sourceTriangles": 22704,
+          "triangles": 2260,
+          "errorMm": 0.1409
+        },
+        {
+          "id": "RIB_3_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "761f5773ca58aeb67ab7d3da872feb07b361c98e033b163c01bf59aa3250c3c8",
+          "sourceTriangles": 28320,
+          "triangles": 2524,
+          "errorMm": 0.1544
+        },
+        {
+          "id": "RIB_3_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "e792eee7e4fe1ea7615e66b920687c48698f3b08f2c5a7875bfe31866ef33af4",
+          "sourceTriangles": 29060,
+          "triangles": 2556,
+          "errorMm": 0.1633
+        },
+        {
+          "id": "RIB_4_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "60b4adedd0259fe0ba1430d0d879cb25fa51e45b657492fbd98185f98f2a8029",
+          "sourceTriangles": 31768,
+          "triangles": 2674,
+          "errorMm": 0.1593
+        },
+        {
+          "id": "RIB_4_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "e1f9cd76e92f1cd4e96dd3000556313502b440c33150ec0ca32c3302e6238881",
+          "sourceTriangles": 33168,
+          "triangles": 2732,
+          "errorMm": 0.1641
+        },
+        {
+          "id": "RIB_5_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "4fc83da9ec74553a115a0e46ad8cb07fe3f6ba7ce2a6a205ec61707a8972640b",
+          "sourceTriangles": 35584,
+          "triangles": 2830,
+          "errorMm": 0.1611
+        },
+        {
+          "id": "RIB_5_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "34c3ab7fc0dc08992cfe124ac15ba6fb053746969bd291e194bcd6c228f18dde",
+          "sourceTriangles": 35284,
+          "triangles": 2818,
+          "errorMm": 0.16
+        },
+        {
+          "id": "RIB_6_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "4163929db2807dd575a390718e82615ca9ec9da77cb7f197ff7561c37ff4257d",
+          "sourceTriangles": 37260,
+          "triangles": 2894,
+          "errorMm": 0.1551
+        },
+        {
+          "id": "RIB_6_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "c888a6e2f5f17561fed9d16de8b403f21d3a171e414647887d8e6bd2e596a8c1",
+          "sourceTriangles": 37984,
+          "triangles": 2922,
+          "errorMm": 0.1564
+        },
+        {
+          "id": "RIB_7_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "28f5ce8f9ebf1df97f34538b178aee0c5fe9f626859ceb6949cd919b218ba8ba",
+          "sourceTriangles": 38764,
+          "triangles": 2952,
+          "errorMm": 0.1512
+        },
+        {
+          "id": "RIB_7_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "0ef09a0a2cd649a6a83661ff521b7df8fbd4755777a44b97817dc4b75af8cbf2",
+          "sourceTriangles": 38640,
+          "triangles": 2948,
+          "errorMm": 0.1507
+        },
+        {
+          "id": "RIB_8_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "0155e5600c7277d35a7611bab0853e3b1a550ca0252ebfe431feca4c24e20efd",
+          "sourceTriangles": 35444,
+          "triangles": 2824,
+          "errorMm": 0.1546
+        },
+        {
+          "id": "RIB_8_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "ad51b2aff2095fc9ce2fc98c537914c6e4b4eba6b577099038d53eeb3e50578b",
+          "sourceTriangles": 36268,
+          "triangles": 2856,
+          "errorMm": 0.1498
+        },
+        {
+          "id": "RIB_9_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "0d61cd26a6a116fbaa69194f8ddabe57364dd619f47e39f37e99d38558341d0e",
+          "sourceTriangles": 33968,
+          "triangles": 2764,
+          "errorMm": 0.1507
+        },
+        {
+          "id": "RIB_9_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "ee6a120a38005009bea00c362f33875c7b0a24fcfbc36aad1206e90aa2e9b494",
+          "sourceTriangles": 37004,
+          "triangles": 2884,
+          "errorMm": 0.1664
+        },
+        {
+          "id": "STERNUM",
+          "region": "THORAX",
+          "sourceSha256": "42b5db4a94467868e16edb72e9917f61ce941898076f08fa446bec6e207e60eb",
+          "sourceTriangles": 67072,
+          "triangles": 3884,
+          "errorMm": 0.1498
+        },
+        {
+          "id": "CLAVICLE_LEFT",
+          "region": "UPPER_EXTREMITY_LEFT",
+          "sourceSha256": "0eb2e02ed6bed3228a5d962c3a9cb48c572bb13ffdc6394d74dfdf6495712cf1",
+          "sourceTriangles": 31300,
+          "triangles": 2654,
+          "errorMm": 0.1204
+        },
+        {
+          "id": "HUMERUS_LEFT",
+          "region": "UPPER_EXTREMITY_LEFT",
+          "sourceSha256": "64c33b3c99f368b161aead5757bc2575648377d8c2ede1a64a202ef62e3976bf",
+          "sourceTriangles": 80708,
+          "triangles": 4260,
+          "errorMm": 0.1209
+        },
+        {
+          "id": "RADIUS_LEFT",
+          "region": "UPPER_EXTREMITY_LEFT",
+          "sourceSha256": "9da93ae2a8efd8380210465efc7f3ceb50310e96223b9fa131a383876d082fc3",
+          "sourceTriangles": 40356,
+          "triangles": 3012,
+          "errorMm": 0.1304
+        },
+        {
+          "id": "SCAPULA_LEFT",
+          "region": "UPPER_EXTREMITY_LEFT",
+          "sourceSha256": "f4f0d2abf99c2c1414fa9753ec9365b3fa59f53479d5cb9e46b8f0dadc4f4d61",
+          "sourceTriangles": 131868,
+          "triangles": 5446,
+          "errorMm": 0.1674
+        },
+        {
+          "id": "ULNA_LEFT",
+          "region": "UPPER_EXTREMITY_LEFT",
+          "sourceSha256": "97bf07c86eb1fa366305783b3e753e2aed19203adbd23f851086c0b0315c7861",
+          "sourceTriangles": 29876,
+          "triangles": 2592,
+          "errorMm": 0.1217
+        },
+        {
+          "id": "CLAVICLE_RIGHT",
+          "region": "UPPER_EXTREMITY_RIGHT",
+          "sourceSha256": "6c3a31562cf72df4d6aafd6d2c78a049aa83a5606ff0ad10468b30ac8eb7df6f",
+          "sourceTriangles": 30644,
+          "triangles": 2626,
+          "errorMm": 0.1185
+        },
+        {
+          "id": "HUMERUS_RIGHT",
+          "region": "UPPER_EXTREMITY_RIGHT",
+          "sourceSha256": "2a40bd7a64866120e6bbadee0762eb6f03dce00a2e8d28cfb1cc0a216dff4676",
+          "sourceTriangles": 78304,
+          "triangles": 4196,
+          "errorMm": 0.1126
+        },
+        {
+          "id": "RADIUS_RIGHT",
+          "region": "UPPER_EXTREMITY_RIGHT",
+          "sourceSha256": "a31e7d178a6bb1974be710569637f18dfa3f47180f7dd4173b5995f63de1c533",
+          "sourceTriangles": 44264,
+          "triangles": 3156,
+          "errorMm": 0.1351
+        },
+        {
+          "id": "SCAPULA_RIGHT",
+          "region": "UPPER_EXTREMITY_RIGHT",
+          "sourceSha256": "a251d9cdd21539feb91322408886035eea647c509e6d8bd2ae96a3f0be8d0e80",
+          "sourceTriangles": 132668,
+          "triangles": 5464,
+          "errorMm": 0.1704
+        },
+        {
+          "id": "ULNA_RIGHT",
+          "region": "UPPER_EXTREMITY_RIGHT",
+          "sourceSha256": "b563deb94f3471fea9e0d13c2093fc18f197f91ce3459936c35cf15650e8b6d5",
+          "sourceTriangles": 35468,
+          "triangles": 2824,
+          "errorMm": 0.1354
+        }
+      ]
+    },
+    "female": {
+      "file": "visible-human-skeleton-female.glb",
+      "sourceId": "02_Female",
+      "age": 59,
+      "heightCm": 157,
+      "weightKg": 88,
+      "count": 143,
+      "bytes": 6732656,
+      "sha256": "e330cbe4451e5f34d2d22147f181419ed027a29d298c5ba79c4a5954ab01f9f3",
+      "boundsMm": [
+        [
+          6.434720039367676,
+          91.35767364501953,
+          6.432373046875
+        ],
+        [
+          481.781494140625,
+          341.2264099121094,
+          1723.6162109375
+        ]
+      ],
+      "triangles": 366760,
+      "bones": [
+        {
+          "id": "CALCANEUS_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "d8f4e87cacbe730d6781276ac5764cd98bbc2bab417aec8afdf117088dff29f0",
+          "sourceTriangles": 48756,
+          "triangles": 3312,
+          "errorMm": 0.1091
+        },
+        {
+          "id": "CUBOID_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "1bee132ccad71702e67f1aa3f2ced7072f213ebfc07caf37673618f95abad588",
+          "sourceTriangles": 13524,
+          "triangles": 1744,
+          "errorMm": 0.08368
+        },
+        {
+          "id": "INTERMEDIATE_CUNEIFORM_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "0dc72aef34712e6c03baf4bd65ca6ffdf7336b6ee2eedc777c7ada9ae16ac03b",
+          "sourceTriangles": 6712,
+          "triangles": 1228,
+          "errorMm": 0.07253
+        },
+        {
+          "id": "LATERAL_CUNEIFORM_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "dbe2a54045901d29e0ee80c4dda6dbbf6723333ed45272301978a228afa3cc36",
+          "sourceTriangles": 7528,
+          "triangles": 1300,
+          "errorMm": 0.07481
+        },
+        {
+          "id": "MEDIAL_CUNEIFORM_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "ac6d1f74c563d444add24641c8b9f891d5d108db8053162c6f51e59ed2695b6b",
+          "sourceTriangles": 11276,
+          "triangles": 1592,
+          "errorMm": 0.07335
+        },
+        {
+          "id": "METATARSAL_1_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "b96c941ca94248d4dba7296594e6b123884600d594bc64ac86371024c491390f",
+          "sourceTriangles": 20228,
+          "triangles": 2132,
+          "errorMm": 0.09622
+        },
+        {
+          "id": "METATARSAL_2_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "473f809aceadba23b20038843e80a499c7fedd5f7c50d3bb64fa27408a52f581",
+          "sourceTriangles": 13660,
+          "triangles": 1752,
+          "errorMm": 0.09941
+        },
+        {
+          "id": "METATARSAL_3_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "936aaef4b99b208a18c04c30790beb6bd2d216b6da01ad043c94521c520978df",
+          "sourceTriangles": 12468,
+          "triangles": 1674,
+          "errorMm": 0.09332
+        },
+        {
+          "id": "METATARSAL_4_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "a2c3081a98002bdbf9809c3dbaa191c698099da4c87a18bfa50a2a2e8ba1f127",
+          "sourceTriangles": 11840,
+          "triangles": 1632,
+          "errorMm": 0.09237
+        },
+        {
+          "id": "METATARSAL_5_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "cbd729841b33f86aa5cb21387d3d86b90927b2878343643352143789fe81b73f",
+          "sourceTriangles": 12576,
+          "triangles": 1682,
+          "errorMm": 0.08629
+        },
+        {
+          "id": "NAVICULAR_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "1e545c541717bc8f171660e592a2ceca8f5db7c1a03127d82fc729002486cec3",
+          "sourceTriangles": 12988,
+          "triangles": 1708,
+          "errorMm": 0.07996
+        },
+        {
+          "id": "PHALANGE_FOOT_1_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "d7a2cef3b66bd76fd439baa3147207cf984ef049f3bbc9499e9493c3329f0e1c",
+          "sourceTriangles": 15544,
+          "triangles": 1870,
+          "errorMm": 0.113
+        },
+        {
+          "id": "PHALANGE_FOOT_2_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "4b13f5c0b28477b90fbcce9c82081a2ab48af887f3555ac64123b35cd194bbc5",
+          "sourceTriangles": 7444,
+          "triangles": 1294,
+          "errorMm": 0.1008
+        },
+        {
+          "id": "PHALANGE_FOOT_3_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "596760092ae9942320e44e202c553e72a757145fce6e978b3e7719356d267103",
+          "sourceTriangles": 5944,
+          "triangles": 1156,
+          "errorMm": 0.1033
+        },
+        {
+          "id": "PHALANGE_FOOT_4_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "0401e0822104e30b30e88fb3a58137aed896a2290c2829ef6cb7ae8de9f94780",
+          "sourceTriangles": 5224,
+          "triangles": 1084,
+          "errorMm": 0.1008
+        },
+        {
+          "id": "PHALANGE_FOOT_5_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "5657f1058836081739352d974eb1b59291b3d1a2413e349d594c66e665a7888c",
+          "sourceTriangles": 5336,
+          "triangles": 1096,
+          "errorMm": 0.09354
+        },
+        {
+          "id": "TALUS_LEFT",
+          "region": "FOOT_LEFT",
+          "sourceSha256": "071a39d23b0f06f9c833f1cdcf1e04b0017fc27984e97fc286e4fb21ea11f517",
+          "sourceTriangles": 31372,
+          "triangles": 2656,
+          "errorMm": 0.1053
+        },
+        {
+          "id": "CALCANEUS_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "5025e56aaf95725eddd0457c7fbddcaf2e2838ae2000824f2a53ba23f5cc134f",
+          "sourceTriangles": 49856,
+          "triangles": 3348,
+          "errorMm": 0.107
+        },
+        {
+          "id": "CUBOID_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "244e2360c98bfb0a804878385c27cb69f31886861e59a54f9df88c65dd868ffb",
+          "sourceTriangles": 13552,
+          "triangles": 1746,
+          "errorMm": 0.08387
+        },
+        {
+          "id": "INTERMEDIATE_CUNEIFORM_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "32a58c4e8937e2313f82c410e0a3e3092793888cc9f007a4b5a7e10507e16a3e",
+          "sourceTriangles": 6208,
+          "triangles": 1182,
+          "errorMm": 0.06837
+        },
+        {
+          "id": "LATERAL_CUNEIFORM_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "ccec497d41628a41169b23dbaf11a1ae21bb17c7bbcecdf251da136be03723bb",
+          "sourceTriangles": 7596,
+          "triangles": 1306,
+          "errorMm": 0.06718
+        },
+        {
+          "id": "MEDIAL_CUNEIFORM_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "6ed390259f9f344b4cca5e73a94c10bd6c6aaf98a274adb891804ea875c1e480",
+          "sourceTriangles": 11392,
+          "triangles": 1600,
+          "errorMm": 0.07282
+        },
+        {
+          "id": "METATARSAL_1_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "98fe8fe69c819c43e3b544032ffd5f453aabdca283e4c567c27f17c64aed64d4",
+          "sourceTriangles": 21840,
+          "triangles": 2216,
+          "errorMm": 0.1061
+        },
+        {
+          "id": "METATARSAL_2_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "8bd7597bee4c77ce3faf9c87f1018767c5c01b4050c4a50ab7df65ed979c950f",
+          "sourceTriangles": 13128,
+          "triangles": 1718,
+          "errorMm": 0.09649
+        },
+        {
+          "id": "METATARSAL_3_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "c2bdc99bd9368ce73ea3bff17b3882c7047eed6829927f6fc2b2f09aa034382e",
+          "sourceTriangles": 12544,
+          "triangles": 1680,
+          "errorMm": 0.09239
+        },
+        {
+          "id": "METATARSAL_4_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "8b11986294bb5cd4aaeba49b690692e6107b744c461e6cf3f337594e270be3d1",
+          "sourceTriangles": 11752,
+          "triangles": 1626,
+          "errorMm": 0.08628
+        },
+        {
+          "id": "METATARSAL_5_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "9f34d485f232dded318a9527276237d90c053f40691be797134223ecf6caeb45",
+          "sourceTriangles": 12308,
+          "triangles": 1664,
+          "errorMm": 0.08784
+        },
+        {
+          "id": "NAVICULAR_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "194986d734d0ba88de86d926c5e3431d564bfce3d35db5bdc2ee44c27d841e75",
+          "sourceTriangles": 12388,
+          "triangles": 1670,
+          "errorMm": 0.08401
+        },
+        {
+          "id": "PHALANGE_FOOT_1_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "2155ff663f284dbb96b813c90f8ec8fac5e234bc6a23d9522baa3c805e5319e2",
+          "sourceTriangles": 14452,
+          "triangles": 1802,
+          "errorMm": 0.1139
+        },
+        {
+          "id": "PHALANGE_FOOT_2_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "7c1cf42661e43c839a0e91ebc925ae100730121ce891a08efa95f5e00a5de992",
+          "sourceTriangles": 7056,
+          "triangles": 1260,
+          "errorMm": 0.0976
+        },
+        {
+          "id": "PHALANGE_FOOT_3_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "08baaa749b1af4321e888041bbcb3b648f522e958a7a4a90259672ce7fed178d",
+          "sourceTriangles": 6548,
+          "triangles": 1214,
+          "errorMm": 0.1065
+        },
+        {
+          "id": "PHALANGE_FOOT_4_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "9102816cb3ca6b25b2d567ea31b893510c9b9ed8f729ae0417798d03300fbb6f",
+          "sourceTriangles": 5732,
+          "triangles": 1136,
+          "errorMm": 0.1001
+        },
+        {
+          "id": "PHALANGE_FOOT_5_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "d97a1340f3f6a8db106dae2653c69a237fdea206eed49d4e330b67c098017c2e",
+          "sourceTriangles": 4968,
+          "triangles": 1056,
+          "errorMm": 0.09209
+        },
+        {
+          "id": "TALUS_RIGHT",
+          "region": "FOOT_RIGHT",
+          "sourceSha256": "6459e0c89cadf29e4bf84db35e4294e467088b29347f10f34a099426ceb6a0de",
+          "sourceTriangles": 31364,
+          "triangles": 2656,
+          "errorMm": 0.1037
+        },
+        {
+          "id": "CAPITATE_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "8e865e51508b5e62130003b894d2bb171e7abb96a95deb6e66266a199b632d58",
+          "sourceTriangles": 5880,
+          "triangles": 1150,
+          "errorMm": 0.07678
+        },
+        {
+          "id": "HAMATE_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "fd62a8dfe9f41aec68ddd9ecf94cf7bf206feef95a01e77db38cf17e9c3c044e",
+          "sourceTriangles": 4684,
+          "triangles": 1026,
+          "errorMm": 0.07877
+        },
+        {
+          "id": "LUNATE_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "e84b476f5613c91abe052150c17e90a402a3b1f05ddf05f281dea4cbfd567057",
+          "sourceTriangles": 4032,
+          "triangles": 952,
+          "errorMm": 0.06824
+        },
+        {
+          "id": "METACARPAL_1_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "0e5fb56f97071708a84d5872617a5046b51293bc37e4b48ac4f8c5eecd6a7b80",
+          "sourceTriangles": 9564,
+          "triangles": 1466,
+          "errorMm": 0.07212
+        },
+        {
+          "id": "METACARPAL_2_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "9c9bb77ed4dc9b7769eec1d86e2308300666a2e6d6f738a0abb850e0bb039169",
+          "sourceTriangles": 12336,
+          "triangles": 1666,
+          "errorMm": 0.08429
+        },
+        {
+          "id": "METACARPAL_3_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "2af57e256fe76d1d77bd4391accc30aec91b722d4dd74ec70f4db3c926a7cb06",
+          "sourceTriangles": 12328,
+          "triangles": 1664,
+          "errorMm": 0.08988
+        },
+        {
+          "id": "METACARPAL_4_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "20b677851876d12bdaa84ad58ff1b1f9eb57d7c6a9af2644901ab5871a11136b",
+          "sourceTriangles": 8308,
+          "triangles": 1366,
+          "errorMm": 0.0811
+        },
+        {
+          "id": "METACARPAL_5_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "6959d814461115907199e325724b5aa317d931d295afda1b82d65414615758b5",
+          "sourceTriangles": 7940,
+          "triangles": 1336,
+          "errorMm": 0.07721
+        },
+        {
+          "id": "PHALANGE_HAND_1_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "4b93015b5c03f80b5a80a3bc3f020b7304fed3b768966a8db3a7d85597b65339",
+          "sourceTriangles": 8608,
+          "triangles": 1392,
+          "errorMm": 0.08646
+        },
+        {
+          "id": "PHALANGE_HAND_2_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "21a967832273bd5709f9e9a37dd1c4c29bea50b7c297051dc4ef58b10b8a882a",
+          "sourceTriangles": 12780,
+          "triangles": 1696,
+          "errorMm": 0.09956
+        },
+        {
+          "id": "PHALANGE_HAND_3_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "e53ec471e9b5a0f3ecc39880e339e2ffab04e4f974328e88d12e916b96b35f51",
+          "sourceTriangles": 14960,
+          "triangles": 1834,
+          "errorMm": 0.1012
+        },
+        {
+          "id": "PHALANGE_HAND_4_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "a36702992e2dbd3e12f9b9070afcd1ad4b032eb5847850acd6f79df61e950ef9",
+          "sourceTriangles": 13256,
+          "triangles": 1726,
+          "errorMm": 0.1024
+        },
+        {
+          "id": "PHALANGE_HAND_5_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "355f9a44bbac69fd47328cd4f605df74a3b57ba3957645733816683528e06213",
+          "sourceTriangles": 9140,
+          "triangles": 1434,
+          "errorMm": 0.0949
+        },
+        {
+          "id": "PISIFORM_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "c7001aa3db28cd26789bfbe9653852775316ab65277a672c935d181af53c17be",
+          "sourceTriangles": 2036,
+          "triangles": 850,
+          "errorMm": 0.05078
+        },
+        {
+          "id": "SCAPHOID_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "6a9a1532f8a064b39a29821532400569c66b1f1522cb17dd377e57bdc265d802",
+          "sourceTriangles": 5492,
+          "triangles": 1112,
+          "errorMm": 0.07164
+        },
+        {
+          "id": "TRAPEZIUM_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "45bce5f01d29fdc069657e9f3cfd9ee65b0ca374e3385901eaa1997aad11193e",
+          "sourceTriangles": 4564,
+          "triangles": 1012,
+          "errorMm": 0.07147
+        },
+        {
+          "id": "TRAPEZOID_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "e2a77561fa3254b17c7961963b1ae2e5a63f8d23bad67cd1135de1a0179fcfa1",
+          "sourceTriangles": 1848,
+          "triangles": 850,
+          "errorMm": 0.0462
+        },
+        {
+          "id": "TRIQUETRUM_LEFT",
+          "region": "HAND_LEFT",
+          "sourceSha256": "f7bc7c1169350c65f75a4cacabed6819d4270393379b94ec66e3a45aaae929cd",
+          "sourceTriangles": 3172,
+          "triangles": 850,
+          "errorMm": 0.06079
+        },
+        {
+          "id": "CAPITATE_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "0a958406f2f598dbfbc42b6aa6125ac017acea668307a7216d052bf4e370d9f3",
+          "sourceTriangles": 5600,
+          "triangles": 1122,
+          "errorMm": 0.08124
+        },
+        {
+          "id": "HAMATE_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "7519293b5d0480bd0065ad1f019f546ab73f09392a89061f5f4e490d1f1a9bb2",
+          "sourceTriangles": 4652,
+          "triangles": 1022,
+          "errorMm": 0.07854
+        },
+        {
+          "id": "LUNATE_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "e2375935354c7884cc315388eab5dec3e39167557fd6cfbc7070638a21505597",
+          "sourceTriangles": 4008,
+          "triangles": 950,
+          "errorMm": 0.06622
+        },
+        {
+          "id": "METACARPAL_1_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "67ca5ef967a33049ef60b313b27994ff22d4ee4cb9c2c8e025af83519b960564",
+          "sourceTriangles": 9644,
+          "triangles": 1472,
+          "errorMm": 0.07706
+        },
+        {
+          "id": "METACARPAL_2_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "c06c8aa9f75911cc6e5dc308e8b07df58652d729f068d1ae07f12e8934813750",
+          "sourceTriangles": 12312,
+          "triangles": 1664,
+          "errorMm": 0.08368
+        },
+        {
+          "id": "METACARPAL_3_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "1e92cb430fd916644592da8156420676d72bfcc79b8d4ef9055ddab6598db7a3",
+          "sourceTriangles": 11932,
+          "triangles": 1638,
+          "errorMm": 0.08609
+        },
+        {
+          "id": "METACARPAL_4_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "d7049b8da5307748aa7a1717019cea74a58378e83b4f0a60d8b7bd78e3dacca9",
+          "sourceTriangles": 8128,
+          "triangles": 1352,
+          "errorMm": 0.08414
+        },
+        {
+          "id": "METACARPAL_5_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "aaa0310a1693b668aa03ad462eb3ca42a6d4ef6fa89f3c2bcbd5d8a0e20b25e4",
+          "sourceTriangles": 7732,
+          "triangles": 1318,
+          "errorMm": 0.07708
+        },
+        {
+          "id": "PHALANGE_HAND_1_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "23d3f110985d9415e63bd5d2b85d867cdd40066657a0f036ea3d90f2bc885e1d",
+          "sourceTriangles": 8172,
+          "triangles": 1356,
+          "errorMm": 0.08843
+        },
+        {
+          "id": "PHALANGE_HAND_2_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "17ac08da697a31acd0df93ccdee1e565f2cf27e041a72337e372bd4acde069a8",
+          "sourceTriangles": 13044,
+          "triangles": 1712,
+          "errorMm": 0.1084
+        },
+        {
+          "id": "PHALANGE_HAND_3_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "32bb8a3bb9053aa9f24032d34969bdb47936712213456932dcd43f23c669cf77",
+          "sourceTriangles": 14236,
+          "triangles": 1790,
+          "errorMm": 0.1072
+        },
+        {
+          "id": "PHALANGE_HAND_4_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "816c405e42048c029f7678ed04a5ba9c8bb795fc3ffcac518f274735d48cef52",
+          "sourceTriangles": 12304,
+          "triangles": 1664,
+          "errorMm": 0.1023
+        },
+        {
+          "id": "PHALANGE_HAND_5_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "0974c747c7e099761d3419a182516503c89d7f4d471d92a17705d300af23574b",
+          "sourceTriangles": 9020,
+          "triangles": 1424,
+          "errorMm": 0.09614
+        },
+        {
+          "id": "PISIFORM_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "5fbf889b042eadf0f7f12f308ef1eeaa50e317e5fc0c94f5937d78f82baac6d4",
+          "sourceTriangles": 2192,
+          "triangles": 850,
+          "errorMm": 0.0511
+        },
+        {
+          "id": "SCAPHOID_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "8a89150b11f09513e40778545f56492b1b164232737f391ffbf6459cbdb783d0",
+          "sourceTriangles": 5304,
+          "triangles": 1092,
+          "errorMm": 0.07109
+        },
+        {
+          "id": "TRAPEZIUM_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "5e4428d0864f064f67b1f7de5cd782a40cff59f594db4f9ea55371873743e9e2",
+          "sourceTriangles": 4008,
+          "triangles": 950,
+          "errorMm": 0.0669
+        },
+        {
+          "id": "TRAPEZOID_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "65f0d1bb89a43ef750fad8a318bb7744fbc20fb741db8ed930ec286a869f3fce",
+          "sourceTriangles": 2652,
+          "triangles": 850,
+          "errorMm": 0.05425
+        },
+        {
+          "id": "TRIQUETRUM_RIGHT",
+          "region": "HAND_RIGHT",
+          "sourceSha256": "855c06b9279e4ce7b12191534224bf20108fcdad6ba4b4b2aa9dab1109419c89",
+          "sourceTriangles": 3200,
+          "triangles": 850,
+          "errorMm": 0.06074
+        },
+        {
+          "id": "FEMUR_LEFT",
+          "region": "LOWER_EXTREMITY_LEFT",
+          "sourceSha256": "5881c6585151527f1d584ed705c0ebabe0117ff7edc79fbeecd80a036812cdbb",
+          "sourceTriangles": 250256,
+          "triangles": 7504,
+          "errorMm": 0.1478
+        },
+        {
+          "id": "FIBULA_LEFT",
+          "region": "LOWER_EXTREMITY_LEFT",
+          "sourceSha256": "12c091d23e0c17b36730112d14087e56f270d38b0d1c73b792b3622e2e6fc67b",
+          "sourceTriangles": 60884,
+          "triangles": 3700,
+          "errorMm": 0.1102
+        },
+        {
+          "id": "HIP_LEFT",
+          "region": "LOWER_EXTREMITY_LEFT",
+          "sourceSha256": "3cbe60c7f7e1c1ccfa4413a7961f77e18f0f387d1af677d75906fcb4d988155c",
+          "sourceTriangles": 284940,
+          "triangles": 8006,
+          "errorMm": 0.1707
+        },
+        {
+          "id": "PATELLA_LEFT",
+          "region": "LOWER_EXTREMITY_LEFT",
+          "sourceSha256": "15289d078c8c9cd009cdcbcf8d38e99d8d5752d77710bfffeadbfe10ca0e7898",
+          "sourceTriangles": 19916,
+          "triangles": 2116,
+          "errorMm": 0.06563
+        },
+        {
+          "id": "TIBIA_LEFT",
+          "region": "LOWER_EXTREMITY_LEFT",
+          "sourceSha256": "e9a1d2d03e38f243b02842dca44ae3262f05df8f263bbdb79f73210381adc8d6",
+          "sourceTriangles": 163704,
+          "triangles": 6068,
+          "errorMm": 0.118
+        },
+        {
+          "id": "FEMUR_RIGHT",
+          "region": "LOWER_EXTREMITY_RIGHT",
+          "sourceSha256": "a930a914cbca23ccb7b3b50e5fa8f34fa287b3b94475a130f30f875301d2243a",
+          "sourceTriangles": 251096,
+          "triangles": 7516,
+          "errorMm": 0.1442
+        },
+        {
+          "id": "FIBULA_RIGHT",
+          "region": "LOWER_EXTREMITY_RIGHT",
+          "sourceSha256": "492810f8ad4c9212d6947f688107b71bc18de92dab92ca2c2cb6d710a11cea00",
+          "sourceTriangles": 61192,
+          "triangles": 3710,
+          "errorMm": 0.1137
+        },
+        {
+          "id": "HIP_RIGHT",
+          "region": "LOWER_EXTREMITY_RIGHT",
+          "sourceSha256": "d944c7eb45ce939ace9564242411aa171710834893568960cd6324d67c3a5dfa",
+          "sourceTriangles": 281504,
+          "triangles": 7958,
+          "errorMm": 0.1687
+        },
+        {
+          "id": "PATELLA_RIGHT",
+          "region": "LOWER_EXTREMITY_RIGHT",
+          "sourceSha256": "dc84c0ccaa2bc912001b8b233f1b1305ec4c93adb616313c02d8421d3c000773",
+          "sourceTriangles": 20412,
+          "triangles": 2142,
+          "errorMm": 0.06663
+        },
+        {
+          "id": "TIBIA_RIGHT",
+          "region": "LOWER_EXTREMITY_RIGHT",
+          "sourceSha256": "ed904c2986ce86ec55b284dd950e40ab870810ccbf109fc06c6c40f53c0fb9e8",
+          "sourceTriangles": 165112,
+          "triangles": 6094,
+          "errorMm": 0.116
+        },
+        {
+          "id": "SKULL_CRANIAL_MAXILLA",
+          "region": "SKULL",
+          "sourceSha256": "45062e731484a25ce2811dc0a9dd54a7daf15af2a78d2e0573516b8d71d3d647",
+          "sourceTriangles": 829568,
+          "triangles": 13660,
+          "errorMm": 0.3142
+        },
+        {
+          "id": "SKULL_MANDIBLE",
+          "region": "SKULL",
+          "sourceSha256": "97288a0372c82f3d88e417a31dbdf998265ca838924d7b5683e19bd7858e3bc4",
+          "sourceTriangles": 75708,
+          "triangles": 4120,
+          "errorMm": 0.1758
+        },
+        {
+          "id": "SACRUM",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "0c6faeb1ded299835d8279714aa936e1b075c97bc38b2b6b03856a610ee83b2a",
+          "sourceTriangles": 191444,
+          "triangles": 6562,
+          "errorMm": 0.2423
+        },
+        {
+          "id": "VERTEBRA_C1",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "7dd9cdb6e968510bbacd7b876751060f1a89d6c5b8b6d52807a011736003daec",
+          "sourceTriangles": 31712,
+          "triangles": 2670,
+          "errorMm": 0.1654
+        },
+        {
+          "id": "VERTEBRA_C2",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "76fa75851e0cd789f53ca1d36de4572f489c5b5e3966ed257af6ae2851f48712",
+          "sourceTriangles": 28184,
+          "triangles": 2518,
+          "errorMm": 0.1536
+        },
+        {
+          "id": "VERTEBRA_C3",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "a4addfe285c809ea1a08a2fa473e54178f4de42d36e0676af8ec01e204c5fc8f",
+          "sourceTriangles": 20956,
+          "triangles": 2170,
+          "errorMm": 0.1501
+        },
+        {
+          "id": "VERTEBRA_C4",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "2bef47d456ed8b650acde6a3d95e3a819e4f01e50e73948f43e62c8c2b5754f2",
+          "sourceTriangles": 21248,
+          "triangles": 2186,
+          "errorMm": 0.1592
+        },
+        {
+          "id": "VERTEBRA_C5",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "635420f4f320c1acb45b1e19a84a405d113798055b2e577324f59f50acd93be1",
+          "sourceTriangles": 24308,
+          "triangles": 2338,
+          "errorMm": 0.1632
+        },
+        {
+          "id": "VERTEBRA_C6",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "4f0453371c3accad17b6634e2e942c3bb250693a0f8b50c54f08c68b56c28c2f",
+          "sourceTriangles": 25336,
+          "triangles": 2388,
+          "errorMm": 0.1614
+        },
+        {
+          "id": "VERTEBRA_C7",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "809752ad70503618b7a8edf7d123e4ae3ffdaa59ff0a9f4a2d5bf417eefe326f",
+          "sourceTriangles": 29192,
+          "triangles": 2562,
+          "errorMm": 0.1535
+        },
+        {
+          "id": "VERTEBRA_L1",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "21bbe40bfad300e6c819334a882309d5a3bfff5e8a3af33042ab75db6e41486d",
+          "sourceTriangles": 52756,
+          "triangles": 3444,
+          "errorMm": 0.1551
+        },
+        {
+          "id": "VERTEBRA_L2",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "3706737038f054b0aa1e0243d6dc36533ba01b96d0cea21dcd8545c094b3d8c8",
+          "sourceTriangles": 60824,
+          "triangles": 3698,
+          "errorMm": 0.1736
+        },
+        {
+          "id": "VERTEBRA_L3",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "bac37952a1cd18e71e0bdf9a2ff3e468e1757665a851a251a276155921bbe4be",
+          "sourceTriangles": 68964,
+          "triangles": 3938,
+          "errorMm": 0.1795
+        },
+        {
+          "id": "VERTEBRA_L4",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "786dca033144262d49b0ac7277efbc281c76218d3af4212360530da585caf978",
+          "sourceTriangles": 70312,
+          "triangles": 3976,
+          "errorMm": 0.1798
+        },
+        {
+          "id": "VERTEBRA_L5",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "b9b534f154495d030ec154cadcda54c29f3dbe68316956d6ccec472dae6495d3",
+          "sourceTriangles": 67916,
+          "triangles": 3908,
+          "errorMm": 0.1755
+        },
+        {
+          "id": "VERTEBRA_L6",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "d202836faa4d31a6eae98ee0c2bfb400c4fc9744dd14375377455ddbc29436c9",
+          "sourceTriangles": 71208,
+          "triangles": 4002,
+          "errorMm": 0.1771
+        },
+        {
+          "id": "VERTEBRA_T1",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "6c84e7ecc0aa7cc560b8045a9cc5e6584a6249824f1b63c667175441555ed6c0",
+          "sourceTriangles": 32152,
+          "triangles": 2690,
+          "errorMm": 0.1432
+        },
+        {
+          "id": "VERTEBRA_T10",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "b8aec8ccee959236ad505ac9247859972643d5265f9cc522bf19e912dc68d95f",
+          "sourceTriangles": 41572,
+          "triangles": 3058,
+          "errorMm": 0.1486
+        },
+        {
+          "id": "VERTEBRA_T11",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "2096e81a0887dd3af24d1b6b3ae5cf093697207277600103dc76425a75ede1c4",
+          "sourceTriangles": 42932,
+          "triangles": 3108,
+          "errorMm": 0.1516
+        },
+        {
+          "id": "VERTEBRA_T12",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "660cf2c8373b11f93708bc926664234d777f00e64cbf13d67bae166428b9c022",
+          "sourceTriangles": 45712,
+          "triangles": 3206,
+          "errorMm": 0.1485
+        },
+        {
+          "id": "VERTEBRA_T2",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "3e12da74c6e41cb6a42dd3c57972c276c8932c624c8035b1572e8f8f05e5ba2e",
+          "sourceTriangles": 33156,
+          "triangles": 2730,
+          "errorMm": 0.1508
+        },
+        {
+          "id": "VERTEBRA_T3",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "237f6d35ac319818d082f48ae1ab8f06c31d10e8c82d6b1bfd3b8735ec12301a",
+          "sourceTriangles": 33688,
+          "triangles": 2752,
+          "errorMm": 0.153
+        },
+        {
+          "id": "VERTEBRA_T4",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "d1ad318a49b24ee8b4b219c53ae05672c47f4dd8a934a4d0e58ecffa84dad34e",
+          "sourceTriangles": 33240,
+          "triangles": 2734,
+          "errorMm": 0.1498
+        },
+        {
+          "id": "VERTEBRA_T5",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "541125f7ee27550cf3a8a7a4d70a941e04d1371067dc868ee2fa8b37314fe14d",
+          "sourceTriangles": 33196,
+          "triangles": 2732,
+          "errorMm": 0.1523
+        },
+        {
+          "id": "VERTEBRA_T6",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "a1483acf7dd6f9a05e63ff7be0476c94e8402af8e0641d09a394f82cc7826b66",
+          "sourceTriangles": 34224,
+          "triangles": 2774,
+          "errorMm": 0.1507
+        },
+        {
+          "id": "VERTEBRA_T7",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "a02439f29810d3f5b95140634c6899d5de0e64fc0c066e3e150b101fa5fbb88c",
+          "sourceTriangles": 35696,
+          "triangles": 2834,
+          "errorMm": 0.1523
+        },
+        {
+          "id": "VERTEBRA_T8",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "4ec528beb311b6f08c8abf056a2e5bffd1e0a7926d791b47f40a6b51dddf1dd5",
+          "sourceTriangles": 37368,
+          "triangles": 2900,
+          "errorMm": 0.1541
+        },
+        {
+          "id": "VERTEBRA_T9",
+          "region": "SPINAL_COLUMN",
+          "sourceSha256": "cc79491d970c0ab0d16bfddb9a195b49f2818998ee7351ab518f2591a48f46c8",
+          "sourceTriangles": 37596,
+          "triangles": 2908,
+          "errorMm": 0.1583
+        },
+        {
+          "id": "RIB_10_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "5db524edd7af95f957ea891297d1fb4d685edd1752e3bfa17f72ce72c6293fe9",
+          "sourceTriangles": 32932,
+          "triangles": 2722,
+          "errorMm": 0.1274
+        },
+        {
+          "id": "RIB_10_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "b5aa1da8bfd29a80dcea8ac4e01decbdef0f956ff8e6adf7a6512f693e9a8cd4",
+          "sourceTriangles": 29384,
+          "triangles": 2570,
+          "errorMm": 0.1235
+        },
+        {
+          "id": "RIB_11_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "ffd148b9753656c1ba784e350a0431937776d2f4c4195d20da09f3da82e815bd",
+          "sourceTriangles": 24276,
+          "triangles": 2336,
+          "errorMm": 0.1207
+        },
+        {
+          "id": "RIB_11_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "fa6d52d81c3a72bc6176786bba9ff252c6bf5fcd79b373fe9d73a3f382dbb341",
+          "sourceTriangles": 25440,
+          "triangles": 2392,
+          "errorMm": 0.1181
+        },
+        {
+          "id": "RIB_12_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "38d8c08a691779f86e35c2a9c560ddc9ada094833fab7c41c9834d5472334463",
+          "sourceTriangles": 14488,
+          "triangles": 1804,
+          "errorMm": 0.1009
+        },
+        {
+          "id": "RIB_12_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "93ec54ad3005d23746dc6e96ba582c19ddb3c432f3221f4576ac5b784218da2c",
+          "sourceTriangles": 18248,
+          "triangles": 2026,
+          "errorMm": 0.09802
+        },
+        {
+          "id": "RIB_1_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "241d337a9e7d1108b160311818070d7f9d2dd7889f5a16c3f4f0710eb052b76f",
+          "sourceTriangles": 26436,
+          "triangles": 2438,
+          "errorMm": 0.103
+        },
+        {
+          "id": "RIB_1_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "0af506a41bf460ea989b5750f473c342efb5cff81e5ebed105af9bb37985e066",
+          "sourceTriangles": 28760,
+          "triangles": 2544,
+          "errorMm": 0.1128
+        },
+        {
+          "id": "RIB_2_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "600067946dbd938a0117c1511382b9e9c7e28ef1c054dc1dc8f83de94a283353",
+          "sourceTriangles": 32536,
+          "triangles": 2706,
+          "errorMm": 0.1257
+        },
+        {
+          "id": "RIB_2_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "9034bdb3887b546106fdd3efc5d85d614680fe3f6246b0f8aa82a2eafa3a80e4",
+          "sourceTriangles": 30656,
+          "triangles": 2626,
+          "errorMm": 0.1325
+        },
+        {
+          "id": "RIB_3_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "ff91fb78e9d944438b82c54719cf4a9203dad1b4b47a87c6458de67f6cf0d2b6",
+          "sourceTriangles": 35420,
+          "triangles": 2822,
+          "errorMm": 0.1336
+        },
+        {
+          "id": "RIB_3_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "9143bf522b2cdeba6472a87fb31227ff48e118394d7a00012c8743a9c24327de",
+          "sourceTriangles": 33988,
+          "triangles": 2764,
+          "errorMm": 0.1322
+        },
+        {
+          "id": "RIB_4_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "d8842820d232088d64c12f59892ef97cc610d946ee03ec339f5b841cdec805e1",
+          "sourceTriangles": 37280,
+          "triangles": 2896,
+          "errorMm": 0.1374
+        },
+        {
+          "id": "RIB_4_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "cc68509513533558b282cef9966e8eaf83c6af59c44c7081fb5fb1af0fc5a4fb",
+          "sourceTriangles": 36372,
+          "triangles": 2860,
+          "errorMm": 0.1386
+        },
+        {
+          "id": "RIB_5_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "61c0defc7771f70c64f5f0f4542870272b76d0d28b41d8a8032c3c45ed0ba123",
+          "sourceTriangles": 39392,
+          "triangles": 2976,
+          "errorMm": 0.1396
+        },
+        {
+          "id": "RIB_5_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "c455926565d3805fb14950e6d3b2f37aa58a40f8a0aa9f5312dc3d16c5fa6028",
+          "sourceTriangles": 38752,
+          "triangles": 2952,
+          "errorMm": 0.1366
+        },
+        {
+          "id": "RIB_6_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "e91844eb898265bb24224ef0427c593a65a521fc6a20fe830004efa72cadc8be",
+          "sourceTriangles": 39196,
+          "triangles": 2970,
+          "errorMm": 0.1374
+        },
+        {
+          "id": "RIB_6_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "19deb834142eb48ddf09547ffdbc4e2262d6cb8eea74e6e599a167179651bacf",
+          "sourceTriangles": 40068,
+          "triangles": 3002,
+          "errorMm": 0.1305
+        },
+        {
+          "id": "RIB_7_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "1056370d172c8c7b02381524d63919f7835b2a776ab5b420b249ed3a5790c0e3",
+          "sourceTriangles": 42300,
+          "triangles": 3084,
+          "errorMm": 0.1332
+        },
+        {
+          "id": "RIB_7_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "a80a66e61a86bd44cad1e242fd9825432c49807e39b83c021c7bbba55bc7fa8c",
+          "sourceTriangles": 42824,
+          "triangles": 3104,
+          "errorMm": 0.132
+        },
+        {
+          "id": "RIB_8_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "7a4b97117d392871c81201bbb4a23865a8cfeee4d4cad4c29280917fdac77d10",
+          "sourceTriangles": 40976,
+          "triangles": 3036,
+          "errorMm": 0.1254
+        },
+        {
+          "id": "RIB_8_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "48a6db4d7a6ee66c890ff085f3e054033f928924548ae5027ae2141cba2d6d1c",
+          "sourceTriangles": 39952,
+          "triangles": 2998,
+          "errorMm": 0.1326
+        },
+        {
+          "id": "RIB_9_LEFT",
+          "region": "THORAX",
+          "sourceSha256": "7d0c1d088c728fa39de8c80c6fbf50a90c83c757009065db8fdb7edfcdfd7e81",
+          "sourceTriangles": 37384,
+          "triangles": 2900,
+          "errorMm": 0.1285
+        },
+        {
+          "id": "RIB_9_RIGHT",
+          "region": "THORAX",
+          "sourceSha256": "feb3c1ed2ad3b96b756e44a264c1e8b3db94d33bbf6b1297f199275bd001d7f9",
+          "sourceTriangles": 37680,
+          "triangles": 2912,
+          "errorMm": 0.1321
+        },
+        {
+          "id": "STERNUM",
+          "region": "THORAX",
+          "sourceSha256": "896732557208adaa75e569ac9d976223dda0db60ab8a16951277118483acc2ad",
+          "sourceTriangles": 61784,
+          "triangles": 3728,
+          "errorMm": 0.1701
+        },
+        {
+          "id": "CLAVICLE_LEFT",
+          "region": "UPPER_EXTREMITY_LEFT",
+          "sourceSha256": "c2fa2f35a11035d40d2d2eaa60f6fffb3851d7890a46c5c8ff92429d7615fa35",
+          "sourceTriangles": 37584,
+          "triangles": 2908,
+          "errorMm": 0.1073
+        },
+        {
+          "id": "HUMERUS_LEFT",
+          "region": "UPPER_EXTREMITY_LEFT",
+          "sourceSha256": "9431e76d848093fc3966e3b805d9a52ac13a349e8076811beac275f8f92432d5",
+          "sourceTriangles": 114436,
+          "triangles": 5074,
+          "errorMm": 0.1228
+        },
+        {
+          "id": "RADIUS_LEFT",
+          "region": "UPPER_EXTREMITY_LEFT",
+          "sourceSha256": "5f8c1007fa5f431fd56fa95408646e76043f2ac94467cc5f8c7d127393ab6baf",
+          "sourceTriangles": 51476,
+          "triangles": 3402,
+          "errorMm": 0.1132
+        },
+        {
+          "id": "SCAPULA_LEFT",
+          "region": "UPPER_EXTREMITY_LEFT",
+          "sourceSha256": "6a3808a243deca0c1dbca12775d8c41f33188f736d196efc138df86867bb6268",
+          "sourceTriangles": 147652,
+          "triangles": 5764,
+          "errorMm": 0.1524
+        },
+        {
+          "id": "ULNA_LEFT",
+          "region": "UPPER_EXTREMITY_LEFT",
+          "sourceSha256": "f1ad7953a1e693d6a275bbf31b24cc7087085435d64de87edd4b336daffd09ae",
+          "sourceTriangles": 57000,
+          "triangles": 3580,
+          "errorMm": 0.1236
+        },
+        {
+          "id": "CLAVICLE_RIGHT",
+          "region": "UPPER_EXTREMITY_RIGHT",
+          "sourceSha256": "4780e63652063450a50f84dd8b668683e30068cbccbec83e3b72495be1f3280c",
+          "sourceTriangles": 39768,
+          "triangles": 2990,
+          "errorMm": 0.1125
+        },
+        {
+          "id": "HUMERUS_RIGHT",
+          "region": "UPPER_EXTREMITY_RIGHT",
+          "sourceSha256": "475acd35ae0d5b8925ad6b47672d6cda6d71e6947e8c05ca4735f85c7897d3dd",
+          "sourceTriangles": 103084,
+          "triangles": 4816,
+          "errorMm": 0.104
+        },
+        {
+          "id": "RADIUS_RIGHT",
+          "region": "UPPER_EXTREMITY_RIGHT",
+          "sourceSha256": "2f2370fcb1cf556f93873c1c2c80014f86bead8acf6bfb563d0beb5c4692f565",
+          "sourceTriangles": 43800,
+          "triangles": 3138,
+          "errorMm": 0.1085
+        },
+        {
+          "id": "SCAPULA_RIGHT",
+          "region": "UPPER_EXTREMITY_RIGHT",
+          "sourceSha256": "837f3725a315bd443f0945fc8bf58f72397efb4c762171ae1fc6a301be33c274",
+          "sourceTriangles": 147092,
+          "triangles": 5752,
+          "errorMm": 0.1538
+        },
+        {
+          "id": "ULNA_RIGHT",
+          "region": "UPPER_EXTREMITY_RIGHT",
+          "sourceSha256": "291810ccbc225e3264a8fc91ec024784b29750297a3707a02063f23a90e7ffda",
+          "sourceTriangles": 28628,
+          "triangles": 2538,
+          "errorMm": 0.09892
+        }
+      ]
+    }
+  }
+}

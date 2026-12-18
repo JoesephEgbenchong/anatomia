@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+type: software
+title: "Anatomia — Interactive anatomy atlas and Wilson–Cowan laboratory"
+message: "Cite this software and the original datasets or model used in your work. Include the release or commit and your protocol."
+authors:
+  - name: Anatomia contributors
+    website: https://github.com/jessicaNono/anatomia/graphs/contributors
+version: "0.1.0"
+license: AGPL-3.0-only
+repository-code: https://github.com/jessicaNono/anatomia
+url: https://anatomia.filparty.com/
+keywords:
+  - anatomy
+  - scientific visualization
+  - computational neuroscience
+  - reproducibility

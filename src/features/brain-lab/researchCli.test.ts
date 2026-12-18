@@ -1,0 +1,53 @@
+// @vitest-environment node
+
+import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { expect, it } from "vitest";
+import { experimentJson, presetProtocol, simulate } from "./simulation";
+
+function run(directory: string, ...args: string[]) {
+  return execFileSync(process.execPath, [
+    "--disable-warning=MODULE_TYPELESS_PACKAGE_JSON", "scripts/run-experiment.mjs", "--out", directory, ...args,
+  ], { encoding: "utf8", stdio: "pipe" }).trim();
+}
+
+it("replays the reference pulse and records consistent file hashes in independent output directories", () => {
+  const directory = mkdtempSync(join(tmpdir(), "anatomia-run-"));
+  try {
+    const first = run(directory);
+    const protocol = join(first, "protocol.json");
+    expect(readFileSync(protocol, "utf8")).toBe(experimentJson(simulate(presetProtocol())));
+    const second = run(directory, "--protocol", protocol);
+    expect(second).not.toBe(first);
+    const summary = JSON.parse(readFileSync(join(first, "summary.json"), "utf8"));
+    expect(summary.sampleCount).toBe(2001);
+    expect(summary.peakAbsoluteDeltaE.timeMs).toBe(232);
+    expect(summary.peakAbsoluteDeltaE.value).toBeCloseTo(0.472594326446, 9);
+    expect(summary.maxStepDifference).toBeLessThan(2e-7);
+    for (const file of ["series.csv", "protocol.json"]) {
+      const bytes = readFileSync(join(first, file));
+      expect(createHash("sha256").update(bytes).digest("hex")).toBe(summary.sha256[file]);
+      expect(readFileSync(join(second, file), "utf8")).toBe(bytes.toString());
+    }
+  } finally {
+    rmSync(directory, { recursive: true, force: true });
+  }
+});
+
+it("rejects ambiguous inputs and inconsistent model metadata before writing results", () => {
+  const directory = mkdtempSync(join(tmpdir(), "anatomia-input-"));
+  try {
+    const file = join(directory, "protocol.json");
+    const doc = JSON.parse(experimentJson(simulate(presetProtocol())));
+    writeFileSync(file, JSON.stringify({ ...doc, solver: { ...doc.solver, timeUnit: "s" } }));
+    expect(() => run(directory, "--protocol", file)).toThrow(/format/);
+    expect(() => run(directory, "--preset", "invalid")).toThrow();
+    expect(() => run(directory, "--protocol", file, "--preset", "train")).toThrow();
+    expect(readdirSync(directory)).toEqual(["protocol.json"]);
+  } finally {
+    rmSync(directory, { recursive: true, force: true });
+  }
+});

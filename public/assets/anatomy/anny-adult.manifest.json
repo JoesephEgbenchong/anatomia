@@ -1,0 +1,66 @@
+{
+  "source": {
+    "name": "Human Mesh Modeling for Anny Body",
+    "version": "0.6.2",
+    "revision": "8f35dc2df1c4062fd2fae86734f9705de50c0c2b",
+    "url": "https://github.com/naver/anny/tree/v0.6.2",
+    "paper": "https://arxiv.org/abs/2511.03589",
+    "license": "Apache-2.0",
+    "baseAssetsLicense": "CC0-1.0",
+    "calibrationSha256": "92768aea7ce5d5bdc0f68c5d881291b92ee54de9aa4962aef64c63ce11d65d49"
+  },
+  "generator": {
+    "torch": "2.15.0",
+    "topology": "anny",
+    "localChanges": "none",
+    "facialActions": "none",
+    "fixedParameters": {
+      "height": 0.5,
+      "muscle": 0.125
+    }
+  },
+  "ageMapping": [
+    {
+      "years": 18,
+      "parameter": 0.77
+    },
+    {
+      "years": 64,
+      "parameter": 0.83
+    },
+    {
+      "years": 90,
+      "parameter": 0.9260869565217391
+    }
+  ],
+  "frameOrder": [
+    "younger-0.0",
+    "younger-0.5",
+    "younger-1.0",
+    "older-0.0",
+    "older-0.5",
+    "older-1.0"
+  ],
+  "densityKgM3": 980,
+  "coordinates": {
+    "unit": "m",
+    "up": "+Z",
+    "anterior": "-Y"
+  },
+  "models": {
+    "male": {
+      "file": "anny-adult-male.glb",
+      "bytes": 1154512,
+      "sha256": "713a7ec9b9adbf18228d8d24e2abada8dabd929e84bb584aa6a372b9825805d7",
+      "vertices": 13718,
+      "triangles": 27420
+    },
+    "female": {
+      "file": "anny-adult-female.glb",
+      "bytes": 1154516,
+      "sha256": "f389e6ee48ec4e1d7d6e8b54b15a571aa671998b5aa11e0853e6e70dd246d3fe",
+      "vertices": 13718,
+      "triangles": 27420
+    }
+  }
+}

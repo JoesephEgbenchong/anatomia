@@ -1,0 +1,2 @@
+inventory_id,status,owner,location,device_manufacturer,device_model,device_year,os_name,os_version,browser_name,browser_version,cpu,ram_gb,gpu,webgl_version,max_texture_size,screen_css_px,device_pixel_ratio,input_methods,connection_profile,available_from,last_verified_at,notes
+QA-TEMPLATE-001,PENDING,UNASSIGNED,TBD,TBD,TBD,,TBD,,TBD,,TBD,,TBD,TBD,,,TBD,TBD,TBD,,,Template only; replace with a real device record
