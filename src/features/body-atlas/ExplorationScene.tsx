@@ -1,14 +1,19 @@
 import { useGLTF } from "@react-three/drei";
 import { useThree, type ThreeEvent } from "@react-three/fiber";
-import { useEffect, useLayoutEffect, useMemo } from "react";
-import { Box3, DoubleSide, Group, Mesh, MeshStandardMaterial, PerspectiveCamera, Sphere, Vector3 } from "three";
+import { useEffect, useLayoutEffect, useMemo, useRef } from "react";
+import { Box3, DoubleSide, Group, Mesh, MeshStandardMaterial, PerspectiveCamera, Sphere, Vector2, Vector3 } from "three";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
+import { useViewerTheme } from "../../components/viewerTheme";
 import { SceneAnnotation, type AnnotationRef } from "../technical-demo/SceneAnnotation";
 import { SceneCamera, type ViewRequest } from "../technical-demo/SceneCamera";
 import { FrameStatus } from "../technical-demo/SceneFrameStatus";
 import type { ExplorationMesh } from "./explorationCatalog";
 
 const front = new Vector3(0, -1, 0);
+const noHover: ReadonlySet<string> = new Set();
+/** Hover is probed once the pointer rests, not on every move: the overview holds ~400k triangles. */
+const hoverRest = 60;
+const skipRaycast = () => {};
 type Parts = Record<string, ExplorationMesh>;
 
 export type ExplorationSceneProps = {
@@ -25,6 +30,12 @@ export type ExplorationSceneProps = {
   annotation: AnnotationRef;
   onSelect(id: string): void;
   onReady(detail: { meshes: number; triangles: number }): void;
+  /** Mesh ids to light up, from a hovered list row or the hovered structure. */
+  hovered?: readonly string[] | null;
+  /** Fade everything else, used when the hover comes from the list. */
+  hoverFocus?: boolean;
+  /** The mesh under a resting mouse pointer, or null. */
+  onHover?(id: string | null): void;
 };
 
 export function clearExplorationAssets(visible: string[], parts: Parts, envelope: ExplorationMesh) {
@@ -35,7 +46,11 @@ export function clearExplorationAssets(visible: string[], parts: Parts, envelope
 function ViewOutline({ asset, node }: ExplorationMesh) {
   const { scene } = useGLTF(asset);
   const envelope = scene.getObjectByName(node);
-  const material = useMemo(() => new MeshStandardMaterial({ color: "#8198a4", transparent: true, opacity: 0.23, depthWrite: false }), []);
+  // Glass on the dark lightbox, a soft grey silhouette on the light one.
+  const theme = useViewerTheme();
+  const material = useMemo(() => new MeshStandardMaterial(theme === "dark"
+    ? { color: "#b9dbe5", emissive: "#16323b", transparent: true, opacity: 0.2, depthWrite: false }
+    : { color: "#8198a4", transparent: true, opacity: 0.23, depthWrite: false }), [theme]);
   useEffect(() => () => material.dispose(), [material]);
   if (!(envelope instanceof Mesh)) throw new Error("Missing atlas envelope");
   return <mesh dispose={null} geometry={envelope.geometry} material={material} />;
@@ -77,10 +92,10 @@ function packMeshes(scene: Group, entries: [string, ExplorationMesh][]) {
 
 type PackProps = {
   asset: string; entries: [string, ExplorationMesh][]; selected: string | null;
-  annotation: AnnotationRef; onSelect(id: string): void;
+  annotation: AnnotationRef; onSelect(id: string): void; hovered: ReadonlySet<string>; hoverFocus: boolean;
 };
 
-function ExplorationPack({ asset, entries, selected, annotation, onSelect }: PackProps) {
+function ExplorationPack({ asset, entries, selected, annotation, onSelect, hovered, hoverFocus }: PackProps) {
   const { scene } = useGLTF(asset);
   const source = useMemo(() => packMeshes(scene, entries), [entries, scene]);
   const batches = useMemo(() => {
@@ -108,7 +123,17 @@ function ExplorationPack({ asset, entries, selected, annotation, onSelect }: Pac
   const highlight = useMemo(() => active ? new Mesh(active.geometry,
     new MeshStandardMaterial({ color: "#169b9a", roughness: 0.66, side: DoubleSide })) : null, [active]);
 
+  // Shared hover materials: a solid accent when the rest is faded, a translucent wash over the model otherwise.
+  const hoverMaterials = useMemo(() => ({
+    solid: new MeshStandardMaterial({ color: "#1aa3a1", emissive: "#0b5d63", emissiveIntensity: 0.35, roughness: 0.6, side: DoubleSide }),
+    wash: new MeshStandardMaterial({ color: "#2cc2bd", emissive: "#0b5d63", emissiveIntensity: 0.45, roughness: 0.6, side: DoubleSide,
+      transparent: true, opacity: 0.62, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1 }),
+  }), []);
+  const lit = useMemo(() => source.filter(({ id }) => hovered.has(id) && id !== selected), [hovered, selected, source]);
+  const focusing = hoverFocus && hovered.size > 0;
+
   useEffect(() => () => highlight?.material.dispose(), [highlight]);
+  useEffect(() => () => { hoverMaterials.solid.dispose(); hoverMaterials.wash.dispose(); }, [hoverMaterials]);
   useEffect(() => () => {
     for (const { geometry, merged, normal, faded } of batches) {
       if (merged) geometry.dispose();
@@ -125,12 +150,14 @@ function ExplorationPack({ asset, entries, selected, annotation, onSelect }: Pac
 
   return <>
     {batches.filter(({ ranges }) => ranges.length > 1 || ranges[0].id !== selected).map(({ color, geometry, normal, faded, ranges }) =>
-      <mesh key={color} dispose={null} geometry={geometry} material={selected ? faded : normal} onClick={(event) => {
+      <mesh key={color} dispose={null} geometry={geometry} material={selected || focusing ? faded : normal} userData={{ atlasRanges: ranges }} onClick={(event) => {
       const face = event.faceIndex;
       if (typeof face !== "number") return;
       const part = ranges.find(({ end }) => face < end);
       if (part) pick(event, part.id);
     }} />)}
+    {lit.map(({ id, geometry }) => <mesh key={`hover-${id}`} dispose={null} geometry={geometry} raycast={skipRaycast}
+      renderOrder={2} material={focusing ? hoverMaterials.solid : hoverMaterials.wash} />)}
     {highlight && active && <>
       <primitive object={highlight} onClick={(event: ThreeEvent<MouseEvent>) => pick(event, active.id)} />
       <SceneAnnotation mesh={highlight} overlay={annotation} />
@@ -138,7 +165,64 @@ function ExplorationPack({ asset, entries, selected, annotation, onSelect }: Pac
   </>;
 }
 
-export function ExplorationScene({ visible, parts, envelope, selected, isolated, outline, zoomed, reset, view, annotation, onSelect, onReady }: ExplorationSceneProps) {
+/** Reports the part under a resting mouse pointer. Touch input and drags never probe. */
+function HoverProbe({ onHover }: { onHover(id: string | null): void }) {
+  const gl = useThree((state) => state.gl);
+  const camera = useThree((state) => state.camera);
+  const scene = useThree((state) => state.scene);
+  const raycaster = useThree((state) => state.raycaster);
+  const report = useRef(onHover);
+  useEffect(() => { report.current = onHover; }, [onHover]);
+
+  useEffect(() => {
+    const element = gl.domElement;
+    const pointer = new Vector2();
+    let timer: number | undefined;
+    let last: string | null = null;
+    const emit = (id: string | null) => {
+      if (id === last) return;
+      last = id;
+      element.style.cursor = id ? "pointer" : "";
+      report.current(id);
+    };
+    const probe = (x: number, y: number) => {
+      const bounds = element.getBoundingClientRect();
+      pointer.set((x - bounds.left) / bounds.width * 2 - 1, -(y - bounds.top) / bounds.height * 2 + 1);
+      raycaster.setFromCamera(pointer, camera);
+      const targets: Mesh[] = [];
+      scene.traverseVisible((node) => { if (node instanceof Mesh && node.userData.atlasRanges) targets.push(node); });
+      const hit = raycaster.intersectObjects(targets, false)[0];
+      const ranges = hit?.object.userData.atlasRanges as { id: string; end: number }[] | undefined;
+      const face = hit?.faceIndex;
+      emit(ranges && typeof face === "number" ? ranges.find(({ end }) => face < end)?.id ?? null : null);
+    };
+    const move = (event: PointerEvent) => {
+      window.clearTimeout(timer);
+      if (event.pointerType !== "mouse" || event.buttons) { emit(null); return; }
+      const { clientX, clientY } = event;
+      timer = window.setTimeout(() => probe(clientX, clientY), hoverRest);
+    };
+    const leave = () => { window.clearTimeout(timer); emit(null); };
+    element.addEventListener("pointermove", move);
+    element.addEventListener("pointerleave", leave);
+    element.addEventListener("pointerdown", leave);
+    return () => {
+      window.clearTimeout(timer);
+      element.removeEventListener("pointermove", move);
+      element.removeEventListener("pointerleave", leave);
+      element.removeEventListener("pointerdown", leave);
+      element.style.cursor = "";
+      if (last) report.current(null);
+    };
+  }, [camera, gl, raycaster, scene]);
+  return null;
+}
+
+export function ExplorationScene({ visible, parts, envelope, selected, isolated, outline, zoomed, reset, view, annotation, onSelect, onReady,
+  hovered, hoverFocus = false, onHover }: ExplorationSceneProps) {
+  const hoveredSet = useMemo(() => hovered?.length ? new Set(hovered) : noHover, [hovered]);
+  // Only fade the model when the hovered structure is actually on screen.
+  const focusing = hoverFocus && hoveredSet.size > 0 && visible.some((id) => hoveredSet.has(id));
   const packs = useMemo(() => {
     const byAsset = new Map<string, [string, ExplorationMesh][]>();
     for (const id of visible) {
@@ -160,7 +244,8 @@ export function ExplorationScene({ visible, parts, envelope, selected, isolated,
   return <>
     {outline && !isolated && !packs.has(envelope.asset) && <ViewOutline {...envelope} />}
     {[...packs].map(([asset, entries]) => <ExplorationPack key={asset} asset={asset} entries={entries}
-      selected={selected} annotation={annotation} onSelect={onSelect} />)}
+      selected={selected} annotation={annotation} onSelect={onSelect} hovered={hoveredSet} hoverFocus={focusing} />)}
+    {onHover && <HoverProbe onHover={onHover} />}
     <AdaptiveNear box={focus} />
     <SceneCamera box={focus} direction={front} overview={!isolated} upright={focus === overview} resetRequest={reset} viewRequest={view} />
     <FrameStatus onReady={onReady} detail={detail} />
