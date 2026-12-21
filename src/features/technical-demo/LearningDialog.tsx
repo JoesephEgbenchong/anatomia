@@ -10,8 +10,6 @@ const tour = [
   { title: "Valves", body: "Les valves orientent le flux. Leur géométrie est statique, sans simulation biomécanique." },
   { title: "Circulation", body: "L’animation proposée est une illustration pédagogique du rythme." },
 ];
-/** Long enough to read the verdict, short enough not to feel like waiting. */
-const answerPause = 750;
 const focusable = 'button:not(:disabled), [href], input:not(:disabled), select:not(:disabled), [tabindex]:not([tabindex="-1"])';
 
 export function LearningDialog({ mode, locale, onClose }: { mode: LearningMode; locale: Locale; onClose(): void }) {
@@ -22,7 +20,13 @@ export function LearningDialog({ mode, locale, onClose }: { mode: LearningMode; 
   const [quizStep, setQuizStep] = useState(0);
   const [answers, setAnswers] = useState<number[]>([]);
   const [picked, setPicked] = useState<number | null>(null);
-  const advance = useRef<number | undefined>(undefined);
+  const heading = useRef<HTMLHeadingElement>(null);
+  const proceed = useRef<HTMLButtonElement>(null);
+  /**
+   * Where focus goes after the next render. Steps are keyed so they re-enter with a transition, which unmounts the
+   * focused control: without this, focus would fall back to <body> and the keyboard user would leave the dialog.
+   */
+  const [focusTo, setFocusTo] = useState<{ target: "heading" | "proceed" } | null>(null);
 
   useEffect(() => { closeRef.current = onClose; }, [onClose]);
 
@@ -52,24 +56,34 @@ export function LearningDialog({ mode, locale, onClose }: { mode: LearningMode; 
     document.addEventListener("keydown", onKey);
     return () => {
       document.removeEventListener("keydown", onKey);
-      window.clearTimeout(advance.current);
       returnTo?.focus({ preventScroll: true });
     };
   }, []);
 
+  useEffect(() => {
+    if (!focusTo) return;
+    (focusTo.target === "proceed" ? proceed.current : heading.current)?.focus({ preventScroll: true });
+  }, [focusTo]);
+
+  // The verdict stays on screen until the learner moves on: no timer decides how long they get to read it.
   const choose = (index: number) => {
     if (picked !== null) return;
     setPicked(index);
-    advance.current = window.setTimeout(() => {
-      setAnswers((value) => [...value, index]);
-      setQuizStep((value) => value + 1);
-      setPicked(null);
-    }, answerPause);
+    setFocusTo({ target: "proceed" });
+  };
+  const nextQuestion = () => {
+    if (picked === null) return;
+    setAnswers((value) => [...value, picked]);
+    setQuizStep((value) => value + 1);
+    setPicked(null);
+    setFocusTo({ target: "heading" });
   };
   const restart = () => {
     setQuizStep(0);
     setAnswers([]);
+    setFocusTo({ target: "heading" });
   };
+  const lastTourStep = tourStep === tour.length - 1;
 
   const score = answers.reduce((total, answer, index) => total + (answer === quiz[index][4] ? 1 : 0), 0);
   const question = quiz[quizStep];
@@ -81,30 +95,42 @@ export function LearningDialog({ mode, locale, onClose }: { mode: LearningMode; 
       <button className="modal-close" aria-label={t.closeDialog} onClick={onClose}><Icon name="close" /></button>
       {locale !== "fr" && <p className="translation-pending">Contenu guidé disponible en français · traduction {locale.toUpperCase()} en attente.</p>}
       {mode === "quiz" && <div className="quiz-progress" aria-hidden="true"><span style={{ scale: `${Math.min(answers.length, quiz.length) / quiz.length} 1` }} /></div>}
-      {mode === "tour" ? <div className="learning-step" key={`tour-${tourStep}`}>
-        <span className="section-kicker">{t.step} {tourStep + 1} / {tour.length}</span>
-        <h2 id={headingId}>{tour[tourStep].title}</h2>
-        <p>{tour[tourStep].body}</p>
-        <div className="modal-actions">
-          <button disabled={tourStep === 0} onClick={() => setTourStep((v) => v - 1)}>{t.previous}</button>
-          <button onClick={() => tourStep === tour.length - 1 ? onClose() : setTourStep((v) => v + 1)}>{tourStep === tour.length - 1 ? t.finish : t.next}</button>
+      {mode === "tour" ? <>
+        {/* Only the step content is keyed: the buttons stay mounted, so focus stays on "Next" from step to step. */}
+        <div aria-live="polite">
+          <div className="learning-step" key={`tour-${tourStep}`}>
+            <span className="section-kicker">{t.step} {tourStep + 1} / {tour.length}</span>
+            <h2 id={headingId} ref={heading} tabIndex={-1}>{tour[tourStep].title}</h2>
+            <p>{tour[tourStep].body}</p>
+          </div>
         </div>
-      </div> : question ? <div className="learning-step" key={`quiz-${quizStep}`}>
+        <div className="modal-actions">
+          {/* aria-disabled rather than disabled: a disabled button drops the focus it holds. */}
+          <button type="button" aria-disabled={tourStep === 0 || undefined}
+            onClick={() => { if (tourStep > 0) setTourStep((v) => v - 1); }}>{t.previous}</button>
+          <button type="button" onClick={() => lastTourStep ? onClose() : setTourStep((v) => v + 1)}>{lastTourStep ? t.finish : t.next}</button>
+        </div>
+      </> : question ? <div className="learning-step" key={`quiz-${quizStep}`}>
         <span className="section-kicker">{t.question} {quizStep + 1} / {quiz.length}</span>
-        <h2 id={headingId}>{question[0]}</h2>
+        <h2 id={headingId} ref={heading} tabIndex={-1}>{question[0]}</h2>
         <div className="quiz-options" data-answered={picked !== null || undefined}>
           {question.slice(1, 4).map((option, index) => {
             const verdict = picked === null ? undefined : index === correct ? "correct" : index === picked ? "wrong" : "idle";
-            return <button key={String(option)} data-verdict={verdict} aria-disabled={picked !== null || undefined}
+            return <button type="button" key={String(option)} data-verdict={verdict} aria-disabled={picked !== null || undefined}
               onClick={() => choose(index)}>{option}</button>;
           })}
         </div>
         <p className="quiz-verdict" role="status">{picked === null ? "" : picked === correct ? t.correct : `${t.incorrect} ${question[(correct as number) + 1]}`}</p>
+        <div className="modal-actions">
+          <button type="button" ref={proceed} disabled={picked === null} onClick={nextQuestion}>
+            {quizStep === quiz.length - 1 ? t.finish : t.next}
+          </button>
+        </div>
       </div> : <div className="learning-step" key="score">
         <span className="section-kicker">{t.score}</span>
-        <h2 id={headingId}>{score} / {quiz.length}</h2>
+        <h2 id={headingId} ref={heading} tabIndex={-1}>{score} / {quiz.length}</h2>
         <p>{score >= 8 ? "Très bon résultat." : "Explorez à nouveau les structures puis réessayez."}</p>
-        <button className="primary-action" onClick={restart}>{t.restart}</button>
+        <button type="button" className="primary-action" onClick={restart}>{t.restart}</button>
       </div>}
     </div>
   </div>;

@@ -1,5 +1,5 @@
 import { useGLTF } from "@react-three/drei";
-import { useThree, type ThreeEvent } from "@react-three/fiber";
+import { useFrame, useThree, type ThreeEvent } from "@react-three/fiber";
 import { useEffect, useLayoutEffect, useMemo, useRef } from "react";
 import { Box3, DoubleSide, Group, Mesh, MeshStandardMaterial, PerspectiveCamera, Sphere, Vector2, Vector3 } from "three";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
@@ -8,11 +8,16 @@ import { SceneAnnotation, type AnnotationRef } from "../technical-demo/SceneAnno
 import { SceneCamera, type ViewRequest } from "../technical-demo/SceneCamera";
 import { FrameStatus } from "../technical-demo/SceneFrameStatus";
 import type { ExplorationMesh } from "./explorationCatalog";
+import { createHoverTracker, partAtFace, screenDrift, type PartRange } from "./hoverTracker";
 
 const front = new Vector3(0, -1, 0);
 const noHover: ReadonlySet<string> = new Set();
 /** Hover is probed once the pointer rests, not on every move: the overview holds ~400k triangles. */
 const hoverRest = 60;
+/** Below a pixel the cursor is still over the same spot. */
+const stillPixels = 1;
+/** Beyond this the model has visibly jumped (a wheel step, a recentre): the label may be wrong, so it hides at once. */
+const jumpPixels = 8;
 const skipRaycast = () => {};
 type Parts = Record<string, ExplorationMesh>;
 
@@ -120,8 +125,13 @@ function ExplorationPack({ asset, entries, selected, annotation, onSelect, hover
     });
   }, [asset, source]);
   const active = source.find(({ id }) => id === selected);
-  const highlight = useMemo(() => active ? new Mesh(active.geometry,
-    new MeshStandardMaterial({ color: "#169b9a", roughness: 0.66, side: DoubleSide })) : null, [active]);
+  const highlight = useMemo(() => {
+    if (!active) return null;
+    const mesh = new Mesh(active.geometry, new MeshStandardMaterial({ color: "#169b9a", roughness: 0.66, side: DoubleSide }));
+    // Same ranges contract as the batches, so hover and click resolve the highlighted organ identically.
+    mesh.userData.atlasRanges = [{ id: active.id, end: Infinity }] satisfies PartRange[];
+    return mesh;
+  }, [active]);
 
   // Shared hover materials: a solid accent when the rest is faded, a translucent wash over the model otherwise.
   const hoverMaterials = useMemo(() => ({
@@ -151,10 +161,8 @@ function ExplorationPack({ asset, entries, selected, annotation, onSelect, hover
   return <>
     {batches.filter(({ ranges }) => ranges.length > 1 || ranges[0].id !== selected).map(({ color, geometry, normal, faded, ranges }) =>
       <mesh key={color} dispose={null} geometry={geometry} material={selected || focusing ? faded : normal} userData={{ atlasRanges: ranges }} onClick={(event) => {
-      const face = event.faceIndex;
-      if (typeof face !== "number") return;
-      const part = ranges.find(({ end }) => face < end);
-      if (part) pick(event, part.id);
+      const part = partAtFace(ranges, event.faceIndex);
+      if (part) pick(event, part);
     }} />)}
     {lit.map(({ id, geometry }) => <mesh key={`hover-${id}`} dispose={null} geometry={geometry} raycast={skipRaycast}
       renderOrder={2} material={focusing ? hoverMaterials.solid : hoverMaterials.wash} />)}
@@ -165,7 +173,12 @@ function ExplorationPack({ asset, entries, selected, annotation, onSelect, hover
   </>;
 }
 
-/** Reports the part under a resting mouse pointer. Touch input and drags never probe. */
+/**
+ * Reports the part under a resting mouse pointer. Touch input and drags never probe.
+ * The camera can move while the pointer stays still (wheel zoom, damping, recentring, resize), so camera motion
+ * clears the hit and the pointer is probed again once the view settles: the label never names an organ that has
+ * slid out from under the cursor.
+ */
 function HoverProbe({ onHover }: { onHover(id: string | null): void }) {
   const gl = useThree((state) => state.gl);
   const camera = useThree((state) => state.camera);
@@ -173,48 +186,77 @@ function HoverProbe({ onHover }: { onHover(id: string | null): void }) {
   const raycaster = useThree((state) => state.raycaster);
   const report = useRef(onHover);
   useEffect(() => { report.current = onHover; }, [onHover]);
+  const get = useThree((state) => state.get);
+  const tracker = useRef<ReturnType<typeof createHoverTracker> | null>(null);
+  /** The 3D point that sat under the cursor at the last probe, and where the cursor was. */
+  const anchor = useRef<{ point: Vector3; x: number; y: number } | null>(null);
+  const projected = useMemo(() => new Vector3(), []);
 
   useEffect(() => {
     const element = gl.domElement;
     const pointer = new Vector2();
-    let timer: number | undefined;
-    let last: string | null = null;
-    const emit = (id: string | null) => {
-      if (id === last) return;
-      last = id;
-      element.style.cursor = id ? "pointer" : "";
-      report.current(id);
-    };
-    const probe = (x: number, y: number) => {
-      const bounds = element.getBoundingClientRect();
-      pointer.set((x - bounds.left) / bounds.width * 2 - 1, -(y - bounds.top) / bounds.height * 2 + 1);
-      raycaster.setFromCamera(pointer, camera);
-      const targets: Mesh[] = [];
-      scene.traverseVisible((node) => { if (node instanceof Mesh && node.userData.atlasRanges) targets.push(node); });
-      const hit = raycaster.intersectObjects(targets, false)[0];
-      const ranges = hit?.object.userData.atlasRanges as { id: string; end: number }[] | undefined;
-      const face = hit?.faceIndex;
-      emit(ranges && typeof face === "number" ? ranges.find(({ end }) => face < end)?.id ?? null : null);
-    };
+    const hover = createHoverTracker({
+      rest: hoverRest,
+      emit(id) {
+        element.style.cursor = id ? "pointer" : "";
+        report.current(id);
+      },
+      probe(x, y) {
+        const bounds = element.getBoundingClientRect();
+        if (x < bounds.left || x > bounds.right || y < bounds.top || y > bounds.bottom) return null;
+        pointer.set((x - bounds.left) / bounds.width * 2 - 1, -(y - bounds.top) / bounds.height * 2 + 1);
+        raycaster.setFromCamera(pointer, camera);
+        const targets: Mesh[] = [];
+        scene.traverseVisible((node) => { if (node instanceof Mesh && node.userData.atlasRanges) targets.push(node); });
+        const hit = raycaster.intersectObjects(targets, false)[0];
+        // Remember what was under the cursor (or empty space at the model's depth) to tell real motion from noise.
+        const target = (get().controls as { target?: Vector3 } | null)?.target;
+        const depth = target ? camera.position.distanceTo(target) : camera.position.length();
+        anchor.current = { point: hit ? hit.point.clone() : raycaster.ray.at(depth, new Vector3()), x, y };
+        return partAtFace(hit?.object.userData.atlasRanges as PartRange[] | undefined, hit?.faceIndex);
+      },
+    });
+    tracker.current = hover;
     const move = (event: PointerEvent) => {
-      window.clearTimeout(timer);
-      if (event.pointerType !== "mouse" || event.buttons) { emit(null); return; }
-      const { clientX, clientY } = event;
-      timer = window.setTimeout(() => probe(clientX, clientY), hoverRest);
+      if (event.pointerType !== "mouse" || event.buttons) anchor.current = null;
+      hover.pointerMove(event.clientX, event.clientY, event.pointerType === "mouse", event.buttons);
     };
-    const leave = () => { window.clearTimeout(timer); emit(null); };
+    const gone = () => {
+      anchor.current = null;
+      hover.pointerGone();
+    };
     element.addEventListener("pointermove", move);
-    element.addEventListener("pointerleave", leave);
-    element.addEventListener("pointerdown", leave);
+    element.addEventListener("pointerleave", gone);
+    element.addEventListener("pointerdown", gone);
     return () => {
-      window.clearTimeout(timer);
+      tracker.current = null;
+      anchor.current = null;
       element.removeEventListener("pointermove", move);
-      element.removeEventListener("pointerleave", leave);
-      element.removeEventListener("pointerdown", leave);
+      element.removeEventListener("pointerleave", gone);
+      element.removeEventListener("pointerdown", gone);
       element.style.cursor = "";
-      if (last) report.current(null);
+      if (hover.dispose()) report.current(null);
     };
-  }, [camera, gl, raycaster, scene]);
+  }, [camera, get, gl, raycaster, scene]);
+
+  /*
+   * Runs on rendered frames only (on-demand loop), which is exactly when the view can have changed. Motion is judged
+   * where the visitor is looking: how far the point under the cursor has slid on screen. Camera matrices are useless
+   * for this: the controls rebuild them every frame (float noise), and after a rotation the damping keeps applying a
+   * leftover nudge of ~0.001 mm on every redraw, including the redraw caused by the hover highlight itself. Both are
+   * invisible, yet counting them as motion hid and re-showed the tooltip in a loop.
+   */
+  useFrame(() => {
+    const last = anchor.current;
+    if (!last) return;
+    // Controls have moved the camera this frame but the renderer only refreshes its matrices later in the frame.
+    camera.updateMatrixWorld();
+    projected.copy(last.point).project(camera);
+    const drift = screenDrift(projected, gl.domElement.getBoundingClientRect(), last);
+    if (drift <= stillPixels) return;
+    if (drift > jumpPixels) tracker.current?.viewMoved();
+    else tracker.current?.viewNudged();
+  });
   return null;
 }
 

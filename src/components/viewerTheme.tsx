@@ -8,18 +8,31 @@ import { Icon } from "./Icon";
 /**
  * The 3D viewer can be a dark lightbox (default) or a light drafting table.
  * The choice is a per-browser convenience: kept in localStorage, shared by the atlas and the brain lab,
- * and synced across tabs. Storage failures simply fall back to the default.
+ * and synced across tabs. The live value is held in memory; persistence is optional, so a browser that denies
+ * storage (private mode, quota, policy) still switches theme for the page's lifetime.
  */
 export type ViewerTheme = "dark" | "light";
 
 const key = "anatomia:viewer-theme";
 const changeEvent = "anatomia:viewer-theme";
+const parse = (value: string | null): ViewerTheme => value === "light" ? "light" : "dark";
+
+/** In-memory source of truth, seeded once from storage. */
+let current: ViewerTheme | null = null;
 
 function read(): ViewerTheme {
-  try { return window.localStorage.getItem(key) === "light" ? "light" : "dark"; } catch { return "dark"; }
+  if (current === null) {
+    try { current = parse(window.localStorage.getItem(key)); } catch { current = "dark"; }
+  }
+  return current;
 }
 function subscribe(onChange: () => void) {
-  const onStorage = (event: StorageEvent) => { if (event.key === key) onChange(); };
+  const onStorage = (event: StorageEvent) => {
+    // Another tab changed (or cleared) the theme: adopt it without touching storage again.
+    if (event.key !== key && event.key !== null) return;
+    current = parse(event.key === null ? null : event.newValue);
+    onChange();
+  };
   window.addEventListener("storage", onStorage);
   window.addEventListener(changeEvent, onChange);
   return () => {
@@ -32,7 +45,11 @@ export function useViewerTheme(): ViewerTheme {
   return useSyncExternalStore(subscribe, read, () => "dark");
 }
 
+/** Test hook: forget the in-memory value so the next read seeds from storage again. */
+export function resetViewerThemeCache() { current = null; }
+
 function apply(next: ViewerTheme) {
+  current = next;
   try { window.localStorage.setItem(key, next); } catch { /* storage unavailable: theme lasts for this page only */ }
   window.dispatchEvent(new Event(changeEvent));
 }

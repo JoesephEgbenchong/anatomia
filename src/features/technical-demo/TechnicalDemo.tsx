@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { BrandMark } from "../../components/BrandMark";
 import { DonateLink } from "../../components/DonateLink";
+import { useFitLevel } from "../../components/useFitLevel";
 import { Icon } from "../../components/Icon";
 import { useViewerTheme, ViewerThemeToggle } from "../../components/viewerTheme";
 import { SourceLink } from "../../components/SourceLink";
@@ -104,6 +105,7 @@ export function TechnicalDemo() {
   const detailsContent = useRef<HTMLDivElement>(null);
   const detailsTrigger = useRef<HTMLButtonElement>(null);
   const [learning, setLearning] = useState<LearningMode | null>(null);
+  const topbar = useRef<HTMLElement>(null);
   const closeLearning = useCallback(() => setLearning(null), []);
   const [hintsDone, setHintsDone] = useState(false);
   const viewerTheme = useViewerTheme();
@@ -163,6 +165,8 @@ export function TechnicalDemo() {
   const bones = useMemo(() => skeleton ? visibleBones(bodyReference, locale, boneRegion, boneQuery) : [],
     [bodyReference, boneQuery, boneRegion, locale, skeleton]);
   const focused = Boolean(organ || personalBody || (explorationMode && explorationId) || systemMode || cellMode || isolated || detached);
+  // The top bar sheds detail step by step (see .topbar[data-fit]) until it fits: labels vary by language and the donation link is optional.
+  useFitLevel(topbar, 5, [locale, focused, Boolean(organ || morphology)]);
   const current = structures.find((item) => item.key === selected) ?? null;
   const relatedCell = cellForOrgan(organ ?? selected);
   const filtered = useMemo(() => structures.filter((item) => (system === "all" || item.system === system) && `${item.name[locale]} ${item.latin}`.toLowerCase().includes(query.toLowerCase())), [locale, query, system]);
@@ -451,10 +455,10 @@ export function TechnicalDemo() {
   }, [ready, visibleError]);
 
   return <main className="laboratory-shell">
-    <header className="topbar">
+    <header className="topbar" ref={topbar}>
       {!organ && !morphology && <button className="mobile-panel-button" onClick={() => { setLeftOpen((v) => !v); setRightOpen(false); }} aria-label={explorationMode ? atlasText.browse : cellMode ? cells.panel : systemMode ? systemText.title : skeleton ? body.select : t.library} aria-controls="structure-library" aria-expanded={leftOpen}><Icon name="menu" /></button>}
       <a className="brand" href="#viewer" aria-label="Anatomia"><BrandMark /><span><strong>Anatomia</strong><small>Human explorer</small></span></a>
-      {focused && <button className="return-button" onClick={cell ? () => openCell(null) : resetExperience}><Icon name="back" size={16} /> {t.backToBody}</button>}
+      {focused && <button className="return-button" onClick={cell ? () => openCell(null) : resetExperience}><Icon name="back" size={16} /> <span className="return-label">{t.backToBody}</span></button>}
       <nav className="main-nav"><button className="nav-active" onClick={() => explorationMode ? resetExperience() : changeBodyMode("exploration")}>{t.explore}</button><button aria-haspopup="dialog" aria-expanded={learning === "tour"} onClick={() => setLearning("tour")}>{t.learn}</button><button aria-haspopup="dialog" aria-expanded={learning === "quiz"} onClick={() => setLearning("quiz")}>{t.quiz}</button><Link href={`/cerveau?lang=${locale}`} prefetch={false}>{brainNavName[locale]}</Link></nav>
       <div className="topbar-meta">
         <span className="m0-badge">{t.badge}</span>
