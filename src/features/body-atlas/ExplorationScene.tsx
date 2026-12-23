@@ -1,6 +1,6 @@
 import { useGLTF } from "@react-three/drei";
 import { useFrame, useThree, type ThreeEvent } from "@react-three/fiber";
-import { useEffect, useLayoutEffect, useMemo, useRef } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, type RefObject } from "react";
 import { Box3, DoubleSide, Group, Mesh, MeshStandardMaterial, PerspectiveCamera, Sphere, Vector2, Vector3 } from "three";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import { useViewerTheme } from "../../components/viewerTheme";
@@ -8,7 +8,7 @@ import { SceneAnnotation, type AnnotationRef } from "../technical-demo/SceneAnno
 import { SceneCamera, type ViewRequest } from "../technical-demo/SceneCamera";
 import { FrameStatus } from "../technical-demo/SceneFrameStatus";
 import type { ExplorationMesh } from "./explorationCatalog";
-import { createHoverTracker, partAtFace, screenDrift, type PartRange } from "./hoverTracker";
+import { canvasReach, createHoverTracker, partAtFace, restingPointer, screenDrift, type PartRange, type Pointer } from "./hoverTracker";
 
 const front = new Vector3(0, -1, 0);
 const noHover: ReadonlySet<string> = new Set();
@@ -41,6 +41,8 @@ export type ExplorationSceneProps = {
   hoverFocus?: boolean;
   /** The mesh under a resting mouse pointer, or null. */
   onHover?(id: string | null): void;
+  /** Where the mouse already rests on the viewer when the scene mounts: it may not move again. */
+  pointer?: RefObject<Pointer | null>;
 };
 
 export function clearExplorationAssets(visible: string[], parts: Parts, envelope: ExplorationMesh) {
@@ -178,8 +180,11 @@ function ExplorationPack({ asset, entries, selected, annotation, onSelect, hover
  * The camera can move while the pointer stays still (wheel zoom, damping, recentring, resize), so camera motion
  * clears the hit and the pointer is probed again once the view settles: the label never names an organ that has
  * slid out from under the cursor.
+ *
+ * Moves are read from the viewer around the canvas, not from the canvas: during the entrance the canvas is clipped, and
+ * a clipped area receives no events. A mouse that came to rest there is probed as soon as the canvas is uncovered.
  */
-function HoverProbe({ onHover }: { onHover(id: string | null): void }) {
+function HoverProbe({ onHover, resting }: { onHover(id: string | null): void; resting?: RefObject<Pointer | null> }) {
   const gl = useThree((state) => state.gl);
   const camera = useThree((state) => state.camera);
   const scene = useThree((state) => state.scene);
@@ -194,6 +199,7 @@ function HoverProbe({ onHover }: { onHover(id: string | null): void }) {
 
   useEffect(() => {
     const element = gl.domElement;
+    const surface = element.closest<HTMLElement>(".viewer-canvas") ?? element;
     const pointer = new Vector2();
     const hover = createHoverTracker({
       rest: hoverRest,
@@ -204,6 +210,8 @@ function HoverProbe({ onHover }: { onHover(id: string | null): void }) {
       probe(x, y) {
         const bounds = element.getBoundingClientRect();
         if (x < bounds.left || x > bounds.right || y < bounds.top || y > bounds.bottom) return null;
+        const reach = canvasReach(document.elementFromPoint(x, y), element, surface);
+        if (reach !== "open") return reach === "pending" ? undefined : null;
         pointer.set((x - bounds.left) / bounds.width * 2 - 1, -(y - bounds.top) / bounds.height * 2 + 1);
         raycaster.setFromCamera(pointer, camera);
         const targets: Mesh[] = [];
@@ -218,26 +226,34 @@ function HoverProbe({ onHover }: { onHover(id: string | null): void }) {
     });
     tracker.current = hover;
     const move = (event: PointerEvent) => {
-      if (event.pointerType !== "mouse" || event.buttons) anchor.current = null;
-      hover.pointerMove(event.clientX, event.clientY, event.pointerType === "mouse", event.buttons);
+      const at = restingPointer(event);
+      if (at) {
+        hover.pointerMove(at.x, at.y, true, 0);
+        return;
+      }
+      gone();
     };
     const gone = () => {
       anchor.current = null;
       hover.pointerGone();
     };
-    element.addEventListener("pointermove", move);
+    surface.addEventListener("pointermove", move);
+    surface.addEventListener("pointerdown", gone);
     element.addEventListener("pointerleave", gone);
-    element.addEventListener("pointerdown", gone);
+    surface.addEventListener("pointerleave", gone);
+    // The mouse may have come to rest while the model was still loading.
+    if (resting?.current) hover.pointerMove(resting.current.x, resting.current.y, true, 0);
     return () => {
       tracker.current = null;
       anchor.current = null;
-      element.removeEventListener("pointermove", move);
+      surface.removeEventListener("pointermove", move);
+      surface.removeEventListener("pointerdown", gone);
       element.removeEventListener("pointerleave", gone);
-      element.removeEventListener("pointerdown", gone);
+      surface.removeEventListener("pointerleave", gone);
       element.style.cursor = "";
       if (hover.dispose()) report.current(null);
     };
-  }, [camera, get, gl, raycaster, scene]);
+  }, [camera, get, gl, raycaster, resting, scene]);
 
   /*
    * Runs on rendered frames only (on-demand loop), which is exactly when the view can have changed. Motion is judged
@@ -261,7 +277,7 @@ function HoverProbe({ onHover }: { onHover(id: string | null): void }) {
 }
 
 export function ExplorationScene({ visible, parts, envelope, selected, isolated, outline, zoomed, reset, view, annotation, onSelect, onReady,
-  hovered, hoverFocus = false, onHover }: ExplorationSceneProps) {
+  hovered, hoverFocus = false, onHover, pointer }: ExplorationSceneProps) {
   const hoveredSet = useMemo(() => hovered?.length ? new Set(hovered) : noHover, [hovered]);
   // Only fade the model when the hovered structure is actually on screen.
   const focusing = hoverFocus && hoveredSet.size > 0 && visible.some((id) => hoveredSet.has(id));
@@ -287,7 +303,7 @@ export function ExplorationScene({ visible, parts, envelope, selected, isolated,
     {outline && !isolated && !packs.has(envelope.asset) && <ViewOutline {...envelope} />}
     {[...packs].map(([asset, entries]) => <ExplorationPack key={asset} asset={asset} entries={entries}
       selected={selected} annotation={annotation} onSelect={onSelect} hovered={hoveredSet} hoverFocus={focusing} />)}
-    {onHover && <HoverProbe onHover={onHover} />}
+    {onHover && <HoverProbe onHover={onHover} resting={pointer} />}
     <AdaptiveNear box={focus} />
     <SceneCamera box={focus} direction={front} overview={!isolated} upright={focus === overview} resetRequest={reset} viewRequest={view} />
     <FrameStatus onReady={onReady} detail={detail} />

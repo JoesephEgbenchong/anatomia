@@ -18,7 +18,24 @@ export function screenDrift(ndc: { x: number; y: number }, canvas: { left: numbe
   return Math.hypot(x - cursor.x, y - cursor.y);
 }
 
-type Pointer = { x: number; y: number };
+export type Pointer = { x: number; y: number };
+
+/** Where a mouse rests on the viewer, or null when the event must not name an organ: touch, drags, and controls. */
+export function restingPointer(event: Pick<PointerEvent, "pointerType" | "buttons" | "clientX" | "clientY"> & { target: unknown }): Pointer | null {
+  if (event.pointerType !== "mouse" || event.buttons) return null;
+  if (event.target instanceof Element && event.target.closest("button, select, input, label, a")) return null;
+  return { x: event.clientX, y: event.clientY };
+}
+
+/**
+ * Can the canvas be picked where `top` is the topmost element? "pending" means it will open up by itself: the entrance
+ * reveal still clips the canvas (the hit falls through to a wrapper around it) or the loading card is in front.
+ */
+export function canvasReach(top: Element | null, canvas: Element, surface: Element): "open" | "pending" | "covered" {
+  if (top === canvas) return "open";
+  if (!top || !surface.contains(top)) return "covered";
+  return top.contains(canvas) || top.closest(".loading-card") ? "pending" : "covered";
+}
 
 /**
  * Decides when to probe what lies under a resting mouse pointer.
@@ -30,7 +47,8 @@ type Pointer = { x: number; y: number };
  */
 export function createHoverTracker({ rest, probe, emit }: {
   rest: number;
-  probe(x: number, y: number): string | null;
+  /** The part at this position, null for none, or undefined while the canvas cannot be reached there yet. */
+  probe(x: number, y: number): string | null | undefined;
   emit(id: string | null): void;
 }) {
   let pointer: Pointer | null = null;
@@ -52,7 +70,10 @@ export function createHoverTracker({ rest, probe, emit }: {
     const { x, y } = pointer;
     timer = setTimeout(() => {
       timer = undefined;
-      report(probe(x, y));
+      const hit = probe(x, y);
+      report(hit ?? null);
+      // Still covered (loading, entrance reveal): the pointer may never move again, so keep looking until it opens up.
+      if (hit === undefined) schedule();
     }, rest);
   };
 

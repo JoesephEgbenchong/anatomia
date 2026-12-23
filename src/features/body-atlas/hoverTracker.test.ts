@@ -1,8 +1,8 @@
 import { afterEach, beforeEach, expect, it, vi } from "vitest";
-import { createHoverTracker, partAtFace, screenDrift } from "./hoverTracker";
+import { canvasReach, createHoverTracker, partAtFace, restingPointer, screenDrift } from "./hoverTracker";
 
 /** A fake scene: what lies under the pointer depends on the "camera" (zoom level), not just on x/y. */
-let underPointer = "brain";
+let underPointer: string | null | undefined = "brain";
 const emitted: (string | null)[] = [];
 const probe = vi.fn(() => underPointer);
 const make = () => createHoverTracker({ rest: 60, probe, emit: (id) => emitted.push(id) });
@@ -90,6 +90,52 @@ it("keeps the label through a slow drift and only changes it if the organ under 
   vi.advanceTimersByTime(60);
   // Straight from one name to the other, never through "hidden".
   expect(emitted).toEqual(["brain", "heart"]);
+});
+
+it("names the organ after a single move made while the canvas was still covered", () => {
+  const hover = make();
+  underPointer = undefined;
+  hover.pointerMove(697, 304, true, 0);
+  vi.advanceTimersByTime(1000);
+  expect(emitted).toEqual([]);
+  underPointer = "brain";
+  vi.advanceTimersByTime(60);
+  expect(emitted).toEqual(["brain"]);
+  // Found: no more polling.
+  const calls = probe.mock.calls.length;
+  vi.advanceTimersByTime(1000);
+  expect(probe).toHaveBeenCalledTimes(calls);
+});
+
+it("stops waiting for the canvas once the pointer leaves or presses", () => {
+  const hover = make();
+  underPointer = undefined;
+  hover.pointerMove(697, 304, true, 0);
+  vi.advanceTimersByTime(200);
+  hover.pointerGone();
+  underPointer = "brain";
+  vi.advanceTimersByTime(1000);
+  expect(emitted).toEqual([]);
+});
+
+it("tells a canvas that is still being revealed from one covered by a control", () => {
+  document.body.innerHTML = `<main><div id="viewer"><div id="wrapper"><canvas></canvas></div>
+    <div class="loading-card"><p>…</p></div><button><i></i></button></div></main>`;
+  const find = (selector: string) => document.querySelector(selector)!;
+  const reach = (selector: string) => canvasReach(find(selector), find("canvas"), find("#viewer"));
+  expect(reach("canvas")).toBe("open");
+  expect(reach("#wrapper")).toBe("pending");
+  expect(reach("#viewer")).toBe("pending");
+  expect(reach(".loading-card p")).toBe("pending");
+  expect(reach("button i")).toBe("covered");
+  expect(reach("main")).toBe("covered");
+  expect(canvasReach(null, find("canvas"), find("#viewer"))).toBe("covered");
+
+  const event = { pointerType: "mouse", buttons: 0, clientX: 5, clientY: 6, target: find("#wrapper") };
+  expect(restingPointer(event)).toEqual({ x: 5, y: 6 });
+  expect(restingPointer({ ...event, target: find("button i") })).toBeNull();
+  expect(restingPointer({ ...event, pointerType: "touch" })).toBeNull();
+  expect(restingPointer({ ...event, buttons: 1 })).toBeNull();
 });
 
 it("measures motion where the cursor is, in screen pixels", () => {

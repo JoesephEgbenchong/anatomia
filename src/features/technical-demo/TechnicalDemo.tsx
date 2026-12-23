@@ -16,6 +16,7 @@ import type { BodyMode } from "../body-atlas/BodyAtlasScene";
 import { bodyCopy } from "../body-atlas/bodyCopy";
 import { ExplorationBodyPicker, ExplorationCatalog, ExplorationDetails, explorationCopy } from "../body-atlas/ExplorationPanels";
 import { explorationEntry, explorationName, visibleExplorationMeshes, type ExplorationBody } from "../body-atlas/explorationCatalog";
+import { restingPointer, type Pointer } from "../body-atlas/hoverTracker";
 import { useExplorationIndex } from "../body-atlas/useExplorationIndex";
 import { CirculationPlayer, SystemCatalog, SystemDetails, SystemLayerPicker } from "../body-systems/SystemPanels";
 import { systemCopy, systemPartName, type FlowSettings, type SystemLayer } from "../body-systems/systemCatalog";
@@ -59,6 +60,8 @@ export function TechnicalDemo() {
   const [explorationZoomed, setExplorationZoomed] = useState(false);
   const [atlasHover, setAtlasHover] = useState<{ id: string; source: "list" | "scene" } | null>(null);
   const hoverTip = useRef<HTMLDivElement>(null);
+  /** The mouse at rest on the viewer, kept across loading so the scene can name what is under it once it appears. */
+  const restingMouse = useRef<Pointer | null>(null);
   const [systemLayer, setSystemLayer] = useState<SystemLayer>("flow");
   const [systemPart, setSystemPart] = useState<string | null>(null);
   const [systemQuery, setSystemQuery] = useState("");
@@ -518,7 +521,9 @@ export function TechnicalDemo() {
           {organ && <div className="specimen-strip"><span><strong>{detail?.meshes ?? "—"}</strong> meshes</span><span><strong>{detail?.triangles.toLocaleString(locale) ?? "—"}</strong> triangles</span><span className="display-note">{t.provenance}</span></div>}
           {morphology && <span className="body-measurements">{profile.age} {body.years} · {profile.heightCm} cm{massFit && <> · ≈ {massFit.massKg.toLocaleString(locale, { maximumFractionDigits: 1 })} kg</>}</span>}
         </div>
-        <div className="viewer-canvas" ref={viewerCanvas} data-viewer-theme={viewerTheme} onPointerDown={dismissHints} onWheel={dismissHints} onPointerMove={(event) => {
+        <div className="viewer-canvas" ref={viewerCanvas} data-viewer-theme={viewerTheme} onPointerDown={() => { restingMouse.current = null; dismissHints(); }} onWheel={dismissHints}
+          onPointerLeave={() => { restingMouse.current = null; }} onPointerMove={(event) => {
+            restingMouse.current = restingPointer(event);
             const tip = hoverTip.current;
             if (!tip) return;
             const bounds = event.currentTarget.getBoundingClientRect();
@@ -552,7 +557,7 @@ export function TechnicalDemo() {
                     id: explorationTarget, visible: explorationVisible, parts: explorationIndex.meshes, envelope: explorationEnvelope,
                     selected: explorationPart, isolated: explorationIsolated, outline: explorationOutline, zoomed: explorationZoomed,
                     reset: resetRequest, view: viewRequest, annotation: annotationOverlay, onSelect: pickInAtlas, onReady: handleReady,
-                    hovered: hoverMeshes, hoverFocus: atlasHover?.source === "list", onHover: hoverFromScene,
+                    hovered: hoverMeshes, hoverFocus: atlasHover?.source === "list", onHover: hoverFromScene, pointer: restingMouse,
                   } : undefined}
                   cell={cell ?? undefined} cellNavigation={cellMode && !cell ? { overlays: cellOverlays, open: openCell } : undefined}
                   systemView={systemMode ? { layer: systemLayer, selected: systemPart, isolated: systemIsolated, skin: systemSkin, flow,
