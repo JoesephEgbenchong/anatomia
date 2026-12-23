@@ -33,6 +33,13 @@ export function BodyViewSwitcher({ mode, reference, copy, onMode, onReference }:
       pill.style.translate = `${active.offsetLeft}px ${active.offsetTop}px`;
       pill.style.width = `${active.offsetWidth}px`;
       pill.style.height = `${active.offsetHeight}px`;
+      // On short phones the strip scrolls sideways: keep the active view in sight.
+      const strip = host.closest<HTMLElement>(".viewer-strip");
+      if (strip && strip.scrollWidth > strip.clientWidth) {
+        const view = strip.getBoundingClientRect();
+        const tab = active.getBoundingClientRect();
+        if (tab.left < view.left || tab.right > view.right) strip.scrollLeft += tab.left - view.left - (view.width - tab.width) / 2;
+      }
       if (!host.dataset.indicator) requestAnimationFrame(() => { host.dataset.indicator = "ready"; });
     };
     place();

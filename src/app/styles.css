@@ -473,12 +473,36 @@ a.primary-action { display: grid; place-items: center; padding: 8px; text-align:
 }
 
 
-@media (max-width: 760px) and (min-height: 700px) {
+/*
+ * With the sheet open the viewer is short, so the camera toolbar gets its own band and the model is framed below it:
+ * no anchor can end up under a button. The band goes on the same beat as the sheet's row (200 ms after closing), so
+ * the canvas still resizes once.
+ */
+@media (max-width: 760px) {
+  .viewer-canvas { transition: padding-block-start 0s linear 200ms; }
+  .scene-annotation { transition: inset-block-start 0s linear 200ms; }
   .workspace:not(.organ-mode):has(.right-panel.panel-open) .viewer-canvas {
     --camera-toolbar-space: 54px;
     padding-block-start: var(--camera-toolbar-space);
   }
   .viewer-canvas .scene-annotation { inset-block-start: var(--camera-toolbar-space, 0px); }
+  .workspace:has(.right-panel.panel-open) :is(.viewer-canvas, .scene-annotation),
+  .circulation-mode :is(.viewer-canvas, .scene-annotation) { transition: none; }
+}
+
+/*
+ * Short phones: the view switch and its options share one row that scrolls sideways instead of wrapping to three, which
+ * left the viewer smaller than its own toolbar. The row is the same whether the sheet is open or not, so nothing above
+ * the viewer moves when it opens.
+ */
+@media (max-width: 760px) and (max-height: 760px) {
+  .viewer-strip { flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
+  .viewer-strip::-webkit-scrollbar { display: none; }
+  .viewer-strip > *, .body-presentation > * { flex: none; }
+  .body-view-switch { flex-wrap: nowrap; width: auto; }
+  .body-view-switch button { padding-inline: 10px; white-space: nowrap; }
+  /* The scroll box clips outside outlines. */
+  .viewer-strip :focus-visible { outline-offset: -2px; }
 }
 
 @media (max-width: 460px) {
@@ -495,7 +519,7 @@ a.primary-action { display: grid; place-items: center; padding: 8px; text-align:
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .workspace, .left-panel, .right-panel, .viewer-title, .viewer-canvas canvas { transition: none; }
+  .workspace, .left-panel, .right-panel, .viewer-title, .viewer-canvas, .scene-annotation, .viewer-canvas canvas { transition: none; }
 }
 
 /* Status pill: useful while loading or failing, clutter once the model is ready. */
