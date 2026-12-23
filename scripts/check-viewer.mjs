@@ -108,7 +108,7 @@ async function openPage(send, width, height, mobile) {
 
 const clickText = (scope, text) => `(() => {
   const button = [...document.querySelectorAll(${JSON.stringify(scope)})].find((item) => item.textContent.trim().startsWith(${JSON.stringify(text)}));
-  if (!button) return false;
+  if (!button || button.disabled) return false;
   button.click();
   return true;
 })()`;
@@ -116,17 +116,22 @@ const ready = `document.querySelector(".viewer-canvas").dataset.sceneState === "
 const label = `document.querySelector(".hover-tip[data-visible]")?.textContent ?? ""`;
 
 /** With the details sheet open on a phone, the isolated organ's anchor and label stay visible and reachable. */
-async function checkSheet(send, width, height) {
+async function checkSheet(send, width, height, organ = "Vessie") {
   const page = await openPage(send, width, height, true);
-  const name = `sheet ${width}x${height}`;
+  const name = `sheet ${width}x${height} (${organ})`;
   await page.open();
   await page.until(clickText(".body-view-switch button", "Organes"), "Organes tab");
   await page.until(`${ready} && document.querySelector(".viewer-canvas").dataset.viewMode === "organs"`, "organs view");
   await page.evaluate(`document.querySelector(".mobile-panel-button").click()`);
-  await page.until(clickText(".left-panel button", "Vessie"), "Vessie in the library");
-  await page.until(`!!document.querySelector(".right-panel.panel-open")`, "details sheet");
-  await page.until(clickText(".right-panel button", "Isoler"), "Isoler");
-  await page.until(`document.querySelector(".scene-annotation")?.style.visibility === "visible"`, "annotation");
+  await page.until(clickText(".left-panel .structure-list button", organ), `${organ} in the library`);
+  await page.until(`document.querySelector(".right-panel.panel-open #structure-heading")?.textContent === ${JSON.stringify(organ)}`, `${organ} details`);
+  await page.until(clickText(".right-panel .action-grid button", "Isoler"), "enabled Isoler button");
+  // An annotation also appears in the full-body view. Do not measure it until isolation has actually taken effect.
+  await page.until(`[...document.querySelectorAll(".right-panel .action-grid button")].some(
+    button => button.textContent.trim() === "Isoler" && button.getAttribute("aria-pressed") === "true"
+  ) && document.querySelector(".viewer-kicker")?.textContent.includes("Organe isolé")`, `${organ} isolation`, 3000);
+  await page.until(`document.querySelector(".scene-annotation")?.style.visibility === "visible"
+    && document.querySelector(".anatomy-label")?.textContent.startsWith(${JSON.stringify(organ)})`, `${organ} annotation`);
   // The camera eases to the isolated organ: wait until its anchor stops moving.
   await page.evaluate(`(async () => {
     const anchor = document.querySelector(".annotation-anchor");
@@ -149,12 +154,14 @@ async function checkSheet(send, width, height) {
     return {
       viewer: Math.round(viewer.bottom - viewer.top), strip: Math.round(strip.getBoundingClientRect().height),
       anchorInside: inside(anchor), labelInside: inside(text), anchorHit: at(anchor)?.tagName,
-      labelHit: at(text)?.closest(".anatomy-label") !== null, labelClear: !tools.some((tool) => overlaps(tool, text)),
+      labelHit: Boolean(at(text)?.closest(".anatomy-label")), labelClear: !tools.some((tool) => overlaps(tool, text)),
+      closeClear: !overlaps(box(".right-panel .panel-close"), box(".right-panel .details-content")),
       pageOverflow: document.documentElement.scrollWidth > innerWidth,
     };
   })()`);
   check(state.anchorInside && state.anchorHit === "CANVAS", `${name}: anchor visible, clear of the toolbar`, state);
   check(state.labelInside && state.labelHit && state.labelClear, `${name}: label inside the viewer and clickable`);
+  check(state.closeClear, `${name}: close button clear of scrolling content`);
   check(!state.pageOverflow, `${name}: no sideways overflow`);
   await page.shot(`sheet-${width}x${height}`);
 
@@ -234,10 +241,12 @@ try {
   const send = await connect(endpoint);
   const only = process.argv[2];
   if (only !== "hover") {
-    const phones = [[320, 568], [360, 640], [375, 667], [390, 844]];
+    // Cover both sides of the short-screen breakpoint and a wrapping, two-line organ name.
+    const phones = [[320, 568], [360, 640], [375, 667], [390, 844],
+      [320, 760], [320, 761], [320, 768, "Cerveau (encéphale)"]];
     // Two pages at a time: software WebGL is CPU-bound.
     for (let index = 0; index < phones.length; index += 2) {
-      await Promise.all(phones.slice(index, index + 2).map(([width, height]) => checkSheet(send, width, height)));
+      await Promise.all(phones.slice(index, index + 2).map((args) => checkSheet(send, ...args)));
     }
   }
   // On its own: it depends on timing during the 1.15 s entrance.

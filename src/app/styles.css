@@ -436,9 +436,6 @@ a.primary-action { display: grid; place-items: center; padding: 8px; text-align:
     transform: translateY(105%); border: 1px solid #bdd6e0; border-bottom: 0;
     border-radius: 18px 18px 0 0; box-shadow: 0 -12px 40px #234d6433;
   }
-  .panel-close { position: absolute; z-index: 1; top: 8px; right: 8px; margin: 0; }
-  .details-content { padding-top: 15px; padding-bottom: max(18px, env(safe-area-inset-bottom)); }
-  .details-content :is(.structure-card, .body-profile) > :is(h2, .section-kicker) { padding-inline-end: var(--tap-target); }
   .left-panel { position: fixed; z-index: 30; top: 60px; left: 0; bottom: 0; display: block; width: min(88vw, 340px); transform: translateX(-105%); visibility: hidden; background: #fcfefe; box-shadow: 8px 5px 35px #234d6420; }
   .left-panel.panel-open { transform: translateX(0); visibility: visible; }
   .heart-mode .mobile-info-button { bottom: 96px; }
@@ -491,11 +488,10 @@ a.primary-action { display: grid; place-items: center; padding: 8px; text-align:
 }
 
 /*
- * Short phones: the view switch and its options share one row that scrolls sideways instead of wrapping to three, which
- * left the viewer smaller than its own toolbar. The row is the same whether the sheet is open or not, so nothing above
- * the viewer moves when it opens.
+ * Short or narrow phones need a single scrolling row. At 320px wide the controls otherwise wrap to four rows
+ * even above 760px tall, clipping the organ label. Keep the row stable when the details sheet opens.
  */
-@media (max-width: 760px) and (max-height: 760px) {
+@media (max-width: 360px), (max-width: 760px) and (max-height: 760px) {
   .viewer-strip { flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
   .viewer-strip::-webkit-scrollbar { display: none; }
   .viewer-strip > *, .body-presentation > * { flex: none; }
@@ -1081,6 +1077,8 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 @media (max-width: 760px) {
   .left-panel { background: var(--paper-raised); }
   .right-panel { border-color: var(--hair-strong); }
+  /* Keep the close button in its own row so controls never scroll behind it. */
+  .details-content { padding-block: 4px max(18px, env(safe-area-inset-bottom)); }
   .viewer-stage { padding: 12px; }
   .viewer-title h1 { font-size: 1.75rem; }
   .viewer-canvas { border-radius: 18px; }
